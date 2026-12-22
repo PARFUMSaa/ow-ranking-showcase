@@ -969,7 +969,7 @@ details.pformula[open] summary{border-bottom:1px solid #eef1f6;margin-bottom:6px
   .pf-bar .note{display:none}
 }
 
-/* ===== 起動演出(?intro=1..6) ===== */
+/* ===== 起動演出(?intro=1..18) ===== */
 @property --owdeg{syntax:'<angle>';inherits:false;initial-value:0deg}
 html.intro-lock{overflow:hidden}
 #owIntro{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;overflow:hidden;
@@ -1698,12 +1698,39 @@ html.intro-lock{overflow:hidden}
 .tr-4thsum-d.even{color:#6b7280}
 @media (max-width:560px){.tr-4th{display:none}}
 
+/* 卒研最終発表アラート: FINAL PRESENTATION / 卒研最終発表 の横流れ。
+   2等分したトラックを -50% でループさせ、継ぎ目なく流す。index.html 側にも
+   置くことで、外部CSSが旧キャッシュでも流れる。 */
+@keyframes thesisAfWords{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes thesisAfPlates{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+#thesisAlert .thesis-flash .eu-af .eu-af-track{animation:thesisAfWords 30s linear infinite!important}
+#thesisAlert .thesis-flash .eu-af .eu-af-plates{animation:thesisAfPlates 45s linear infinite!important;gap:0}
+#thesisAlert .thesis-flash .eu-af .eu-af-row{justify-content:flex-start}
+#thesisAlert .thesis-flash .eu-af .eu-af-plate{margin-right:2px}
+
+/* 卒研最終発表アラート: 独立した大きなブロック。周囲の黒い余白を消し、
+   Alert Flash をカウントダウンの上下の縁に密着させる。外部CSSが旧キャッシュ
+   でもこのレイアウトになるよう index.html 側にも置く。 */
+#thesisAlert{width:100%!important;max-width:none!important;margin:0 0 14px!important;background:transparent!important}
+#thesisAlert .thesis-countdown{padding:0!important;background:transparent!important}
+#thesisAlert .eu-countdown-chassis{max-width:none!important}
+#thesisAlert .eu-cd-svg{max-height:none!important}
+#thesisAlert .eu-cd-right{grid-template-rows:1fr auto 1fr!important;align-content:stretch!important}
+#thesisAlert .thesis-flash-top{border-bottom:0!important}
+#thesisAlert .thesis-flash-bottom{border-top:0!important}
+
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Barlow+Condensed:wght@500;600;700;800&family=Share+Tech+Mono&family=Shippori+Mincho+B1:wght@800&display=swap" media="print" onload="this.media='all'" />
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Barlow+Condensed:wght@500;600;700;800&family=Share+Tech+Mono&family=Shippori+Mincho+B1:wght@800&display=swap" /></noscript>
+<link rel="stylesheet" href="thesis-alert.css" />
+<link rel="stylesheet" href="intro-emergency.css" />
 </head>
 <body>
 
 
-<!-- 起動演出(全17案 / 既定はランダム・?intro=N で固定) -->
+<!-- 起動演出(全18案 / 既定はランダム・?intro=N で固定) -->
 <div id="owIntro" aria-hidden="true">
 
   <div class="iv iv1 on">
@@ -2056,6 +2083,22 @@ html.intro-lock{overflow:hidden}
     </div>
   </div>
 
+  <!-- 案18: EVA-UI Emergency(非常事態) — ヘックスウォールの起動演出 -->
+  <div class="iv iv18">
+    <div class="eu-emg" style="--emg-full:2240ms">
+      <div class="eu-emg-wall" data-pulse="strobe" aria-hidden="true"></div>
+      <div class="eu-emg-crt" aria-hidden="true"></div>
+      <div class="eu-emg-dock">
+        <div class="eu-emg-head">
+          <span class="eu-emg-jp" aria-hidden="true">非常事態</span>
+          <div class="eu-emg-title">EMERGENCY</div>
+          <span class="eu-emg-code">OVERWATCH // BOOT</span>
+        </div>
+        <p class="eu-emg-msg">起動シーケンス — システムを準備しています</p>
+        <button type="button" class="eu-btn eu-emg-ack" data-variant="emergency" data-intro-ack tabindex="-1">ACKNOWLEDGE</button>
+      </div>
+    </div>
+  </div>
 
 </div>
 
@@ -2069,6 +2112,87 @@ html.intro-lock{overflow:hidden}
       <b id="lastUpd">—</b>
       <span class="upd-note">毎日自動更新</span>
     </div>
+
+    <!-- 卒研最終発表アラート: EVA-UI Countdown + Alert Flash (MIT) -->
+    <section class="thesis-alert" id="thesisAlert" aria-labelledby="thesisAlertTitle">
+      <h2 class="thesis-sr" id="thesisAlertTitle">卒研最終発表アラート</h2>
+
+      <!-- Alert Flash (上): EVA-UI emergency / contained -->
+      <div class="thesis-flash thesis-flash-top" aria-hidden="true">
+        <div class="eu-af" data-variant="emergency" data-contained>
+          <div class="eu-af-row eu-af-row-top">
+            <div class="eu-af-plates">
+              <span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span></div>
+          </div>
+          <div class="eu-af-band">
+            <div class="eu-af-track">
+              <span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span></div>
+          </div>
+          <div class="eu-af-row eu-af-row-bot">
+            <div class="eu-af-plates">
+              <span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Countdown (EVA-UI Countdown / 活動限界): 2027-01-23 08:50 JST まで -->
+      <div class="thesis-countdown">
+        <div class="eu-countdown-chassis" id="thesisCountdown" data-power="internal">
+          <div class="eu-cd-beam-top" aria-hidden="true"></div>
+          <div class="eu-cd-grid">
+            <div class="eu-cd-left">
+              <div class="eu-cd-head">
+                <span class="eu-cd-jp">卒研最終発表まで</span>
+                <span class="eu-cd-en">FINAL PRESENTATION DEADLINE · 2027.01.23 08:50 JST</span>
+              </div>
+              <svg id="thesisCountdownSvg" viewBox="0 0 540 104" class="eu-cd-svg" role="img" aria-label="卒研最終発表までの残り時間" preserveAspectRatio="xMidYMid meet"><g transform="translate(8,2) skewX(-5)"></g></svg>
+              <div class="thesis-cd-units" aria-hidden="true"><span>DAYS 日</span><span>HOURS 時</span><span>MIN 分</span><span>SEC 秒</span></div>
+              <div class="eu-cd-lamps" aria-hidden="true">
+                <span class="eu-cd-lamp"><span>STOP</span><i class="eu-cd-lamp-bar"></i></span>
+                <span class="eu-cd-lamp"><span>SLOW</span><i class="eu-cd-lamp-bar"></i></span>
+                <span class="eu-cd-lamp" data-selected><span>NORMAL</span><i class="eu-cd-lamp-bar"></i></span>
+                <span class="eu-cd-lamp"><span>RACING</span><i class="eu-cd-lamp-bar"></i></span>
+                <span class="eu-cd-lamp"><span>DANGER</span><i class="eu-cd-lamp-bar"></i></span>
+              </div>
+            </div>
+            <div class="eu-cd-right">
+              <button type="button" class="eu-cd-power-box" data-power="internal" data-lit="true" aria-pressed="true">
+                <span><strong>内部</strong><small>INTERNAL</small></span>
+                <i class="eu-cd-stripes" aria-hidden="true"></i>
+              </button>
+              <div class="eu-cd-mid-plate">
+                <strong>卒研最終発表</strong>
+                <small>2027.01.23 SAT 08:50 JST</small>
+              </div>
+              <button type="button" class="eu-cd-power-box" data-power="external" data-lit="false" aria-pressed="false">
+                <span><strong>外部</strong><small>EXTERNAL</small></span>
+                <i class="eu-cd-stripes" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alert Flash (下): EVA-UI emergency / contained -->
+      <div class="thesis-flash thesis-flash-bottom" aria-hidden="true">
+        <div class="eu-af" data-variant="emergency" data-contained>
+          <div class="eu-af-row eu-af-row-top">
+            <div class="eu-af-plates">
+              <span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span></div>
+          </div>
+          <div class="eu-af-band">
+            <div class="eu-af-track">
+              <span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span><span class="eu-af-word">FINAL PRESENTATION</span></div>
+          </div>
+          <div class="eu-af-row eu-af-row-bot">
+            <div class="eu-af-plates">
+              <span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span><span class="eu-af-plate">卒研最終発表</span></div>
+          </div>
+        </div>
+      </div>
+
+      <p class="thesis-sr">卒研最終発表 <b>2027年1月23日(土) 8:50</b>（JST）<small>— 残り <span data-thesis-left>…</span></small></p>
+    </section>
 
     <!-- 目次 -->
     <nav id="toc" aria-label="目次">
@@ -6314,6 +6438,8 @@ ddRender();     // カスタムゲーム用ドラフト表
 })();
 </script>
 
+<script src="intro-emergency.js"></script>
+
 <!-- 起動演出の制御 -->
 <script>
 (function(){
@@ -6328,7 +6454,7 @@ ddRender();     // カスタムゲーム用ドラフト表
     el = null;
   }
   if(reduce){ finish(); return; }
-  var mv = /(?:^|[?&])intro=(1[0-7]|[1-9])(?:&|$)/.exec(location.search);
+  var mv = /(?:^|[?&])intro=(1[0-8]|[1-9])(?:&|$)/.exec(location.search);
   /* 既定は毎回ランダム(?intro=N を付けると固定) */
   var allIv = el.querySelectorAll('.iv'), keys = [];
   for(var k0=0;k0<allIv.length;k0++){ var km = /iv(\d+)/.exec(allIv[k0].className); if(km) keys.push(km[1]); }
@@ -6340,13 +6466,16 @@ ddRender();     // カスタムゲーム用ドラフト表
     ivs[i].classList.toggle('on', !!num && num[1] === String(v));
   }
   el.setAttribute('data-v', v);
+  /* 案18 (EVA-UI Emergency)の ACKNOWLEDGE だけは早期終了できる */
+  var ack = el.querySelector('[data-intro-ack]');
+  if(ack) ack.addEventListener('click', function(){ clearTimeout(timer); finish(); });
 
 
 
-  var DUR = { '1': 4650, '2': 4620, '3': 4620, '4': 4200, '5': 4250, '6': 4300, '7': 3700, '8': 4300, '9': 4300, '10': 3700, '11': 4300, '12': 3400, '13': 4200, '14': 3700, '15': 3200, '16': 3700, '17': 4400 };
+  var DUR = { '1': 4650, '2': 4620, '3': 4620, '4': 4200, '5': 4250, '6': 4300, '7': 3700, '8': 4300, '9': 4300, '10': 3700, '11': 4300, '12': 3400, '13': 4200, '14': 3700, '15': 3200, '16': 3700, '17': 4400, '18': 4250 };
   document.documentElement.classList.add('intro-lock');
   timer = setTimeout(finish, DUR[v] || 4650);
-  /* タップ・クリック等でのスキップは無効(演出は最後まで再生) */
+  /* タップ・クリック等でのスキップは無効(案18の ACKNOWLEDGE のみ早期終了可) */
 })();
 </script>
 
@@ -6405,5 +6534,6 @@ ddRender();     // カスタムゲーム用ドラフト表
   });
 })();
 </script>
+<script src="thesis-alert.js"></script>
 </body>
 </html>

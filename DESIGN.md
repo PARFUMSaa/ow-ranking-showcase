@@ -54,6 +54,10 @@ ow-ranking-showcase/
 ├── players-data.js       … 生成物:プレイヤーデータ(自動生成・手編集禁止)
 ├── heroes-meta.js        … 静的:ヒーロー slug ↔ 名前/ロール/画像(+新キャラ自動追記)
 ├── analyst-data.js       … 旧チームアナリストの相性ルール(現在は未使用・参照なし)
+├── thesis-alert.css      … 卒研最終発表アラート用 CSS(EVA-UI Countdown + Alert Flash を #thesisAlert にスコープ)
+├── thesis-alert.js       … 卒研最終発表アラートのカウントダウン(7セグ数字の描画・電源切替)
+├── intro-emergency.css   … 起動演出 案18(EVA-UI Emergency)の CSS(#owIntro にスコープ)
+├── intro-emergency.js    … 起動演出 案18 のヘックスウォール生成(ビューポートに合わせてタイル配置)
 ├── update.mjs            … 取得&生成スクリプト(Node 18+ / 依存なし)
 ├── power-v6.mjs          … Power Rating の計算本体(update.mjs から import)
 ├── icons/                … 外部リンク用アイコン(例: settey.svg)
@@ -183,6 +187,7 @@ PLAYERS_ALL[i].recent = [
 | # | セクション | id | 内容 |
 |---|---|---|---|
 | 0 | 更新日バー | — | 最終データ更新時刻(ヘッダー) |
+| 0.5 | 卒研最終発表アラート | `#thesisAlert` | EVA-UI Alert Flash(上)+ Countdown + Alert Flash(下)。2027-01-23 08:50 JST まで |
 | 1 | プレイヤー選択 | `#pfSel` | 12人のチップ。クリックで要約カードを切替 |
 | 2 | プレイヤーカード | `#profileBox` | アバター/名前/ロール/ランク/ヒーロー/使用状況/スタッツ。ランク横に外部リンクアイコン(任意) |
 | 3 | 直近の戦績 | `#recentBox` | 直近30日の3カード(全モード/ランク(コンペ=今シーズン)/QP) |
@@ -330,6 +335,22 @@ const state = {
 
 ブレークポイントは `860 / 780 / 640 / 520`。
 
+### 卒研最終発表アラート(`#thesisAlert`)
+- EVA-UI の [Countdown](https://www.ff.bio/ui/evangelion/components/countdown) と [Alert Flash](https://www.ff.bio/ui/evangelion/components/alert-flash)(いずれも MIT)を使用。サイト全体の EVA テーマは付けず、このセクションだけにスコープしている
+- 期限: **2027-01-23 08:50 JST**。`thesis-alert.js` の `DEADLINE` と画面の日付表記を変える
+- 表示: 期限が約1か月先なので、7セグ表示は `日:時:分:秒` の8桁に拡張(数字の形状は EVA-UI `seven-seg` のポリゴンをそのまま使用)
+- 構成: Alert Flash(emergency / contained) → Countdown(赤=内部電源) → Alert Flash の順。内部/外部の電源ボタンは表示色の切替のみ
+- フォント: Barlow Condensed / Shippori Mincho B1 を Google Fonts から読み込み
+- レイアウト: 他のブロックと同じ幅(親 `.wrap` いっぱい、`max-width` なし、中央寄せもしない)。Countdown がブロック幅いっぱいに広がり、Alert Flash はその上下の縁に隙間なく密着する。外側の黒い余白はなし(ブロック背景は透明、カウントダウンの左右パディングも 0)。カウントダウン右列の内部/外部は `grid-template-rows: 1fr auto 1fr` で左右の高さに合わせて伸縮。期限日はカウントダウンのヘッダーに表示し、下部の注記は視覚的非表示(`.thesis-sr`)にして最下段を Alert Flash が占める
+- サイズ: Alert Flash は高さ 56〜72px(スマホ 52〜64px)、Countdown は幅いっぱい・高さ約 270px、全体で約 414px(1440px 表示時。スマホ約 230px)
+- エフェクト: アラートの Alert Flash からシェブロン(`^`)を削除し、文字だけを全幅で流す。`FINAL PRESENTATION` は24語(12+12)、`卒研最終発表` プレートは各段48枚(24+24)を2等分し、`translateX(-50%)` の継ぎ目ないループ(単語 30s / プレート 45s のゆっくりした流れ)にしている。行は左寄せ、プレートは margin で間隔をとる。同じルールを `thesis-alert.css` と `index.html` のインラインCSSの両方に置き、外部CSSが旧キャッシュでも流れるようにしている
+
+### 起動演出(`#owIntro` / 全18案)
+- これまでの 17 案に、**案18: EVA-UI Emergency(非常事態)** を追加。`intro-emergency.js` がビューポートに合わせてヘックスウォール(EMERGENCY プレート)を生成し、約 2 秒で点灯 → ドック(非常事態 / EMERGENCY / ACKNOWLEDGE)表示 → 3.6 秒からフェード → 4.25 秒で終了
+- 抽選は従来どおりランダム(18案から1つ)。`?intro=18` で固定表示できる。`?intro=N` の範囲は 1〜18 に拡張
+- 案18 の ACKNOWLEDGE ボタンのみ演出を早期終了できる(他の案の「クリックでスキップ不可」は維持)
+- 演出の文言・タイミングは `index.html` の `.iv18` と `intro-emergency.js` の `IGNITE` / `SETTLE`、`intro-emergency.css` の `#owIntro[data-v="18"]` / `.iv18` で調整
+
 ---
 
 ## 10. 運用手順
@@ -349,7 +370,7 @@ node update.mjs          # 取得&生成(要ネット)
 
 ### 公開
 ```
-git add index.html update.mjs players-data.js players.json AUTOMATION.md DESIGN.md WORKSHOP.md icons/ .github
+git add index.html thesis-alert.css thesis-alert.js intro-emergency.css intro-emergency.js service-worker.js update.mjs players-data.js players.json AUTOMATION.md DESIGN.md WORKSHOP.md icons/ .github
 git commit -m "…"   # 自動更新コミットと衝突しないよう [skip ci] を付けるのが無難
 git push
 ```

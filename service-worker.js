@@ -1,11 +1,15 @@
 /* オーバーツ: Service Worker(オフライン対応 + ホーム画面追加) */
-const VERSION = 'owz-v4';
+const VERSION = 'owz-v12';
 const SHELL = [
   './',
   'index.html',
   'players-data.js',
   'heroes-meta.js',
   'analyst-data.js',
+  'thesis-alert.css',
+  'thesis-alert.js',
+  'intro-emergency.css',
+  'intro-emergency.js',
   'manifest.json',
   'icons/favicon.svg',
   'icons/icon-192.png',
