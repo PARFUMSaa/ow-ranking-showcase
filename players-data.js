@@ -1,7 +1,7 @@
 'use strict';
 
 /* 生成データ: update.mjs が自動生成(手編集は上書き) ・ 元データ: OverFast API */
-const LAST_UPDATED_ISO = "2026-12-24T15:33:27.688Z";
+const LAST_UPDATED_ISO = "2026-12-24T21:12:12.826Z";
 /* ライバル・プレイ(コンペティティブ)のみ */
 const PLAYERS_COMP = [
   {
@@ -3170,8 +3170,7 @@ const PLAYERS_COMP = [
           "as10": 4.38,
           "wa": 47,
           "ca": 12
-        },
-        "rankDelta": -1
+        }
       },
       "genji": {
         "finalScore": 44.54,
@@ -3371,8 +3370,7 @@ const PLAYERS_COMP = [
           "as10": 2.72,
           "wa": 0,
           "ca": 0
-        },
-        "rankDelta": -1
+        }
       },
       "roadhog": {
         "finalScore": 49.68,
@@ -3392,8 +3390,7 @@ const PLAYERS_COMP = [
           "as10": 4.84,
           "wa": 21,
           "ca": 7
-        },
-        "rankDelta": 1
+        }
       },
       "shion": {
         "finalScore": 61.25,
@@ -3413,8 +3410,7 @@ const PLAYERS_COMP = [
           "as10": 2.24,
           "wa": 32,
           "ca": 8
-        },
-        "rankDelta": 1
+        }
       },
       "sigma": {
         "finalScore": 62.11,
@@ -6086,7 +6082,7 @@ const PLAYERS_COMP = [
     "endorse": 3,
     "title": null,
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/bd0a417698c574610490db6300f42f8b555b8e870b9bfda47618039b942c97a3.png",
-    "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/1c02788d773574ad639a4330d5e6751cec68b6fecbcd4255abc33fc55fe16c7c.png",
+    "namecard": "",
     "role": "Support",
     "ranks": {
       "Tank": null,
@@ -9715,7 +9711,7 @@ const PLAYERS_COMP = [
     "endorse": 2,
     "title": null,
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7d6e44a87fed392a39667dc8d80b492523725e87aa242e6d60863eab32efe13f.png",
-    "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4593e1d88c0bd3c5d933a1cd1857232f499be6ced5f269d5cc5cf2415e00b15e.png",
+    "namecard": "",
     "role": "Support",
     "ranks": {
       "Tank": null,
@@ -15645,9 +15641,7 @@ const PLAYERS_COMP = [
           "as10": 8.23,
           "wa": 33,
           "ca": 8
-        },
-        "rankDelta": 1,
-        "rankDeltaPower": 1
+        }
       },
       "lucio": {
         "finalScore": 29.61,
@@ -15787,9 +15781,7 @@ const PLAYERS_COMP = [
           "as10": 3.66,
           "wa": 0,
           "ca": 0
-        },
-        "rankDelta": -1,
-        "rankDeltaPower": -1
+        }
       },
       "shion": {
         "finalScore": 48.18,
@@ -39243,7 +39235,7 @@ const PLAYERS_ALL = [
     "endorse": 3,
     "title": null,
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/bd0a417698c574610490db6300f42f8b555b8e870b9bfda47618039b942c97a3.png",
-    "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/1c02788d773574ad639a4330d5e6751cec68b6fecbcd4255abc33fc55fe16c7c.png",
+    "namecard": "",
     "role": "Support",
     "ranks": {
       "Tank": null,
@@ -53211,7 +53203,7 @@ const PLAYERS_ALL = [
     "endorse": 2,
     "title": null,
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7d6e44a87fed392a39667dc8d80b492523725e87aa242e6d60863eab32efe13f.png",
-    "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4593e1d88c0bd3c5d933a1cd1857232f499be6ced5f269d5cc5cf2415e00b15e.png",
+    "namecard": "",
     "role": "Support",
     "ranks": {
       "Tank": null,
