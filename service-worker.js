@@ -1,5 +1,5 @@
 /* オーバーツ: Service Worker(オフライン対応 + ホーム画面追加) */
-const VERSION = 'owz-v12';
+const VERSION = 'owz-v17';
 const SHELL = [
   './',
   'index.html',
@@ -10,6 +10,7 @@ const SHELL = [
   'thesis-alert.js',
   'intro-emergency.css',
   'intro-emergency.js',
+  'xmas-nerv-alarm.mp3',
   'manifest.json',
   'icons/favicon.svg',
   'icons/icon-192.png',

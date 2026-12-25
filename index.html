@@ -1719,6 +1719,215 @@ html.intro-lock{overflow:hidden}
 #thesisAlert .thesis-flash-top{border-bottom:0!important}
 #thesisAlert .thesis-flash-bottom{border-top:0!important}
 
+/* ==========================================================================
+   クリスマスOWプレイヤー: ハザードVFX (A+B+C)
+   12/24・12/25 にプレイした人だけに付く「危険人物」演出。
+   A: ハザードテープ+警告票 / B: 非常事態バナー+封鎖カード / C: 回転警告灯+判子+カレンダー
+   ========================================================================== */
+:root{
+  --xh-yellow:#facc15;
+  --xh-yellow-hi:#fde047;
+  --xh-black:#0b0c0e;
+  --xh-red:#e11d2e;
+  --xh-red-deep:#5a0d12;
+  --xh-tape:repeating-linear-gradient(-45deg,var(--xh-yellow) 0 9px,var(--xh-black) 9px 18px);
+}
+.xh-mark{
+  display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;
+  width:16px;height:16px;border-radius:3px;background:var(--xh-black);color:var(--xh-yellow);
+  font-size:10px;font-weight:900;line-height:1;
+  box-shadow:0 0 0 1px var(--xh-yellow),0 2px 4px rgba(0,0,0,.22);
+}
+.xh-mark-inline{margin-left:5px;vertical-align:middle;}
+
+/* ハザードテープを流す。-45deg・周期Pの縞は P√2 四方のタイルで継ぎ目なくループする */
+@keyframes xhTape18{to{background-position:25.4558px 0}}
+@keyframes xhTape20{to{background-position:28.2843px 0}}
+@keyframes xhTape16{to{background-position:22.6274px 0}}
+
+/* A: 危険人物チップ(ハザードテープの縁取り) */
+.filter-btn.xh-chip{
+  padding:2px;border:1px solid var(--xh-black);border-radius:999px;
+  background:var(--xh-tape);background-size:25.4558px 25.4558px;
+  animation:xhTape18 2.2s linear infinite;
+  box-shadow:0 2px 7px rgba(0,0,0,.16);
+}
+.filter-btn.xh-chip:hover{border-color:var(--xh-black);background-image:var(--xh-tape);filter:brightness(1.05);}
+.filter-btn.xh-chip.active{background-image:var(--xh-tape);border-color:var(--xh-black);color:var(--xh-black);}
+.filter-btn.xh-chip .xh-chip-in{
+  display:inline-flex;align-items:center;gap:4px;padding:3px 9px 3px 6px;border-radius:999px;
+  background:#fffbea;color:#3d2c00;font-weight:800;line-height:1.1;white-space:nowrap;
+}
+.filter-btn.xh-chip.active .xh-chip-in{background:var(--xh-black);color:var(--xh-yellow-hi);}
+
+/* A/C: ランキング表・ヒーロー表のアバターとマーク */
+.pl-av.xh-av{
+  box-shadow:0 0 0 2px var(--xh-yellow),0 0 0 3px var(--xh-black),0 0 10px rgba(225,29,46,.45);
+}
+
+/* A+B+C: プロフィールを「封鎖区域」にする */
+.profile.xh-profile{
+  position:relative;overflow:hidden;border-color:#991b1b;
+  box-shadow:0 0 0 2px var(--xh-black),0 0 0 4px var(--xh-yellow),0 12px 28px rgba(127,29,29,.28);
+}
+.profile.xh-profile > .avatar-lg,
+.profile.xh-profile > .pf-main,
+.profile.xh-profile > .pf-stats{position:relative;z-index:1;}
+.avatar-lg.xh-avatar{
+  overflow:visible;
+  box-shadow:0 0 0 3px var(--xh-black),0 0 0 6px var(--xh-yellow),0 0 22px rgba(225,29,46,.5)!important;
+}
+.xh-lock{
+  position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;border-radius:inherit;
+  background:
+    linear-gradient(180deg,rgba(11,6,7,.07),rgba(127,29,29,.09)),
+    repeating-linear-gradient(-45deg,rgba(250,204,21,.12) 0 14px,transparent 14px 28px);
+}
+.xh-lock::before,.xh-lock::after{
+  content:"";position:absolute;left:0;right:0;height:9px;
+  background:repeating-linear-gradient(-45deg,#facc15 0 10px,#111 10px 20px);
+  background-size:28.2843px 28.2843px;animation:xhTape20 2.2s linear infinite;
+}
+.xh-lock::before{top:0}
+.xh-lock::after{bottom:0}
+.xh-scan{
+  position:absolute;top:0;bottom:0;left:-32%;width:22%;z-index:2;pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(250,204,21,.20) 45%,rgba(255,255,255,.12) 50%,rgba(250,204,21,.20) 55%,transparent);
+  transform:skewX(-18deg);animation:xhScan 5.2s linear infinite;
+}
+@keyframes xhScan{0%{left:-32%}100%{left:112%}}
+
+/* C: 回転警告灯 */
+.xh-beacon{
+  position:absolute;top:-10px;right:-10px;z-index:4;width:22px;height:22px;border-radius:50%;
+  background:radial-gradient(circle at 38% 32%,#fff 0 12%,#fecaca 18%,#ef4444 46%,#450a0a 100%);
+  box-shadow:0 0 0 2px #111,0 0 12px rgba(255,60,40,.95),0 0 26px rgba(255,60,40,.45);
+  animation:xhBeacon 1.9s ease-in-out infinite;
+}
+.xh-beacon::before{
+  content:"";position:absolute;inset:-9px;border-radius:50%;z-index:-1;
+  background:conic-gradient(from 0deg,transparent 0 66%,rgba(255,70,50,.75) 84%,transparent 100%);
+  animation:xhBeaconSpin 2.4s linear infinite;
+}
+@keyframes xhBeacon{0%,100%{filter:brightness(1);transform:scale(1)}50%{filter:brightness(1.35);transform:scale(1.05)}}
+@keyframes xhBeaconSpin{to{transform:rotate(360deg)}}
+
+/* C: 指定危険人物の判子 */
+.xh-stamp{
+  position:absolute;top:11px;right:14px;z-index:3;display:flex;flex-direction:column;align-items:center;gap:1px;
+  padding:5px 10px 4px;border:2px solid rgba(185,28,28,.85);border-radius:4px;
+  background:rgba(255,255,255,.55);color:#b91c1c;
+  box-shadow:inset 0 0 0 1px rgba(185,28,28,.22);
+  font-family:"Shippori Mincho B1",serif;font-weight:800;line-height:1;letter-spacing:.08em;text-align:center;
+  transform:rotate(-7deg);pointer-events:none;opacity:.92;
+}
+.xh-stamp span{font-size:15px}
+.xh-stamp small{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:10px;font-weight:700;letter-spacing:.12em;}
+
+/* A: 警告票 + HAZARD LEVEL */
+.xh-warning{
+  position:relative;margin:9px 0 8px;padding:12px 10px 9px;max-width:560px;overflow:hidden;
+  background:#111;border:1px solid #000;border-radius:5px;color:#fef3c7;
+  box-shadow:0 3px 10px rgba(0,0,0,.22);
+}
+.xh-warning::before,.xh-warning::after{
+  content:"";position:absolute;left:0;right:0;height:7px;
+  background:repeating-linear-gradient(-45deg,#facc15 0 8px,#111 8px 16px);
+  background-size:22.6274px 22.6274px;animation:xhTape16 1.8s linear infinite;
+}
+.xh-warning::before{top:0}
+.xh-warning::after{bottom:0}
+.xh-warning-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;line-height:1;}
+.xh-warn-icon{font-size:18px;color:#facc15;line-height:1;}
+.xh-warning-title{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:19px;font-weight:800;letter-spacing:.1em;color:#facc15;}
+.xh-warning-jp{font-family:"Shippori Mincho B1",serif;font-size:13px;font-weight:800;color:#fff;}
+.xh-warning-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:6px;font-size:11px;font-weight:700;color:#fde68a;}
+.xh-warning-meta b{font-size:13px;color:#fff;}
+.xh-hazard-level{color:#fca5a5;letter-spacing:.04em;}
+.xh-level-bars{display:inline-flex;gap:3px;vertical-align:middle;}
+.xh-level-bars i{display:block;width:14px;height:8px;background:#3f3f46;transform:skewX(-18deg);}
+.xh-level-bars i.on{background:#ef4444;box-shadow:0 0 7px rgba(239,68,68,.8);}
+
+/* B: プロフィールを開いた瞬間の EVA-UI Emergency + Alert Flash
+      Emergency 本体は intro-emergency.css の .eu-emg / .eu-emg-wall、
+      Alert Flash は thesis-alert.css の .eu-af を流用する。 */
+.eu-emg.xh-emg{
+  --eva-telop:"Barlow Condensed","Arial Narrow",sans-serif;
+  --eva-mincho:"Shippori Mincho B1",serif;
+  --eva-mono:"Share Tech Mono",ui-monospace,monospace;
+  --eva-wide:"Archivo","Arial Black",sans-serif;
+  --eu-ink:#f4e8dc;
+  --eu-surface:#0b0607;
+  --eu-accent:#f08724;
+  --eu-accent-ink:#060405;
+  --eu-alert:#e31c18;
+  --eu-alert-lift:#4a0700;
+  --eu-alert-glow:0 0 14px rgba(227,28,24,.55);
+  --eu-beat:500ms;
+  --xh-emg-af-top:13%;
+  --xh-emg-af-h:min(43vh,380px);
+  opacity:1;transition:opacity .45s ease;
+}
+.eu-emg.xh-emg.xh-emg-out{opacity:0;}
+.xh-emg .eu-emg-dock{z-index:7;}
+.xh-emg-af{
+  position:absolute;left:0;right:0;top:var(--xh-emg-af-top);height:var(--xh-emg-af-h);z-index:5;
+  overflow:hidden;pointer-events:none;
+  opacity:0;transform:translateY(10px) scaleY(.96);
+  transition:opacity .35s ease,transform .35s cubic-bezier(.23,1,.32,1);
+  box-shadow:0 0 0 2px #ff6a55,0 0 42px rgba(255,60,40,.5);
+}
+.xh-emg-af.on{opacity:1;transform:none;}
+.xh-emg-af .eu-af{pointer-events:none;}
+.xh-emg-caption{
+  position:absolute;left:50%;z-index:6;
+  top:calc(var(--xh-emg-af-top) + var(--xh-emg-af-h) + 18px);
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  width:max-content;max-width:min(92vw,940px);padding:10px 18px;
+  background:#0b0c0e;border:2px solid var(--xh-yellow);color:#fff3ee;
+  font-family:"Shippori Mincho B1",serif;font-weight:800;
+  font-size:clamp(15px,2.2vw,24px);line-height:1.4;letter-spacing:.02em;text-align:center;
+  box-shadow:0 8px 26px rgba(0,0,0,.45),inset 0 0 0 2px #111;
+  pointer-events:none;
+  opacity:0;transform:translateX(-50%) translateY(8px);
+  transition:opacity .35s ease .1s,transform .35s cubic-bezier(.23,1,.32,1) .1s;
+}
+.xh-emg-caption.on{opacity:1;transform:translateX(-50%) translateY(0);}
+.xh-emg-caption-warn{color:var(--xh-yellow);font-size:1.15em;line-height:1;flex:0 0 auto;}
+
+/* C: プレイ頻度カレンダーの12/24・25をハザード柄に */
+.fq-c.big.xh-fq{
+  position:relative;
+  background-image:repeating-linear-gradient(-45deg,rgba(11,12,14,.34) 0 4px,transparent 4px 8px);
+  box-shadow:inset 0 0 0 2px var(--xh-black),inset 0 0 0 4px var(--xh-yellow);
+}
+.fq-c:not(.big).xh-fq{
+  background-image:repeating-linear-gradient(-45deg,rgba(11,12,14,.34) 0 3px,transparent 3px 6px);
+  box-shadow:inset 0 0 0 1px var(--xh-black),inset 0 0 0 2px var(--xh-yellow);
+}
+
+@media (max-width:860px){
+  .xh-stamp{top:8px;right:8px;transform:rotate(-7deg) scale(.8);transform-origin:top right;}
+  .xh-warning{max-width:none;}
+}
+@media (max-width:520px){
+  .xh-stamp{transform:rotate(-7deg) scale(.7);}
+  .xh-emg{--xh-emg-af-top:11%;--xh-emg-af-h:40vh;}
+  .xh-emg-caption{top:calc(var(--xh-emg-af-top) + var(--xh-emg-af-h) + 14px);font-size:15px;padding:8px 12px;gap:6px;}
+  .xh-emg .eu-emg-dock{gap:8px 12px;padding-left:12px;padding-right:12px;}
+  .xh-emg .eu-emg-head{gap:8px;}
+  .xh-emg .eu-emg-msg{flex-basis:100%;font-size:11.5px;line-height:1.45;}
+}
+@media (max-height:640px){
+  .xh-emg{--xh-emg-af-top:7%;--xh-emg-af-h:34vh;}
+  .xh-emg-caption{top:calc(var(--xh-emg-af-top) + var(--xh-emg-af-h) + 12px);font-size:clamp(12px,2.6vw,18px);padding:7px 12px;gap:6px;}
+}
+@media (prefers-reduced-motion: reduce){
+  .xh-scan,.xh-beacon,.xh-beacon::before,.filter-btn.xh-chip,.xh-lock::before,.xh-lock::after,.xh-warning::before,.xh-warning::after{animation:none!important;}
+  .xh-scan{display:none;}
+  .xh-emg-af,.xh-emg-caption{transition:none!important;}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -2532,6 +2741,8 @@ html.intro-lock{overflow:hidden}
     </div>
   </div>
 </main>
+<!-- まる熊のEmergency演出用BGM: NERV 警報音 (https://www.youtube.com/watch?v=OvVUyGkn9NM) -->
+<audio id="xmasBgm" src="xmas-nerv-alarm.mp3" preload="auto" aria-hidden="true"></audio>
 <script src="heroes-meta.js"></script>
 <script src="players-data.js"></script>
 <script>
@@ -2675,7 +2886,12 @@ function statsFor(p){
 function focusPlayer(){return PLAYERS.find(p=>p.id===state.focus)||PLAYERS[0]}
 function renderSel(){
   const el=$('#pfSel'); if(!el)return;
-  el.innerHTML=PLAYERS.map(p=>`<button class="filter-btn ${p.id===state.focus?'active':''}" data-pid="${p.id}">${esc(p.name)}${p.tag?esc(p.tag):''}</button>`).join('');
+  el.innerHTML=PLAYERS.map(p=>{
+    const act=p.id===state.focus?'active':'';
+    const xh=xmasHazard(p);
+    if(!xh) return `<button class="filter-btn ${act}" data-pid="${p.id}">${esc(p.name)}${p.tag?esc(p.tag):''}</button>`;
+    return `<button class="filter-btn xh-chip ${act}" data-pid="${p.id}" data-xh-level="${xh.level}" title="12/24・25 プレイの危険人物（HAZARD LEVEL ${xh.level}）"><span class="xh-chip-in"><span class="xh-mark" aria-hidden="true">⚠</span>${esc(p.name)}${p.tag?esc(p.tag):''}</span></button>`;
+  }).join('');
 }
 function pfHeroes(p){
   const top=heroesOfRole(p,state.filter).slice(0,5);
@@ -3236,7 +3452,8 @@ function fqCalHtml(c) {
       if (!x.range) { g += '<i class="fq-c big out"></i>'; continue; }
       if (x.na) { g += `<i class="fq-c big na fq-cx" title="${esc(p.name)} ${x.md}: 記録なし(集計対象外)"></i>`; continue; }
       const sel = x.d === selD;
-      g += `<button type="button" class="fq-c big fq-cx ${x.l ? 'l' + x.l : ''}${sel ? ' sel' : ''}" data-fqd="${x.d}" aria-pressed="${sel ? 'true' : 'false'}" aria-label="${esc(p.name)} ${x.md}(${FQ_DOW[i]}): ${x.n}試合" title="${esc(p.name)} ${x.md}(${FQ_DOW[i]}): ${x.n}試合 ・ クリックでこの日の戦績"></button>`;
+      const xhFq = /-12-(24|25)$/.test(x.d) ? ' xh-fq' : '';
+      g += `<button type="button" class="fq-c big fq-cx ${x.l ? 'l' + x.l : ''}${sel ? ' sel' : ''}${xhFq}" data-fqd="${x.d}" aria-pressed="${sel ? 'true' : 'false'}" aria-label="${esc(p.name)} ${x.md}(${FQ_DOW[i]}): ${x.n}試合" title="${esc(p.name)} ${x.md}(${FQ_DOW[i]}): ${x.n}試合 ・ クリックでこの日の戦績${xhFq ? ' ・ クリスマス' : ''}"></button>`;
     }
   }
   const avg = c.plays ? c.total / c.plays : 0;
@@ -3297,7 +3514,7 @@ function fqTeamHtml(d) {
   const rows = d.rows.map((r) => {
     const cells = r.cells.map((c) => c.na
       ? `<i class="fq-c fq-cx na${r.on ? ' on' : ''}" title="${esc(r.p.name)} ${c.md}: 記録なし(集計対象外)"></i>`
-      : `<i class="fq-c fq-cx ${c.l ? 'l' + c.l : ''}${r.on ? ' on' : ''}" title="${esc(r.p.name)} ${c.md}: ${c.n}試合"></i>`).join('');
+      : `<i class="fq-c fq-cx ${c.l ? 'l' + c.l : ''}${r.on ? ' on' : ''}${/-12-(24|25)$/.test(c.d) ? ' xh-fq' : ''}" title="${esc(r.p.name)} ${c.md}: ${c.n}試合${/-12-(24|25)$/.test(c.d) ? ' ・ クリスマス' : ''}"></i>`).join('');
     const tot = `<span class="fq-tot" title="直近${d.n}日の合計試合数 / プレイした日数${r.na ? ` / 記録なし${r.na}日` : ''}">${r.total}<u>試合</u><u>/${r.plays}日</u></span>`;
     return `<div class="fq-nm${r.on ? ' on' : ''}"><span class="pl-av fq-face">${faceMarkup(r.p)}</span><span class="fq-name">${esc(r.p.name)}</span>${tot}</div>${cells}`;
   }).join('');
@@ -3327,6 +3544,273 @@ function renderFreq() {
   box.innerHTML = `<div class="fq">${cal ? fqCalHtml(cal) : ''}${fqTeamHtml(team)}</div>`;
 }
 
+/* =====================================================================
+ * クリスマスOWプレイヤー: ハザードVFX (A+B+C)
+ * 12/24・12/25 にプレイしたプレイヤーを「危険人物」として演出する。
+ * プレイ日は fqDayMap(前日との差分)の、その日の試合数 m で判定する。
+ * データは recent に残る約30日間だけ判定できる。
+ * =================================================================== */
+const XH_CACHE = new WeakMap();
+const XH_LAST = { id: '' };
+function xmasHazard(p) {
+  if (!p) return null;
+  if (XH_CACHE.has(p)) return XH_CACHE.get(p);
+  let res = null;
+  try {
+    const days = fqDayMap(p).days || {};
+    let eve = 0, day = 0;
+    for (const d of Object.keys(days)) {
+      if (!/-12-(24|25)$/.test(d)) continue;
+      const m = Math.max(0, Number(days[d] && days[d].m) || 0);
+      if (/-12-24$/.test(d)) eve += m; else day += m;
+    }
+    const total = eve + day;
+    if (total > 0) {
+      const dayCount = (eve > 0 ? 1 : 0) + (day > 0 ? 1 : 0);
+      const level = Math.min(3, 1 + (dayCount > 1 ? 1 : 0) + (total >= 5 ? 1 : 0));
+      res = {
+        eve, day, total, dayCount, level,
+        days: [eve > 0 ? '12/24' : '', day > 0 ? '12/25' : ''].filter(Boolean)
+      };
+    }
+  } catch (e) { res = null; }
+  XH_CACHE.set(p, res);
+  return res;
+}
+function xmasMarkHtml() {
+  return '<span class="xh-mark xh-mark-inline" title="12/24・25 プレイの危険人物" aria-hidden="true">⚠</span>';
+}
+function xmasWarnHtml(xh) {
+  const bars = [1, 2, 3].map(n => `<i${n <= xh.level ? ' class="on"' : ''}></i>`).join('');
+  return `<div class="xh-warning" role="note" aria-label="WARNING クリスマスにオーバーウォッチをプレイする危険人物">
+    <div class="xh-warning-head"><span class="xh-warn-icon" aria-hidden="true">⚠</span><span class="xh-warning-title">WARNING</span><span class="xh-warning-jp">クリスマスOW危険人物</span></div>
+    <div class="xh-warning-meta"><span>12/24 <b>${xh.eve}</b>試合</span><span>12/25 <b>${xh.day}</b>試合</span><span class="xh-hazard-level">HAZARD LEVEL <b>${xh.level}</b>/3</span><span class="xh-level-bars" aria-hidden="true">${bars}</span></div>
+  </div>`;
+}
+
+/* EVA-UI Emergency の六角ウォールを生成する（MIT / 起動演出 案18 と共用）。
+   以前は intro-emergency.js 側にだけあったため、旧SWキャッシュのJSが
+   読み込まれるとプロフィール側のウォールが空になっていた。
+   index.html 側に持つことで、外部JSのキャッシュ状態に左右されずに描画する。 */
+const XH_HEX_HH = 100 * Math.sqrt(3); /* 幅200のプレートに対する六角形の高さ */
+function xmasMulberry32(seed) {
+  let a = seed >>> 0;
+  return function () {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function xmasHexSvg(size, h) {
+  const HH = XH_HEX_HH;
+  const hex = '50,0 150,0 200,' + (HH / 2).toFixed(1) + ' 150,' + HH.toFixed(1) +
+    ' 50,' + HH.toFixed(1) + ' 0,' + (HH / 2).toFixed(1);
+  const up = '100,' + (HH * 0.1).toFixed(1) + ' 130,' + (HH * 0.38).toFixed(1) +
+    ' 70,' + (HH * 0.38).toFixed(1);
+  const down = '70,' + (HH * 0.62).toFixed(1) + ' 130,' + (HH * 0.62).toFixed(1) +
+    ' 100,' + (HH * 0.9).toFixed(1);
+  return '<svg class="eu-hex" data-tone="red" data-ignite width="' + size.toFixed(1) +
+    '" height="' + h.toFixed(1) + '" viewBox="0 0 200 ' + HH.toFixed(1) + '" aria-hidden="true">' +
+    '<polygon class="eu-hex-plate" points="' + hex + '"/>' +
+    '<polygon class="eu-hex-mark" points="' + up + '"/>' +
+    '<polygon class="eu-hex-mark" points="' + down + '"/>' +
+    '<text class="eu-hex-word" x="100" y="' + (HH / 2).toFixed(1) +
+    '" text-anchor="middle" dominant-baseline="central" textLength="164" lengthAdjust="spacingAndGlyphs">EMERGENCY</text>' +
+    '</svg>';
+}
+function xmasBuildEmergencyWall(wall, igniteMs) {
+  if (!wall) return;
+  const ignite = (typeof igniteMs === 'number' && isFinite(igniteMs)) ? Math.max(0, igniteMs) : 2000;
+  const vw = window.innerWidth, vh = window.innerHeight;
+  if (!vw || !vh) return;
+  const S = Math.max(96, Math.min(vw / 8.2, 210));
+  const HH = XH_HEX_HH;
+  const H = (S * HH) / 200;
+  const gap = 0.05;
+  const pitchY = H + S * gap;
+  const pitchX = (pitchY * Math.sqrt(3)) / 2;
+  const cols = Math.ceil(vw / pitchX / 2) + 1;
+  const rows = Math.ceil(vh / pitchY / 2) + 1;
+  const rand = xmasMulberry32(1995);
+  const tiles = [];
+  for (let c = -cols; c <= cols; c++) {
+    const drop = ((c % 2) + 2) % 2 ? pitchY / 2 : 0;
+    for (let r = -rows; r <= rows; r++) {
+      const cx = vw / 2 + c * pitchX;
+      const cy = vh / 2 + r * pitchY + drop;
+      const x = cx - S / 2, y = cy - H / 2;
+      if (x + S < 0 || y + H < 0 || x > vw || y > vh) continue;
+      tiles.push({ x, y, hi: (0.95 + rand() * 0.05).toFixed(2) });
+    }
+  }
+  /* scatter: 7個のクラスタ種から近い順に点灯（EVA-UIと同じ） */
+  const seeds = [];
+  for (let s = 0; s < 7; s++) seeds.push([rand(), rand()]);
+  const scored = tiles.map((t) => {
+    const nx = (t.x + S / 2) / vw;
+    const ny = (t.y + H / 2) / vh;
+    let d = 1e9;
+    for (let k = 0; k < seeds.length; k++) {
+      const dx = nx - seeds[k][0];
+      const dy = (ny - seeds[k][1]) * (vh / vw);
+      const dd = Math.sqrt(dx * dx + dy * dy);
+      if (dd < d) d = dd;
+    }
+    return { t, score: d * 2.4 + rand() * 0.35 };
+  }).sort((a, b) => a.score - b.score);
+  const n = scored.length;
+  let html = '';
+  for (let i = 0; i < n; i++) {
+    const t = scored[i].t;
+    const u = n > 1 ? i / (n - 1) : 0;
+    const delay = Math.round((ignite * Math.pow(u, 0.62)) / 40) * 40;
+    html += '<div class="eu-emg-tile" style="left:' + t.x.toFixed(1) + 'px;top:' + t.y.toFixed(1) +
+      'px;--emg-d:' + delay + 'ms;--emg-hi:' + t.hi + '">' + xmasHexSvg(S, H) + '</div>';
+  }
+  wall.innerHTML = html;
+}
+window.evaEmergencyBuildWall = xmasBuildEmergencyWall;
+
+/* Emergency 演出の BGM: NERV 警報音（xmas-nerv-alarm.mp3）。
+   演出開始で先頭からフェードイン、終了時にフェードアウトして停止する。 */
+const XH_BGM = { VOL: 0.55, START: 0.4, FADE_IN: 500, FADE_OUT: 450 };
+let xmasBgmTimer = 0;
+function xmasBgmFade(to, ms, stopAfter) {
+  const a = document.getElementById('xmasBgm');
+  if (!a) return;
+  clearInterval(xmasBgmTimer);
+  const from = a.volume;
+  const t0 = performance.now();
+  xmasBgmTimer = setInterval(() => {
+    const k = Math.min(1, (performance.now() - t0) / ms);
+    try { a.volume = Math.max(0, Math.min(1, from + (to - from) * k)); } catch (e) {}
+    if (k >= 1) {
+      clearInterval(xmasBgmTimer);
+      xmasBgmTimer = 0;
+      if (stopAfter) { try { a.pause(); a.currentTime = 0; } catch (e) {} }
+    }
+  }, 30);
+}
+function xmasBgmStart() {
+  const a = document.getElementById('xmasBgm');
+  if (!a) return;
+  clearInterval(xmasBgmTimer);
+  xmasBgmTimer = 0;
+  try {
+    a.pause();
+    a.currentTime = XH_BGM.START;
+    a.volume = 0;
+    const p = a.play();
+    if (p && p.catch) p.catch(() => {});
+  } catch (e) {}
+  xmasBgmFade(XH_BGM.VOL, XH_BGM.FADE_IN, false);
+}
+function xmasBgmStop() {
+  xmasBgmFade(0, XH_BGM.FADE_OUT, true);
+}
+
+/* まる熊のプロフィールを開いた瞬間の EVA-UI Emergency + Alert Flash。
+   流れ:
+     0.0s〜     六角ウォールが画面全体を埋める（EVA-UI Emergency の点灯）
+     2.24s〜    ドック表示（非常事態 / EMERGENCY / ACKNOWLEDGE）
+     2.8s〜7.2s その上に Alert Flash (emergency / contained) + 検出メッセージ
+                 （表示時間を2.4秒 → 4.4秒に延長）
+     7.2s〜     Alert Flash が引いて、再び六角ウォール全面＋ドック
+     7.6s〜     約0.45秒でフェードしてプロフィールへ
+   ACKNOWLEDGE / Escape でいつでも閉じられる。 */
+const XH_EMG = { IGNITE: 2000, SETTLE: 240, AF_DELAY: 2800, AF_HIDE: 7200, CLOSE: 7600, FADE: 450 };
+const XH_EMG_MSG = 'このプレイヤーはクリスマスにてOverwatchのプレイを検出しました';
+function xmasPlayAlert(p, xh) {
+  if (!document.body || !p || !xh) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (document.getElementById('xmasEmg')) return;
+
+  const full = XH_EMG.IGNITE + XH_EMG.SETTLE;
+  const dayCode = xh.days.map(d => d.replace('/', '.')).join('–');
+  const words = Array(6).fill('<span class="eu-af-word">CHRISTMAS OW DETECTED</span>').join('');
+  const plates = Array(8).fill('<span class="eu-af-plate">検出</span>').join('');
+  const afHtml = `<div class="eu-af" data-variant="emergency" data-contained style="--af-blink:0.55s;--af-scroll:4s">
+      <div class="eu-af-row eu-af-row-top"><div class="eu-af-chev eu-af-blinker" data-dir="up"></div><div class="eu-af-plates">${plates}</div></div>
+      <div class="eu-af-band"><div class="eu-af-track">${words}</div></div>
+      <div class="eu-af-row eu-af-row-bot"><div class="eu-af-chev eu-af-blinker" data-dir="down"></div><div class="eu-af-plates">${plates}</div></div>
+    </div>`;
+  const prevFocus = document.activeElement;
+  const overlay = document.createElement('div');
+  overlay.className = 'eu-emg xh-emg';
+  overlay.id = 'xmasEmg';
+  overlay.setAttribute('role', 'dialog');
+  overlay.setAttribute('aria-modal', 'true');
+  overlay.setAttribute('aria-labelledby', 'xmasEmgTitle');
+  overlay.setAttribute('aria-describedby', 'xmasEmgCaption');
+  overlay.setAttribute('tabindex', '-1');
+  overlay.style.setProperty('--emg-full', full + 'ms');
+  overlay.innerHTML = `
+    <div class="eu-emg-wall" data-pulse="strobe" aria-hidden="true"></div>
+    <div class="eu-emg-crt" aria-hidden="true"></div>
+    <div class="xh-emg-af" aria-hidden="true"></div>
+    <div class="xh-emg-caption" id="xmasEmgCaption" role="note"><span class="xh-emg-caption-warn" aria-hidden="true">⚠</span><span>${XH_EMG_MSG}</span></div>
+    <div class="eu-emg-dock">
+      <div class="eu-emg-head">
+        <span class="eu-emg-jp" aria-hidden="true">非常事態</span>
+        <div class="eu-emg-title" id="xmasEmgTitle">EMERGENCY</div>
+        <span class="eu-emg-code">XMAS-OW // ${dayCode}</span>
+      </div>
+      <p class="eu-emg-msg">対象: ${esc(p.name)} ／ ${xh.days.join('・')} プレイ ・ HAZARD LEVEL ${xh.level}</p>
+      <button type="button" class="eu-btn eu-emg-ack" data-variant="emergency" id="xmasEmgAck">ACKNOWLEDGE</button>
+    </div>`;
+  document.body.appendChild(overlay);
+  document.documentElement.classList.add('intro-lock');
+  xmasBuildEmergencyWall(overlay.querySelector('.eu-emg-wall'), XH_EMG.IGNITE);
+  xmasBgmStart();
+
+  const stage = overlay.querySelector('.xh-emg-af');
+  const caption = overlay.querySelector('.xh-emg-caption');
+  const ack = overlay.querySelector('#xmasEmgAck');
+  let closing = false;
+  const timers = [];
+  function close() {
+    if (closing) return;
+    closing = true;
+    xmasBgmStop();
+    timers.forEach(clearTimeout);
+    timers.length = 0;
+    document.removeEventListener('keydown', onKey);
+    overlay.removeEventListener('click', onOverlayClick);
+    overlay.classList.add('xh-emg-out');
+    setTimeout(() => {
+      if (overlay.parentNode) overlay.remove();
+      document.documentElement.classList.remove('intro-lock');
+      if (prevFocus && typeof prevFocus.focus === 'function' && document.contains(prevFocus)) {
+        try { prevFocus.focus({ preventScroll: true }); } catch (err) { try { prevFocus.focus(); } catch (err2) {} }
+      }
+    }, XH_EMG.FADE);
+  }
+  function onKey(e) {
+    if (e.key === 'Escape') { e.preventDefault(); close(); }
+    else if (e.key === 'Tab') { e.preventDefault(); try { ack.focus({ preventScroll: true }); } catch (err) { ack.focus(); } }
+  }
+  function onOverlayClick(e) {
+    if (e.target.closest && e.target.closest('#xmasEmgAck')) { e.preventDefault(); close(); }
+  }
+  overlay.addEventListener('click', onOverlayClick);
+  document.addEventListener('keydown', onKey);
+  try { overlay.focus({ preventScroll: true }); } catch (err) { overlay.focus(); }
+  timers.push(setTimeout(() => {
+    if (closing) return;
+    stage.innerHTML = afHtml;
+    stage.classList.add('on');
+    caption.classList.add('on');
+  }, XH_EMG.AF_DELAY));
+  timers.push(setTimeout(() => {
+    if (closing) return;
+    stage.classList.remove('on');
+    caption.classList.remove('on');
+  }, XH_EMG.AF_HIDE));
+  timers.push(setTimeout(close, XH_EMG.CLOSE));
+}
+
 function renderProfile(p){
   /* プレイヤーごとの外部リンクアイコン(ランクのとなり・クリックで開く)。
      players-data.js は update.mjs が自動生成するので、ここ(手書き側)に持つ */
@@ -3342,6 +3826,12 @@ function renderProfile(p){
   const ph=pfHeroes(p);
   const tier=tierPill(p);
   const title=p.title?`<div class="pf-title">🏷 「${esc(p.title)}」</div>`:'';
+  const xh=xmasHazard(p);
+  if(xh){
+    if(XH_LAST.id!==p.id){ XH_LAST.id=p.id; xmasPlayAlert(p,xh); }
+  }else{
+    XH_LAST.id='';
+  }
   const s=statsFor(p);
   const f=state.filter;
   const noteParts=[];
@@ -3362,16 +3852,20 @@ function renderProfile(p){
       </div>`;};
   const roleBoxes=roleSummaryKeys(p).map(k=>sum(k)).join('');
   const pb=$('#profileBox');
+  pb.classList.remove('xh-profile','xh-level-1','xh-level-2','xh-level-3');
+  if(xh) pb.classList.add('xh-profile','xh-level-'+xh.level);
   if(p.namecard){
     pb.style.backgroundImage=`linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.78)),url("${p.namecard}")`;
     pb.style.backgroundSize='cover';pb.style.backgroundPosition='center';pb.style.backgroundRepeat='no-repeat';
   }else{pb.style.backgroundImage='none';}
   $('#profileBox').innerHTML=`
-    <div class="avatar-lg">${faceMarkup(p)}</div>
+    ${xh?`<div class="xh-lock" aria-hidden="true"></div><i class="xh-scan" aria-hidden="true"></i>`:''}
+    <div class="avatar-lg${xh?' xh-avatar':''}">${faceMarkup(p)}${xh?'<span class="xh-beacon" aria-hidden="true"></span>':''}</div>
     <div class="pf-main">
       <div class="pf-name">${esc(p.name)}${p.tag?`<span class="pf-tag">${esc(p.tag)}</span>`:''}
       </div>
       ${title}
+      ${xh?xmasWarnHtml(xh):''}
       <div class="pf-rank">
         <span class="rank-pill rank-role ${roleCls(p.role)}">${roleIcon(p.role)} ${p.role}</span>
         ${tier}${extHtml}
@@ -3388,7 +3882,8 @@ function renderProfile(p){
       <div class="stat-box"><div class="k">KDA</div><div class="v">${fmt2(s.kda)}</div><div class="s">${fmt1(s.elim)} ELIM${s.deaths!=null?` / ${fmt1(s.deaths)} DEATH`:''}</div></div>
       <div class="stat-box"><div class="k">Time</div><div class="v">${fmtTime(s.time)}</div><div class="s">プレイ時間</div></div>
       ${roleBoxes}
-    </div>`;
+    </div>
+    ${xh?'<div class="xh-stamp" aria-hidden="true"><span>指定危険人物</span><small>CHRISTMAS OW 12.24–25</small></div>':''}`;
   rsHtml(p);   // 直近の戦績(要約カードの外・独立カードに描画)
   renderFreq(); // プレイ頻度(コントリビューショングラフ: 全プレイヤー) 
 }
@@ -3406,6 +3901,7 @@ function heroesCell(p){
 function playerCard(p){
   const o=statsFor(p);
   const f=state.filter;
+  const xh=xmasHazard(p);
   const kpi=(k,v,s)=>`<div class="pc-kpi"><div class="k">${k}</div><div class="v">${v}</div><div class="s" style="font-size:9.5px;color:#9ca3af">${s||''}</div></div>`;
   const chips=[];
   chips.push(`<span class="rank-pill rank-role ${roleCls(p.role)}">${roleIcon(p.role)} ${p.role}</span>`);
@@ -3421,7 +3917,7 @@ function playerCard(p){
     <div class="pc-head">
       <span class="pc-av ${roleCls(p.role)}">${faceMarkup(p)}</span>
       <div class="pc-id">
-        <div class="pc-name">${esc(p.name)}${p.tag?`<span class="pf-tag">${esc(p.tag)}</span>`:''}</div>
+        <div class="pc-name">${esc(p.name)}${p.tag?`<span class="pf-tag">${esc(p.tag)}</span>`:''}${xh?xmasMarkHtml():''}</div>
         ${p.title?`<div class="pf-title">🏷 「${esc(p.title)}」</div>`:''}
         <div class="pc-meta">${chips.join('')}</div>
       </div>
@@ -3441,9 +3937,10 @@ function playerCard(p){
 }
 function playerCell(p,i){
   const avCls=['','d2','d3','d4','d5','d6'];
+  const xh=xmasHazard(p);
   return `<div class="pl-cell">
-      <span class="pl-av ${avCls[i]||''}">${faceMarkup(p)}</span>
-      <span class="pl-name">${esc(p.name)}${p.tag?`<span class="pl-tag">${esc(p.tag)}</span>`:''}</span>
+      <span class="pl-av ${avCls[i]||''}${xh?' xh-av':''}">${faceMarkup(p)}</span>
+      <span class="pl-name">${esc(p.name)}${p.tag?`<span class="pl-tag">${esc(p.tag)}</span>`:''}</span>${xh?xmasMarkHtml():''}
       <span class="chev">▼</span>
     </div>`;
 }
@@ -3550,7 +4047,8 @@ function easyBadge(slug) {
 }
 function scoreOf(p, slug) { const pool = p && (state.mode === 'all' ? (p.bscoreAll || p.bscore) : p.bscore); return pool && pool[slug] ? pool[slug] : null; }
 function powerName(p) {
-  return `<div class="pl-cell"><span class="pl-av ${roleCls(p.role)}">${faceMarkup(p)}</span><span class="pl-name" style="cursor:default">${esc(p.name)}</span></div>`;
+  const xh=xmasHazard(p);
+  return `<div class="pl-cell"><span class="pl-av ${roleCls(p.role)}${xh?' xh-av':''}">${faceMarkup(p)}</span><span class="pl-name" style="cursor:default">${esc(p.name)}</span>${xh?xmasMarkHtml():''}</div>`;
 }
 function heroRowsV6() {
   const map = new Map();
@@ -6037,6 +6535,15 @@ $('#pfSel').addEventListener('click',e=>{
   state.focus=b.dataset.pid;
   $('#pfSel').querySelectorAll('.filter-btn').forEach(x=>x.classList.toggle('active',x===b));
   renderProfile(focusPlayer());
+  /* すでに同じプレイヤーが選ばれている場合も、クリックで Emergency を再生する */
+  const xp=focusPlayer(), xh=xmasHazard(xp);
+  if(xh) xmasPlayAlert(xp, xh);
+});
+/* 危険人物のプロフィール本体をクリックしたときも Emergency を再生 */
+$('#profileBox').addEventListener('click',e=>{
+  if(e.target.closest('a,button'))return;
+  const xp=focusPlayer(), xh=xmasHazard(xp);
+  if(xh) xmasPlayAlert(xp, xh);
 });
 /* プレイ頻度カレンダーのマス = その日の戦績を表示(もう一度クリックで解除) */
 $('#freqBox').addEventListener('click',e=>{

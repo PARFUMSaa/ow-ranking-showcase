@@ -351,6 +351,24 @@ const state = {
 - 案18 の ACKNOWLEDGE ボタンのみ演出を早期終了できる(他の案の「クリックでスキップ不可」は維持)
 - 演出の文言・タイミングは `index.html` の `.iv18` と `intro-emergency.js` の `IGNITE` / `SETTLE`、`intro-emergency.css` の `#owIntro[data-v="18"]` / `.iv18` で調整
 
+### クリスマスOWプレイヤー: ハザードVFX
+- 対象: `players-data.js` の `recent`(日次スナップショット)を `fqDayMap` と同じ前日差分で集計し、**12/24 または 12/25 に1試合以上プレイしたプレイヤー**(年は問わず月日で判定)。`xmasHazard(p)` が `{ eve, day, total, level, days }` を返す
+- 危険度: `1 + 両日プレイ + 合計5試合以上`(最大3)。`recent` の保持期間(約30日)だけ有効
+- 現在のデータでは **まる熊**(12/25 に1試合)のみ該当(2026-12-25 時点)
+- 表示:
+  - プレイヤーチップ: 黄黒ハザードの縁取り + ⚠(`.xh-chip`)
+  - ランキング表・ヒーロー別ランキングのアバター: 黄色リング(`.xh-av`) + ⚠マーク
+  - プロフィール(`#profileBox.xh-profile`): 上下のハザードテープ、赤黒い封鎖オーバーレイ、スキャンライン、回転警告灯、`指定危険人物` の赤判子、警告票(12/24・25の試合数 / HAZARD LEVEL)
+  - プレイ頻度カレンダー: 12/24・25 のマスをハザード柄に(`.xh-fq`)
+- プロフィールを開いた瞬間(フォーカス変更、チップ再クリック、プロフィール本体クリック)に **EVA-UI Emergency + Alert Flash** の全画面演出(`#xmasEmg`):
+  - Emergency: `intro-emergency.css` の `.eu-emg` を使い、六角ウォールの生成は `index.html` 側の `xmasBuildEmergencyWall`(`window.evaEmergencyBuildWall` として 起動演出 案18 と共用)が担当。**0〜2秒で六角タイルが画面全体を埋め**、`data-pulse="strobe"` で明滅。2.24秒に下部ドック(`非常事態 / EMERGENCY / XMAS-OW // 12.25`、対象と HAZARD LEVEL、`ACKNOWLEDGE`)が現れる
+  - 2.8秒〜7.2秒: **Alert Flash (emergency / contained)** を中央に重ね、`CHRISTMAS OW DETECTED` のマーキー、`検出` プレート、赤いシェブロンテープを表示。その下に「このプレイヤーはクリスマスにてOverwatchのプレイを検出しました」の検出メッセージを表示（表示時間を 2.4秒 → 4.4秒に延長）
+  - 7.2秒で Alert Flash が引いて、再び六角ウォール全面＋ドック。7.6秒から0.45秒フェードしてプロフィールを見せる(全体で約8秒)。`ACKNOWLEDGE` / `Escape` でいつでも閉じられる。開いている間は `intro-lock` でスクロールを固定し、閉じたら元のフォーカスへ戻す
+  - 壁ビルダーを `index.html` 側に置いたのは、旧 Service Worker キャッシュの `intro-emergency.js` が読み込まれてもウォールが空にならないようにするため。`intro-emergency.js` は起動演出 案18 のウォールを `window.evaEmergencyBuildWall` で初期化するだけ
+- BGM: `xmas-nerv-alarm.mp3`（YouTube「NERV 警報音」 https://www.youtube.com/watch?v=OvVUyGkn9NM の音声、12.6秒）を `#xmasBgm` で再生。演出開始時に 0.4 秒地点から音量 0.55 でフェードインし、終了時に 0.45 秒でフェードアウトして停止する。`prefers-reduced-motion` では演出ごとスキップするため鳴らない。Service Worker の SHELL にも追加しオフライン再生に対応
+- ハザードテープ(チップの縁・プロフィール上下・警告票)は、`-45deg` の縞を `P√2` 四方のタイルで継ぎ目なく流す(`xhTape18` / `xhTape20` / `xhTape16`。周期 18/20/16px、2.2s / 2.2s / 1.8s)
+- `prefers-reduced-motion` では Emergency 演出を出さず、スキャンライン・警告灯の回転・テープの流れを停止(静的な装飾は残す)
+
 ---
 
 ## 10. 運用手順
