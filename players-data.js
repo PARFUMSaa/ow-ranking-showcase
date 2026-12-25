@@ -1,7 +1,7 @@
 'use strict';
 
 /* 生成データ: update.mjs が自動生成(手編集は上書き) ・ 元データ: OverFast API */
-const LAST_UPDATED_ISO = "2026-12-24T21:12:12.826Z";
+const LAST_UPDATED_ISO = "2026-12-25T02:18:27.673Z";
 /* ライバル・プレイ(コンペティティブ)のみ */
 const PLAYERS_COMP = [
   {
@@ -5087,7 +5087,7 @@ const PLAYERS_COMP = [
     "endorse": 3,
     "title": ":3",
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/69a76a0661a09ffb7f2442e03d41c8e470c33c2c5af515f167d5bdf73029a938.png",
-    "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7f989ac3f08a009ca9b9a1bfb589b292f0538f38447081284aa12cb4c717bb1e.png",
+    "namecard": "",
     "role": "Damage",
     "ranks": {
       "Tank": null,
@@ -6082,7 +6082,7 @@ const PLAYERS_COMP = [
     "endorse": 3,
     "title": null,
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/bd0a417698c574610490db6300f42f8b555b8e870b9bfda47618039b942c97a3.png",
-    "namecard": "",
+    "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/1c02788d773574ad639a4330d5e6751cec68b6fecbcd4255abc33fc55fe16c7c.png",
     "role": "Support",
     "ranks": {
       "Tank": null,
@@ -9711,7 +9711,7 @@ const PLAYERS_COMP = [
     "endorse": 2,
     "title": null,
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7d6e44a87fed392a39667dc8d80b492523725e87aa242e6d60863eab32efe13f.png",
-    "namecard": "",
+    "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4593e1d88c0bd3c5d933a1cd1857232f499be6ced5f269d5cc5cf2415e00b15e.png",
     "role": "Support",
     "ranks": {
       "Tank": null,
@@ -13947,7 +13947,7 @@ const PLAYERS_COMP = [
     "endorse": 3,
     "title": null,
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4a8e450033113f4314216a457fc7961a3740b41249692c6232b5589e74c5f534.png",
-    "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d7fe48012a3cf539649c1ec884399874eef1c3a761db698a09dc695a57f0f914.png",
+    "namecard": "",
     "role": "Support",
     "ranks": {
       "Tank": {
@@ -34259,7 +34259,7 @@ const PLAYERS_ALL = [
     "endorse": 3,
     "title": ":3",
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/69a76a0661a09ffb7f2442e03d41c8e470c33c2c5af515f167d5bdf73029a938.png",
-    "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7f989ac3f08a009ca9b9a1bfb589b292f0538f38447081284aa12cb4c717bb1e.png",
+    "namecard": "",
     "role": "Damage",
     "ranks": {
       "Tank": null,
@@ -39235,7 +39235,7 @@ const PLAYERS_ALL = [
     "endorse": 3,
     "title": null,
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/bd0a417698c574610490db6300f42f8b555b8e870b9bfda47618039b942c97a3.png",
-    "namecard": "",
+    "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/1c02788d773574ad639a4330d5e6751cec68b6fecbcd4255abc33fc55fe16c7c.png",
     "role": "Support",
     "ranks": {
       "Tank": null,
@@ -53203,7 +53203,7 @@ const PLAYERS_ALL = [
     "endorse": 2,
     "title": null,
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7d6e44a87fed392a39667dc8d80b492523725e87aa242e6d60863eab32efe13f.png",
-    "namecard": "",
+    "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4593e1d88c0bd3c5d933a1cd1857232f499be6ced5f269d5cc5cf2415e00b15e.png",
     "role": "Support",
     "ranks": {
       "Tank": null,
@@ -63658,7 +63658,7 @@ const PLAYERS_ALL = [
     "endorse": 3,
     "title": null,
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4a8e450033113f4314216a457fc7961a3740b41249692c6232b5589e74c5f534.png",
-    "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d7fe48012a3cf539649c1ec884399874eef1c3a761db698a09dc695a57f0f914.png",
+    "namecard": "",
     "role": "Support",
     "ranks": {
       "Tank": {
