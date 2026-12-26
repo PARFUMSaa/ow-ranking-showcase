@@ -1,7 +1,7 @@
 'use strict';
 
 /* 生成データ: update.mjs が自動生成(手編集は上書き) ・ 元データ: OverFast API */
-const LAST_UPDATED_ISO = "2026-12-26T09:35:10.197Z";
+const LAST_UPDATED_ISO = "2026-12-26T16:06:49.050Z";
 /* ライバル・プレイ(コンペティティブ)のみ */
 const PLAYERS_COMP = [
   {
@@ -173,8 +173,8 @@ const PLAYERS_COMP = [
         }
       },
       "ashe": {
-        "finalScore": 38.01,
-        "battleScore": 33.6,
+        "finalScore": 38.22,
+        "battleScore": 33.78,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -213,8 +213,8 @@ const PLAYERS_COMP = [
         }
       },
       "cassidy": {
-        "finalScore": 50.42,
-        "battleScore": 44.57,
+        "finalScore": 50.73,
+        "battleScore": 44.84,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 4,
@@ -233,8 +233,8 @@ const PLAYERS_COMP = [
         }
       },
       "doctrine": {
-        "finalScore": 32.63,
-        "battleScore": 38.39,
+        "finalScore": 32.65,
+        "battleScore": 38.41,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 4,
@@ -253,8 +253,8 @@ const PLAYERS_COMP = [
         }
       },
       "reaper": {
-        "finalScore": 53.32,
-        "battleScore": 30.83,
+        "finalScore": 53.23,
+        "battleScore": 30.68,
         "coeff": 1.33,
         "matchCoef": 0.92,
         "gamesPlayed": 1,
@@ -290,11 +290,13 @@ const PLAYERS_COMP = [
           "as10": 0,
           "wa": 37,
           "ca": 23
-        }
+        },
+        "rankDelta": 1,
+        "rankDeltaPower": 1
       },
       "sierra": {
-        "finalScore": 42.71,
-        "battleScore": 37.75,
+        "finalScore": 41.94,
+        "battleScore": 37.07,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 2,
@@ -310,7 +312,9 @@ const PLAYERS_COMP = [
           "as10": 1.43,
           "wa": 27,
           "ca": 12
-        }
+        },
+        "rankDelta": -1,
+        "rankDeltaPower": -1
       },
       "sojourn": {
         "finalScore": 54.74,
@@ -354,39 +358,6 @@ const PLAYERS_COMP = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 26,
-        "w": 8,
-        "l": 18,
-        "t": 14308,
-        "k": 2.07,
-        "tot": {
-          "e": 401,
-          "a": 0,
-          "dd": 194,
-          "dm": 244566,
-          "he": 51606
-        },
-        "r": {
-          "Tank": null,
-          "Damage": "platinum-5",
-          "Support": null
-        },
-        "s": {
-          "anran": 58,
-          "ashe": 37.9,
-          "bastion": 58.3,
-          "cassidy": 48.8,
-          "doctrine": 33.2,
-          "reaper": 48.7,
-          "shion": 42.3,
-          "sierra": 42.2,
-          "sojourn": 54.9,
-          "soldier-76": 47.7
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -1343,6 +1314,39 @@ const PLAYERS_COMP = [
           "sojourn": 54.7,
           "soldier-76": 46.2
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 26,
+        "w": 8,
+        "l": 18,
+        "t": 14308,
+        "k": 2.07,
+        "tot": {
+          "e": 401,
+          "a": 0,
+          "dd": 194,
+          "dm": 244566,
+          "he": 51606
+        },
+        "r": {
+          "Tank": null,
+          "Damage": "platinum-5",
+          "Support": null
+        },
+        "s": {
+          "anran": 54.7,
+          "ashe": 38.2,
+          "bastion": 57.8,
+          "cassidy": 50.7,
+          "doctrine": 32.7,
+          "reaper": 53.2,
+          "shion": 42.3,
+          "sierra": 41.9,
+          "sojourn": 54.7,
+          "soldier-76": 46.2
+        }
       }
     ]
   },
@@ -1531,8 +1535,8 @@ const PLAYERS_COMP = [
         }
       },
       "echo": {
-        "finalScore": 51.31,
-        "battleScore": 45.36,
+        "finalScore": 50.42,
+        "battleScore": 44.57,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -1548,7 +1552,9 @@ const PLAYERS_COMP = [
           "as10": 0,
           "wa": 21,
           "ca": 14
-        }
+        },
+        "rankDelta": -1,
+        "rankDeltaPower": -1
       },
       "genji": {
         "finalScore": 37.27,
@@ -1571,8 +1577,8 @@ const PLAYERS_COMP = [
         }
       },
       "reaper": {
-        "finalScore": 62.84,
-        "battleScore": 47.89,
+        "finalScore": 62.8,
+        "battleScore": 47.91,
         "coeff": 1.33,
         "matchCoef": 0.92,
         "gamesPlayed": 1,
@@ -1611,8 +1617,8 @@ const PLAYERS_COMP = [
         }
       },
       "zenyatta": {
-        "finalScore": 49.77,
-        "battleScore": 43.99,
+        "finalScore": 50.6,
+        "battleScore": 44.73,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -1628,55 +1634,12 @@ const PLAYERS_COMP = [
           "as10": 18.88,
           "wa": 27,
           "ca": 18
-        }
+        },
+        "rankDelta": 1,
+        "rankDeltaPower": 1
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 46,
-        "w": 29,
-        "l": 17,
-        "t": 29567,
-        "k": 3.26,
-        "tot": {
-          "e": 903,
-          "a": 19,
-          "dd": 283,
-          "dm": 446156,
-          "he": 63583
-        },
-        "r": {
-          "Tank": "gold-2",
-          "Damage": "platinum-2",
-          "Support": "platinum-3"
-        },
-        "s": {
-          "ana": 41.9,
-          "anran": 58.7,
-          "ashe": 46.1,
-          "bastion": 56.7,
-          "cassidy": 47.4,
-          "dmon": 44.9,
-          "doctrine": 38.9,
-          "doomfist": 51.7,
-          "echo": 52.5,
-          "freja": 51.2,
-          "genji": 52.7,
-          "jetpack-cat": 49.3,
-          "junkrat": 34.8,
-          "juno": 51.8,
-          "kiriko": 53.3,
-          "reaper": 57.8,
-          "sierra": 43.8,
-          "sojourn": 49.1,
-          "symmetra": 40.5,
-          "tracer": 46,
-          "vendetta": 54.6,
-          "widowmaker": 50.8
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -2754,6 +2717,36 @@ const PLAYERS_COMP = [
           "wuyang": 44.7,
           "zenyatta": 49.8
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 7,
+        "w": 6,
+        "l": 1,
+        "t": 5005,
+        "k": 3.2,
+        "tot": {
+          "e": 139,
+          "a": 24,
+          "dd": 51,
+          "dm": 64004,
+          "he": 39269
+        },
+        "r": {
+          "Tank": "gold-2",
+          "Damage": "platinum-1",
+          "Support": "platinum-3"
+        },
+        "s": {
+          "brigitte": 54.2,
+          "doomfist": 36.2,
+          "echo": 50.4,
+          "genji": 37.3,
+          "reaper": 62.8,
+          "wuyang": 44.7,
+          "zenyatta": 50.6
+        }
       }
     ]
   },
@@ -2780,66 +2773,66 @@ const PLAYERS_COMP = [
       },
       "Support": {
         "division": "platinum",
-        "tier": 2,
+        "tier": 3,
         "icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_PlatinumTier.694340e3a5b2031d4fac9eb1d8f52c6855d4c072.png"
       }
     },
     "rankTier": "Emerald 4",
     "overall": {
-      "matches": 76,
-      "wins": 43,
-      "losses": 33,
-      "wr": 56.58,
-      "kda": 3,
-      "elim": 16.86,
-      "deaths": 6.25,
-      "dmg": 12011.57,
-      "heal": 3220.55,
-      "time": 48788,
+      "matches": 84,
+      "wins": 49,
+      "losses": 35,
+      "wr": 58.33,
+      "kda": 2.93,
+      "elim": 16.69,
+      "deaths": 6.32,
+      "dmg": 11807.12,
+      "heal": 3448.55,
+      "time": 52908,
       "tot": {
-        "e": 1371,
-        "a": 153,
-        "dd": 508,
-        "dm": 976701,
-        "he": 261874
+        "e": 1472,
+        "a": 161,
+        "dd": 557,
+        "dm": 1041152,
+        "he": 304093
       }
     },
     "roles": {
       "Tank": {
-        "g": 33,
-        "w": 19,
+        "g": 35,
+        "w": 21,
         "l": 14,
-        "time": 19569,
-        "wr": 57.58,
+        "time": 20194,
+        "wr": 60,
         "kda": 4.15,
-        "elim": 20.42,
-        "deaths": 5.21,
-        "dmg": 13501.64,
-        "heal": 2081.89
+        "elim": 20.47,
+        "deaths": 5.23,
+        "dmg": 13524.96,
+        "heal": 2036.98
       },
       "Damage": {
-        "g": 27,
+        "g": 28,
         "w": 17,
-        "l": 10,
-        "time": 17401,
-        "wr": 62.96,
-        "kda": 2.34,
-        "elim": 16.79,
-        "deaths": 7.9,
-        "dmg": 15134.89,
-        "heal": 526.45
+        "l": 11,
+        "time": 18687,
+        "wr": 60.71,
+        "kda": 2.27,
+        "elim": 16.57,
+        "deaths": 7.99,
+        "dmg": 15080.78,
+        "heal": 563.91
       },
       "Support": {
-        "g": 16,
-        "w": 7,
-        "l": 9,
-        "time": 11818,
-        "wr": 43.75,
-        "kda": 2.59,
-        "elim": 11.07,
-        "deaths": 5.53,
-        "dmg": 4945.41,
-        "heal": 9072.85
+        "g": 21,
+        "w": 11,
+        "l": 10,
+        "time": 14027,
+        "wr": 52.38,
+        "kda": 2.55,
+        "elim": 11.42,
+        "deaths": 5.65,
+        "dmg": 4972.81,
+        "heal": 9323.68
       }
     },
     "heroes": [
@@ -2847,9 +2840,9 @@ const PLAYERS_COMP = [
         "slug": "domina",
         "n": "Domina",
         "role": "Tank",
-        "g": 16,
-        "wr": 68.75,
-        "kda": 5.69
+        "g": 17,
+        "wr": 70.59,
+        "kda": 5.61
       },
       {
         "slug": "reinhardt",
@@ -2863,9 +2856,9 @@ const PLAYERS_COMP = [
         "slug": "doctrine",
         "n": "Doctrine",
         "role": "Support",
-        "g": 6,
-        "wr": 66.67,
-        "kda": 2.13
+        "g": 7,
+        "wr": 71.43,
+        "kda": 2.15
       },
       {
         "slug": "mei",
@@ -2873,7 +2866,7 @@ const PLAYERS_COMP = [
         "role": "Damage",
         "g": 5,
         "wr": 80,
-        "kda": 3.93
+        "kda": 3.83
       },
       {
         "slug": "vendetta",
@@ -2888,8 +2881,16 @@ const PLAYERS_COMP = [
         "n": "Junkrat",
         "role": "Damage",
         "g": 4,
+        "wr": 25,
+        "kda": 1.7
+      },
+      {
+        "slug": "sombra",
+        "n": "Sombra",
+        "role": "Support",
+        "g": 4,
         "wr": 50,
-        "kda": 1.86
+        "kda": 5.24
       },
       {
         "slug": "ana",
@@ -2908,14 +2909,6 @@ const PLAYERS_COMP = [
         "kda": 3.69
       },
       {
-        "slug": "sombra",
-        "n": "Sombra",
-        "role": "Support",
-        "g": 3,
-        "wr": 33.33,
-        "kda": 6.36
-      },
-      {
         "slug": "anran",
         "n": "Anran",
         "role": "Damage",
@@ -2924,12 +2917,20 @@ const PLAYERS_COMP = [
         "kda": 2.06
       },
       {
+        "slug": "moira",
+        "n": "Moira",
+        "role": "Support",
+        "g": 2,
+        "wr": 0,
+        "kda": 2.93
+      },
+      {
         "slug": "orisa",
         "n": "Orisa",
         "role": "Tank",
         "g": 2,
         "wr": 50,
-        "kda": 4.67
+        "kda": 5.82
       },
       {
         "slug": "pharah",
@@ -2945,7 +2946,7 @@ const PLAYERS_COMP = [
         "role": "Damage",
         "g": 2,
         "wr": 50,
-        "kda": 1.82
+        "kda": 2.35
       },
       {
         "slug": "shion",
@@ -2964,12 +2965,20 @@ const PLAYERS_COMP = [
         "kda": 4.13
       },
       {
+        "slug": "zenyatta",
+        "n": "Zenyatta",
+        "role": "Support",
+        "g": 2,
+        "wr": 100,
+        "kda": 4.13
+      },
+      {
         "slug": "ashe",
         "n": "Ashe",
         "role": "Damage",
         "g": 1,
         "wr": 0,
-        "kda": 1.25
+        "kda": 1.11
       },
       {
         "slug": "brigitte",
@@ -2988,6 +2997,14 @@ const PLAYERS_COMP = [
         "kda": 1
       },
       {
+        "slug": "hudson",
+        "n": "Hudson",
+        "role": "Damage",
+        "g": 1,
+        "wr": 100,
+        "kda": 0.36
+      },
+      {
         "slug": "juno",
         "n": "Juno",
         "role": "Support",
@@ -2996,12 +3013,20 @@ const PLAYERS_COMP = [
         "kda": 2.25
       },
       {
-        "slug": "moira",
-        "n": "Moira",
+        "slug": "kiriko",
+        "n": "Kiriko",
         "role": "Support",
         "g": 1,
-        "wr": 0,
-        "kda": 2.8
+        "wr": 100,
+        "kda": 2.38
+      },
+      {
+        "slug": "mauga",
+        "n": "Mauga",
+        "role": "Tank",
+        "g": 1,
+        "wr": 100,
+        "kda": 1.82
       },
       {
         "slug": "ramattra",
@@ -3041,15 +3066,7 @@ const PLAYERS_COMP = [
         "role": "Damage",
         "g": 1,
         "wr": 100,
-        "kda": 1.78
-      },
-      {
-        "slug": "zenyatta",
-        "n": "Zenyatta",
-        "role": "Support",
-        "g": 1,
-        "wr": 100,
-        "kda": 4.43
+        "kda": 1.92
       }
     ],
     "bscore": {
@@ -3072,8 +3089,8 @@ const PLAYERS_COMP = [
           "wa": 55,
           "ca": 0
         },
-        "rankDelta": -1,
-        "rankDeltaPower": -1
+        "rankDelta": -3,
+        "rankDeltaPower": -3
       },
       "anran": {
         "finalScore": 61.96,
@@ -3094,28 +3111,30 @@ const PLAYERS_COMP = [
           "wa": 27,
           "ca": 13
         },
-        "rankDelta": 1
+        "rankDelta": -1,
+        "rankDeltaPower": -2
       },
       "ashe": {
-        "finalScore": 46.96,
-        "battleScore": 37.73,
+        "finalScore": 46.1,
+        "battleScore": 37.04,
         "coeff": 1.46,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
         "rankIndex": 4,
         "det": {
           "g": 1,
-          "time": 512,
-          "wr": 36,
-          "el10": 11.71,
-          "de10": 9.37,
-          "dm10": 5652,
+          "time": 602,
+          "wr": 32,
+          "el10": 9.96,
+          "de10": 8.97,
+          "dm10": 6107,
           "he10": 0,
-          "as10": 1.17,
-          "wa": 34,
-          "ca": 13
+          "as10": 1,
+          "wa": 33,
+          "ca": 12
         },
-        "rankDeltaPower": -1
+        "rankDelta": -3,
+        "rankDeltaPower": -2
       },
       "brigitte": {
         "finalScore": 42.26,
@@ -3136,47 +3155,47 @@ const PLAYERS_COMP = [
           "wa": 0,
           "ca": 0
         },
-        "rankDelta": -2,
-        "rankDeltaPower": -2
+        "rankDelta": -3,
+        "rankDeltaPower": -3
       },
       "doctrine": {
-        "finalScore": 53.4,
-        "battleScore": 45.77,
+        "finalScore": 53.74,
+        "battleScore": 45.38,
         "coeff": 1.33,
-        "matchCoef": 0.88,
-        "gamesPlayed": 6,
+        "matchCoef": 0.89,
+        "gamesPlayed": 7,
         "rankIndex": 3,
         "det": {
-          "g": 6,
-          "time": 4129,
-          "wr": 69,
-          "el10": 9.88,
-          "de10": 4.65,
-          "dm10": 2871,
-          "he10": 10524,
-          "as10": 19.33,
-          "wa": 55,
+          "g": 7,
+          "time": 4414,
+          "wr": 63,
+          "el10": 9.65,
+          "de10": 4.49,
+          "dm10": 2808,
+          "he10": 10833,
+          "as10": 18.62,
+          "wa": 56,
           "ca": 0
         },
-        "rankDelta": 1,
-        "rankDeltaPower": 3
+        "rankDelta": -1,
+        "rankDeltaPower": -1
       },
       "domina": {
-        "finalScore": 69.06,
-        "battleScore": 49.06,
+        "finalScore": 69.57,
+        "battleScore": 49.16,
         "coeff": 1.46,
-        "matchCoef": 0.96,
-        "gamesPlayed": 16,
+        "matchCoef": 0.97,
+        "gamesPlayed": 17,
         "rankIndex": 4,
         "det": {
-          "g": 16,
-          "time": 9043,
+          "g": 17,
+          "time": 9094,
           "wr": 72,
-          "el10": 24.55,
-          "de10": 4.31,
-          "dm10": 12496,
+          "el10": 24.41,
+          "de10": 4.35,
+          "dm10": 12473,
           "he10": 3284,
-          "as10": 4.38,
+          "as10": 4.35,
           "wa": 47,
           "ca": 12
         }
@@ -3199,7 +3218,30 @@ const PLAYERS_COMP = [
           "as10": 0,
           "wa": 24,
           "ca": 0
-        }
+        },
+        "rankDelta": -3,
+        "rankDeltaPower": -3
+      },
+      "hudson": {
+        "finalScore": 44.77,
+        "battleScore": 35.97,
+        "coeff": 1.46,
+        "matchCoef": 0.85,
+        "gamesPlayed": 1,
+        "rankIndex": 4,
+        "det": {
+          "g": 1,
+          "time": 429,
+          "wr": 59,
+          "el10": 5.59,
+          "de10": 15.38,
+          "dm10": 5016,
+          "he10": 0,
+          "as10": 2.8,
+          "wa": 49,
+          "ca": 7
+        },
+        "rankNew": true
       },
       "junker-queen": {
         "finalScore": 52.56,
@@ -3220,28 +3262,30 @@ const PLAYERS_COMP = [
           "wa": 35,
           "ca": 10
         },
-        "rankDeltaPower": -2
+        "rankDelta": -1,
+        "rankDeltaPower": -1
       },
       "junkrat": {
-        "finalScore": 46.75,
-        "battleScore": 37.56,
+        "finalScore": 46.06,
+        "battleScore": 37.01,
         "coeff": 1.46,
         "matchCoef": 0.85,
         "gamesPlayed": 4,
         "rankIndex": 4,
         "det": {
           "g": 4,
-          "time": 2924,
-          "wr": 41,
-          "el10": 14.36,
-          "de10": 8.62,
-          "dm10": 8853,
+          "time": 3120,
+          "wr": 38,
+          "el10": 13.46,
+          "de10": 8.84,
+          "dm10": 8753,
           "he10": 0,
-          "as10": 1.64,
+          "as10": 1.54,
           "wa": 25,
           "ca": 0
         },
-        "rankDeltaPower": -1
+        "rankDelta": -3,
+        "rankDeltaPower": -2
       },
       "juno": {
         "finalScore": 43.73,
@@ -3262,71 +3306,115 @@ const PLAYERS_COMP = [
           "wa": 42,
           "ca": 6
         },
-        "rankDelta": -2,
-        "rankDeltaPower": -2
+        "rankDelta": -3,
+        "rankDeltaPower": -3
+      },
+      "kiriko": {
+        "finalScore": 48.85,
+        "battleScore": 43.17,
+        "coeff": 1.33,
+        "matchCoef": 0.85,
+        "gamesPlayed": 1,
+        "rankIndex": 3,
+        "det": {
+          "g": 1,
+          "time": 858,
+          "wr": 100,
+          "el10": 10.49,
+          "de10": 5.59,
+          "dm10": 4155,
+          "he10": 10019,
+          "as10": 20.97,
+          "wa": 31,
+          "ca": 14
+        },
+        "rankNew": true
+      },
+      "mauga": {
+        "finalScore": 62.94,
+        "battleScore": 38.5,
+        "coeff": 1.46,
+        "matchCoef": 0.92,
+        "gamesPlayed": 1,
+        "rankIndex": 4,
+        "det": {
+          "g": 1,
+          "time": 521,
+          "wr": 37,
+          "el10": 18.44,
+          "de10": 12.68,
+          "dm10": 10695,
+          "he10": 2162,
+          "as10": 6.92,
+          "wa": 31,
+          "ca": 12
+        },
+        "rankNew": true
       },
       "mei": {
-        "finalScore": 58,
-        "battleScore": 46.03,
+        "finalScore": 57.91,
+        "battleScore": 45.96,
         "coeff": 1.46,
         "matchCoef": 0.86,
         "gamesPlayed": 5,
         "rankIndex": 4,
         "det": {
           "g": 5,
-          "time": 3761,
-          "wr": 86,
-          "el10": 18.98,
-          "de10": 6.54,
-          "dm10": 7469,
-          "he10": 1395,
-          "as10": 6.7,
+          "time": 3819,
+          "wr": 87,
+          "el10": 18.7,
+          "de10": 6.6,
+          "dm10": 7402,
+          "he10": 1412,
+          "as10": 6.6,
           "wa": 53,
+          "ca": 0
+        },
+        "rankDelta": -1,
+        "rankDeltaPower": -1
+      },
+      "moira": {
+        "finalScore": 59.49,
+        "battleScore": 42.03,
+        "coeff": 1.33,
+        "matchCoef": 0.92,
+        "gamesPlayed": 2,
+        "rankIndex": 3,
+        "det": {
+          "g": 2,
+          "time": 1456,
+          "wr": 5,
+          "el10": 18.13,
+          "de10": 6.18,
+          "dm10": 6836,
+          "he10": 10462,
+          "as10": 15.65,
+          "wa": 0,
           "ca": 0
         },
         "rankDeltaPower": -1
       },
-      "moira": {
-        "finalScore": 58.75,
-        "battleScore": 40.8,
-        "coeff": 1.33,
-        "matchCoef": 0.92,
-        "gamesPlayed": 1,
-        "rankIndex": 3,
-        "det": {
-          "g": 1,
-          "time": 615,
-          "wr": 12,
-          "el10": 13.65,
-          "de10": 4.88,
-          "dm10": 7032,
-          "he10": 9236,
-          "as10": 12.68,
-          "wa": 0,
-          "ca": 0
-        },
-        "rankNew": true
-      },
       "orisa": {
-        "finalScore": 53.07,
-        "battleScore": 42.64,
+        "finalScore": 57.36,
+        "battleScore": 46.09,
         "coeff": 1.46,
         "matchCoef": 0.85,
         "gamesPlayed": 2,
         "rankIndex": 4,
         "det": {
           "g": 2,
-          "time": 1019,
-          "wr": 49,
-          "el10": 21.79,
-          "de10": 5.3,
-          "dm10": 10123,
+          "time": 1426,
+          "wr": 62,
+          "el10": 23.98,
+          "de10": 4.63,
+          "dm10": 11868,
           "he10": 0,
           "as10": 2.94,
-          "wa": 28,
-          "ca": 11
+          "wa": 30,
+          "ca": 12
         },
-        "rankDeltaPower": -2
+        "rankDelta": 1,
+        "rankDeltaPower": 1
       },
       "pharah": {
         "finalScore": 47.94,
@@ -3347,7 +3435,8 @@ const PLAYERS_COMP = [
           "wa": 36,
           "ca": 0
         },
-        "rankDeltaPower": -1
+        "rankDelta": -1,
+        "rankDeltaPower": -2
       },
       "ramattra": {
         "finalScore": 70.99,
@@ -3367,27 +3456,30 @@ const PLAYERS_COMP = [
           "as10": 2.13,
           "wa": 23,
           "ca": 15
-        }
+        },
+        "rankDelta": -1
       },
       "reaper": {
-        "finalScore": 60.8,
-        "battleScore": 40.22,
+        "finalScore": 62.38,
+        "battleScore": 42.87,
         "coeff": 1.46,
         "matchCoef": 0.92,
         "gamesPlayed": 2,
         "rankIndex": 4,
         "det": {
           "g": 2,
-          "time": 753,
-          "wr": 18,
-          "el10": 15.94,
-          "de10": 8.77,
-          "dm10": 9733,
-          "he10": 2259,
+          "time": 1295,
+          "wr": 48,
+          "el10": 18.53,
+          "de10": 7.88,
+          "dm10": 8873,
+          "he10": 2118,
           "as10": 0,
-          "wa": 34,
+          "wa": 32,
           "ca": 11
-        }
+        },
+        "rankDelta": 8,
+        "rankDeltaPower": 2
       },
       "reinhardt": {
         "finalScore": 52.28,
@@ -3408,8 +3500,8 @@ const PLAYERS_COMP = [
           "wa": 0,
           "ca": 0
         },
-        "rankDelta": -1,
-        "rankDeltaPower": -2
+        "rankDelta": 2,
+        "rankDeltaPower": -1
       },
       "roadhog": {
         "finalScore": 49.68,
@@ -3430,7 +3522,7 @@ const PLAYERS_COMP = [
           "wa": 21,
           "ca": 7
         },
-        "rankDeltaPower": -1
+        "rankDelta": 1
       },
       "shion": {
         "finalScore": 61.25,
@@ -3450,7 +3542,8 @@ const PLAYERS_COMP = [
           "as10": 2.24,
           "wa": 32,
           "ca": 8
-        }
+        },
+        "rankDeltaPower": -2
       },
       "sigma": {
         "finalScore": 62.11,
@@ -3470,11 +3563,13 @@ const PLAYERS_COMP = [
           "as10": 1.86,
           "wa": 46,
           "ca": 0
-        }
+        },
+        "rankDelta": 1,
+        "rankDeltaPower": -2
       },
       "sierra": {
-        "finalScore": 50.22,
-        "battleScore": 40.36,
+        "finalScore": 49.21,
+        "battleScore": 39.54,
         "coeff": 1.46,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -3491,7 +3586,8 @@ const PLAYERS_COMP = [
           "wa": 20,
           "ca": 11
         },
-        "rankDeltaPower": -1
+        "rankDelta": -4,
+        "rankDeltaPower": -2
       },
       "sojourn": {
         "finalScore": 42.73,
@@ -3511,50 +3607,53 @@ const PLAYERS_COMP = [
           "as10": 0,
           "wa": 28,
           "ca": 7
-        }
+        },
+        "rankDelta": -3,
+        "rankDeltaPower": -3
       },
       "sombra": {
-        "finalScore": 49.29,
-        "battleScore": 43.57,
+        "finalScore": 47.99,
+        "battleScore": 42.42,
         "coeff": 1.33,
         "matchCoef": 0.85,
-        "gamesPlayed": 3,
+        "gamesPlayed": 4,
         "rankIndex": 3,
         "det": {
-          "g": 3,
-          "time": 1901,
-          "wr": 52,
-          "el10": 18.62,
-          "de10": 4.42,
-          "dm10": 4333,
-          "he10": 9121,
-          "as10": 18.94,
+          "g": 4,
+          "time": 2022,
+          "wr": 48,
+          "el10": 17.5,
+          "de10": 5.04,
+          "dm10": 4138,
+          "he10": 8982,
+          "as10": 17.8,
           "wa": 32,
           "ca": 6
         },
-        "rankDelta": 2
+        "rankDelta": -2,
+        "rankDeltaPower": -3
       },
       "symmetra": {
-        "finalScore": 48.78,
-        "battleScore": 39.19,
+        "finalScore": 48.02,
+        "battleScore": 38.58,
         "coeff": 1.46,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
         "rankIndex": 4,
         "det": {
           "g": 1,
-          "time": 589,
-          "wr": 86,
-          "el10": 16.3,
-          "de10": 9.17,
-          "dm10": 8531,
-          "he10": 455,
-          "as10": 6.11,
-          "wa": 27,
+          "time": 803,
+          "wr": 59,
+          "el10": 17.18,
+          "de10": 8.97,
+          "dm10": 8889,
+          "he10": 572,
+          "as10": 5.23,
+          "wa": 22,
           "ca": 0
         },
         "rankDelta": -1,
-        "rankDeltaPower": -2
+        "rankDeltaPower": -1
       },
       "vendetta": {
         "finalScore": 53.51,
@@ -3575,92 +3674,33 @@ const PLAYERS_COMP = [
           "wa": 0,
           "ca": 0
         },
-        "rankDeltaPower": -1
+        "rankDelta": -1,
+        "rankDeltaPower": -3
       },
       "zenyatta": {
-        "finalScore": 50.84,
-        "battleScore": 44.94,
+        "finalScore": 49.76,
+        "battleScore": 43.98,
         "coeff": 1.33,
         "matchCoef": 0.85,
-        "gamesPlayed": 1,
+        "gamesPlayed": 2,
         "rankIndex": 3,
         "det": {
-          "g": 1,
-          "time": 910,
-          "wr": 93,
-          "el10": 15.17,
-          "de10": 4.62,
-          "dm10": 6314,
-          "he10": 7083,
-          "as10": 20.44,
-          "wa": 33,
-          "ca": 18
+          "g": 2,
+          "time": 1014,
+          "wr": 80,
+          "el10": 14.2,
+          "de10": 4.73,
+          "dm10": 5916,
+          "he10": 6574,
+          "as10": 19.52,
+          "wa": 30,
+          "ca": 17
         },
         "rankDelta": -2,
-        "rankDeltaPower": -2
+        "rankDeltaPower": -1
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 264,
-        "w": 141,
-        "l": 123,
-        "t": 163186,
-        "k": 2.91,
-        "tot": {
-          "e": 4468,
-          "a": 414,
-          "dd": 1679,
-          "dm": 2778247,
-          "he": 991760
-        },
-        "r": {
-          "Tank": "platinum-2",
-          "Damage": "platinum-4",
-          "Support": "platinum-3"
-        },
-        "s": {
-          "ana": 50.7,
-          "anran": 66.5,
-          "baptiste": 40.9,
-          "bastion": 55.6,
-          "brigitte": 42.6,
-          "cassidy": 40.7,
-          "doctrine": 48,
-          "domina": 65.3,
-          "dva": 42.8,
-          "echo": 51.7,
-          "freja": 44.9,
-          "hazard": 41.7,
-          "illari": 40.9,
-          "junker-queen": 55.5,
-          "junkrat": 52.1,
-          "juno": 55.9,
-          "kiriko": 47.8,
-          "lifeweaver": 40.3,
-          "mauga": 62.5,
-          "mei": 53,
-          "mizuki": 45.3,
-          "moira": 61.9,
-          "orisa": 51.9,
-          "ramattra": 64.3,
-          "reinhardt": 50.2,
-          "roadhog": 47.2,
-          "sigma": 63.3,
-          "sierra": 52.4,
-          "soldier-76": 42.1,
-          "sombra": 45.7,
-          "symmetra": 49.5,
-          "torbjorn": 52.1,
-          "vendetta": 49.6,
-          "winston": 64.8,
-          "wuyang": 46.6,
-          "zarya": 54.9,
-          "zenyatta": 48
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {
@@ -5133,6 +5173,67 @@ const PLAYERS_COMP = [
           "vendetta": 53.5,
           "zenyatta": 50.8
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {
+          "doctrine": 1,
+          "domina": 1,
+          "hudson": 1,
+          "kiriko": 1,
+          "mauga": 1,
+          "moira": 1,
+          "sombra": 1,
+          "zenyatta": 1
+        },
+        "m": 84,
+        "w": 49,
+        "l": 35,
+        "t": 52908,
+        "k": 2.93,
+        "tot": {
+          "e": 1472,
+          "a": 161,
+          "dd": 557,
+          "dm": 1041152,
+          "he": 304093
+        },
+        "r": {
+          "Tank": "emerald-4",
+          "Damage": "emerald-5",
+          "Support": "platinum-3"
+        },
+        "s": {
+          "ana": 43.4,
+          "anran": 62,
+          "ashe": 46.1,
+          "brigitte": 42.3,
+          "doctrine": 53.7,
+          "domina": 69.6,
+          "genji": 44.5,
+          "hudson": 44.8,
+          "junker-queen": 52.6,
+          "junkrat": 46.1,
+          "juno": 43.7,
+          "kiriko": 48.9,
+          "mauga": 62.9,
+          "mei": 57.9,
+          "moira": 59.5,
+          "orisa": 57.4,
+          "pharah": 47.9,
+          "ramattra": 71,
+          "reaper": 62.4,
+          "reinhardt": 52.3,
+          "roadhog": 49.7,
+          "shion": 61.3,
+          "sigma": 62.1,
+          "sierra": 49.2,
+          "sojourn": 42.7,
+          "sombra": 48,
+          "symmetra": 48,
+          "vendetta": 53.5,
+          "zenyatta": 49.8
+        }
       }
     ]
   },
@@ -5249,8 +5350,8 @@ const PLAYERS_COMP = [
         }
       },
       "kiriko": {
-        "finalScore": 70.7,
-        "battleScore": 51.65,
+        "finalScore": 69.86,
+        "battleScore": 51.03,
         "coeff": 1.61,
         "matchCoef": 0.85,
         "gamesPlayed": 2,
@@ -5269,8 +5370,8 @@ const PLAYERS_COMP = [
         }
       },
       "tracer": {
-        "finalScore": 57.12,
-        "battleScore": 41.72,
+        "finalScore": 57.16,
+        "battleScore": 41.75,
         "coeff": 1.61,
         "matchCoef": 0.85,
         "gamesPlayed": 2,
@@ -5290,34 +5391,6 @@ const PLAYERS_COMP = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 15,
-        "w": 11,
-        "l": 4,
-        "t": 9547,
-        "k": 3.13,
-        "tot": {
-          "e": 322,
-          "a": 0,
-          "dd": 103,
-          "dm": 154115,
-          "he": 1451
-        },
-        "r": {
-          "Tank": null,
-          "Damage": "diamond-4",
-          "Support": "master-5"
-        },
-        "s": {
-          "cassidy": 76.2,
-          "echo": 51.5,
-          "genji": 52.7,
-          "sojourn": 62,
-          "tracer": 53.6
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -6126,6 +6199,32 @@ const PLAYERS_COMP = [
           "kiriko": 70.7,
           "tracer": 57.1
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 5,
+        "w": 3,
+        "l": 2,
+        "t": 3558,
+        "k": 3.54,
+        "tot": {
+          "e": 113,
+          "a": 11,
+          "dd": 35,
+          "dm": 50598,
+          "he": 27188
+        },
+        "r": {
+          "Tank": null,
+          "Damage": "diamond-4",
+          "Support": null
+        },
+        "s": {
+          "brigitte": 48.7,
+          "kiriko": 69.9,
+          "tracer": 57.2
+        }
       }
     ]
   },
@@ -6302,8 +6401,8 @@ const PLAYERS_COMP = [
         }
       },
       "mauga": {
-        "finalScore": 56.18,
-        "battleScore": 47.86,
+        "finalScore": 55.61,
+        "battleScore": 47.42,
         "coeff": 1,
         "matchCoef": 0.92,
         "gamesPlayed": 1,
@@ -6322,8 +6421,8 @@ const PLAYERS_COMP = [
         }
       },
       "reaper": {
-        "finalScore": 50.84,
-        "battleScore": 35.12,
+        "finalScore": 50.8,
+        "battleScore": 35.01,
         "coeff": 1,
         "matchCoef": 0.92,
         "gamesPlayed": 2,
@@ -6403,36 +6502,6 @@ const PLAYERS_COMP = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 17,
-        "w": 8,
-        "l": 9,
-        "t": 11621,
-        "k": 3.8,
-        "tot": {
-          "e": 358,
-          "a": 37,
-          "dd": 104,
-          "dm": 183529,
-          "he": 37597
-        },
-        "r": {
-          "Tank": "silver-2",
-          "Damage": null,
-          "Support": null
-        },
-        "s": {
-          "ana": 30,
-          "doomfist": 44.2,
-          "mauga": 59.9,
-          "reaper": 45.8,
-          "reinhardt": 43.4,
-          "sigma": 51.3,
-          "winston": 36.9
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -7302,6 +7371,36 @@ const PLAYERS_COMP = [
           "sigma": 50.1,
           "winston": 35.1
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 17,
+        "w": 8,
+        "l": 9,
+        "t": 11621,
+        "k": 3.8,
+        "tot": {
+          "e": 358,
+          "a": 37,
+          "dd": 104,
+          "dm": 183529,
+          "he": 37597
+        },
+        "r": {
+          "Tank": null,
+          "Damage": null,
+          "Support": null
+        },
+        "s": {
+          "ana": 31.1,
+          "doomfist": 40.2,
+          "mauga": 55.6,
+          "reaper": 50.8,
+          "reinhardt": 39.4,
+          "sigma": 50.1,
+          "winston": 35.1
+        }
       }
     ]
   },
@@ -7462,8 +7561,7 @@ const PLAYERS_COMP = [
           "as10": 8.73,
           "wa": 47,
           "ca": 0
-        },
-        "rankDelta": -1
+        }
       },
       "bastion": {
         "finalScore": 57.61,
@@ -7483,8 +7581,7 @@ const PLAYERS_COMP = [
           "as10": 3.14,
           "wa": 24,
           "ca": 1
-        },
-        "rankDelta": 1
+        }
       },
       "genji": {
         "finalScore": 42.18,
@@ -7507,8 +7604,8 @@ const PLAYERS_COMP = [
         }
       },
       "mauga": {
-        "finalScore": 52.79,
-        "battleScore": 32.76,
+        "finalScore": 52.29,
+        "battleScore": 32.57,
         "coeff": 1.33,
         "matchCoef": 0.92,
         "gamesPlayed": 1,
@@ -7528,7 +7625,7 @@ const PLAYERS_COMP = [
       },
       "moira": {
         "finalScore": 62.08,
-        "battleScore": 45.96,
+        "battleScore": 46.12,
         "coeff": 1.33,
         "matchCoef": 0.92,
         "gamesPlayed": 3,
@@ -7568,34 +7665,6 @@ const PLAYERS_COMP = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 6,
-        "w": 3,
-        "l": 3,
-        "t": 3851,
-        "k": 2.38,
-        "tot": {
-          "e": 106,
-          "a": 8,
-          "dd": 48,
-          "dm": 58009,
-          "he": 21287
-        },
-        "r": {
-          "Tank": "platinum-5",
-          "Damage": "platinum-5",
-          "Support": "platinum-5"
-        },
-        "s": {
-          "ana": 47.2,
-          "bastion": 46.3,
-          "mauga": 52.7,
-          "moira": 59.6,
-          "soldier-76": 36.9
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -8431,6 +8500,35 @@ const PLAYERS_COMP = [
           "moira": 62.1,
           "soldier-76": 37.6
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 10,
+        "w": 5,
+        "l": 5,
+        "t": 7107,
+        "k": 2.34,
+        "tot": {
+          "e": 184,
+          "a": 22,
+          "dd": 88,
+          "dm": 105161,
+          "he": 44600
+        },
+        "r": {
+          "Tank": "platinum-5",
+          "Damage": "platinum-5",
+          "Support": "platinum-5"
+        },
+        "s": {
+          "ana": 42.5,
+          "bastion": 57.6,
+          "genji": 42.2,
+          "mauga": 52.3,
+          "moira": 62.1,
+          "soldier-76": 37.6
+        }
       }
     ]
   },
@@ -8635,8 +8733,8 @@ const PLAYERS_COMP = [
         }
       },
       "doctrine": {
-        "finalScore": 34.07,
-        "battleScore": 36.44,
+        "finalScore": 34.16,
+        "battleScore": 36.54,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 2,
@@ -8655,8 +8753,8 @@ const PLAYERS_COMP = [
         }
       },
       "kiriko": {
-        "finalScore": 32.6,
-        "battleScore": 34.87,
+        "finalScore": 32.15,
+        "battleScore": 34.38,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 3,
@@ -8675,8 +8773,8 @@ const PLAYERS_COMP = [
         }
       },
       "mei": {
-        "finalScore": 35.46,
-        "battleScore": 41.71,
+        "finalScore": 35.47,
+        "battleScore": 41.73,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -8716,7 +8814,7 @@ const PLAYERS_COMP = [
       },
       "moira": {
         "finalScore": 50.08,
-        "battleScore": 33.04,
+        "battleScore": 32.84,
         "coeff": 1.1,
         "matchCoef": 0.92,
         "gamesPlayed": 1,
@@ -8735,8 +8833,8 @@ const PLAYERS_COMP = [
         }
       },
       "orisa": {
-        "finalScore": 29.66,
-        "battleScore": 34.89,
+        "finalScore": 29.23,
+        "battleScore": 34.38,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -8796,36 +8894,6 @@ const PLAYERS_COMP = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 22,
-        "w": 15,
-        "l": 7,
-        "t": 12976,
-        "k": 2.19,
-        "tot": {
-          "e": 221,
-          "a": 109,
-          "dd": 151,
-          "dm": 96401,
-          "he": 120094
-        },
-        "r": {
-          "Tank": null,
-          "Damage": null,
-          "Support": "silver-4"
-        },
-        "s": {
-          "ana": 41.1,
-          "brigitte": 34.2,
-          "doctrine": 34.4,
-          "kiriko": 33.5,
-          "mercy": 34,
-          "moira": 49.9,
-          "sojourn": 40.1
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -9761,6 +9829,39 @@ const PLAYERS_COMP = [
           "sojourn": 40.5,
           "zarya": 42.5
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 27,
+        "w": 17,
+        "l": 10,
+        "t": 16232,
+        "k": 2.3,
+        "tot": {
+          "e": 296,
+          "a": 132,
+          "dd": 186,
+          "dm": 162595,
+          "he": 133758
+        },
+        "r": {
+          "Tank": null,
+          "Damage": null,
+          "Support": "silver-4"
+        },
+        "s": {
+          "ana": 43.1,
+          "brigitte": 33.2,
+          "doctrine": 34.2,
+          "kiriko": 32.2,
+          "mei": 35.5,
+          "mercy": 33.9,
+          "moira": 50.1,
+          "orisa": 29.2,
+          "sojourn": 40.5,
+          "zarya": 42.5
+        }
       }
     ]
   },
@@ -9846,30 +9947,6 @@ const PLAYERS_COMP = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 2,
-        "w": 1,
-        "l": 1,
-        "t": 1773,
-        "k": 2.55,
-        "tot": {
-          "e": 51,
-          "a": 0,
-          "dd": 20,
-          "dm": 27662,
-          "he": 1901
-        },
-        "r": {
-          "Tank": null,
-          "Damage": null,
-          "Support": null
-        },
-        "s": {
-          "emre": 34.1
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -10565,6 +10642,30 @@ const PLAYERS_COMP = [
         "s": {
           "emre": 34.1
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 2,
+        "w": 1,
+        "l": 1,
+        "t": 1773,
+        "k": 2.55,
+        "tot": {
+          "e": 51,
+          "a": 0,
+          "dd": 20,
+          "dm": 27662,
+          "he": 1901
+        },
+        "r": {
+          "Tank": null,
+          "Damage": null,
+          "Support": null
+        },
+        "s": {
+          "emre": 34.1
+        }
       }
     ]
   },
@@ -10834,11 +10935,12 @@ const PLAYERS_COMP = [
           "as10": 1.87,
           "wa": 29,
           "ca": 4
-        }
+        },
+        "rankDelta": 1
       },
       "doctrine": {
-        "finalScore": 29.82,
-        "battleScore": 31.5,
+        "finalScore": 29.79,
+        "battleScore": 31.47,
         "coeff": 1.1,
         "matchCoef": 0.86,
         "gamesPlayed": 5,
@@ -10857,8 +10959,8 @@ const PLAYERS_COMP = [
         }
       },
       "echo": {
-        "finalScore": 24.75,
-        "battleScore": 29.12,
+        "finalScore": 25.4,
+        "battleScore": 29.88,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -10897,8 +10999,8 @@ const PLAYERS_COMP = [
         }
       },
       "kiriko": {
-        "finalScore": 35.59,
-        "battleScore": 36.36,
+        "finalScore": 35.11,
+        "battleScore": 35.88,
         "coeff": 1.1,
         "matchCoef": 0.89,
         "gamesPlayed": 7,
@@ -10914,7 +11016,8 @@ const PLAYERS_COMP = [
           "as10": 14.64,
           "wa": 28,
           "ca": 10
-        }
+        },
+        "rankDelta": -2
       },
       "lucio": {
         "finalScore": 34.84,
@@ -10934,7 +11037,8 @@ const PLAYERS_COMP = [
           "as10": 13.84,
           "wa": 18,
           "ca": 13
-        }
+        },
+        "rankDelta": 1
       },
       "mizuki": {
         "finalScore": 36.99,
@@ -10954,11 +11058,12 @@ const PLAYERS_COMP = [
           "as10": 8.24,
           "wa": 26,
           "ca": 8
-        }
+        },
+        "rankDelta": 1
       },
       "moira": {
-        "finalScore": 53.3,
-        "battleScore": 37.64,
+        "finalScore": 52.93,
+        "battleScore": 36.87,
         "coeff": 1.1,
         "matchCoef": 0.96,
         "gamesPlayed": 9,
@@ -10974,7 +11079,8 @@ const PLAYERS_COMP = [
           "as10": 13.01,
           "wa": 0,
           "ca": 0
-        }
+        },
+        "rankDelta": -2
       },
       "pharah": {
         "finalScore": 31.44,
@@ -10997,8 +11103,8 @@ const PLAYERS_COMP = [
         }
       },
       "reaper": {
-        "finalScore": 51.5,
-        "battleScore": 36.68,
+        "finalScore": 51.51,
+        "battleScore": 36.72,
         "coeff": 1,
         "matchCoef": 0.92,
         "gamesPlayed": 2,
@@ -11037,8 +11143,8 @@ const PLAYERS_COMP = [
         }
       },
       "sierra": {
-        "finalScore": 34.45,
-        "battleScore": 40.52,
+        "finalScore": 33.94,
+        "battleScore": 39.93,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 3,
@@ -11054,11 +11160,12 @@ const PLAYERS_COMP = [
           "as10": 0.28,
           "wa": 28,
           "ca": 10
-        }
+        },
+        "rankDelta": -1
       },
       "sombra": {
-        "finalScore": 38.5,
-        "battleScore": 39.93,
+        "finalScore": 37.72,
+        "battleScore": 39.12,
         "coeff": 1.1,
         "matchCoef": 0.88,
         "gamesPlayed": 6,
@@ -11094,7 +11201,8 @@ const PLAYERS_COMP = [
           "as10": 0,
           "wa": 31,
           "ca": 13
-        }
+        },
+        "rankDelta": 1
       },
       "wuyang": {
         "finalScore": 34.52,
@@ -11114,50 +11222,11 @@ const PLAYERS_COMP = [
           "as10": 13.96,
           "wa": 32,
           "ca": 0
-        }
+        },
+        "rankDelta": 1
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 60,
-        "w": 27,
-        "l": 33,
-        "t": 38745,
-        "k": 1.65,
-        "tot": {
-          "e": 694,
-          "a": 75,
-          "dd": 466,
-          "dm": 409140,
-          "he": 355180
-        },
-        "r": {
-          "Tank": null,
-          "Damage": "bronze-1",
-          "Support": "silver-3"
-        },
-        "s": {
-          "ana": 29.8,
-          "anran": 54.5,
-          "bastion": 47.3,
-          "doctrine": 29.9,
-          "echo": 24.2,
-          "genji": 31.7,
-          "kiriko": 35.2,
-          "lucio": 34.8,
-          "mizuki": 35,
-          "moira": 52.7,
-          "pharah": 30.9,
-          "reaper": 47.2,
-          "shion": 27.5,
-          "sierra": 34,
-          "sombra": 39.9,
-          "torbjorn": 33.5,
-          "wuyang": 35.6
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -12317,6 +12386,46 @@ const PLAYERS_COMP = [
           "torbjorn": 33.7,
           "wuyang": 34.5
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 60,
+        "w": 27,
+        "l": 33,
+        "t": 38745,
+        "k": 1.65,
+        "tot": {
+          "e": 694,
+          "a": 75,
+          "dd": 466,
+          "dm": 409140,
+          "he": 355180
+        },
+        "r": {
+          "Tank": null,
+          "Damage": "bronze-1",
+          "Support": "silver-3"
+        },
+        "s": {
+          "ana": 29.9,
+          "anran": 50,
+          "bastion": 45.8,
+          "doctrine": 29.8,
+          "echo": 25.4,
+          "genji": 32.7,
+          "kiriko": 35.1,
+          "lucio": 34.8,
+          "mizuki": 37,
+          "moira": 52.9,
+          "pharah": 31.4,
+          "reaper": 51.5,
+          "shion": 27.2,
+          "sierra": 33.9,
+          "sombra": 37.7,
+          "torbjorn": 33.7,
+          "wuyang": 34.5
+        }
       }
     ]
   },
@@ -12334,7 +12443,7 @@ const PLAYERS_COMP = [
       "Tank": null,
       "Damage": {
         "division": "platinum",
-        "tier": 4,
+        "tier": 5,
         "icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_PlatinumTier.694340e3a5b2031d4fac9eb1d8f52c6855d4c072.png"
       },
       "Support": {
@@ -12345,48 +12454,48 @@ const PLAYERS_COMP = [
     },
     "rankTier": "Platinum 3",
     "overall": {
-      "matches": 29,
-      "wins": 17,
-      "losses": 12,
-      "wr": 58.62,
-      "kda": 1.64,
-      "elim": 10.83,
-      "deaths": 7.5,
-      "dmg": 4743.5,
-      "heal": 7177.56,
-      "time": 18234,
+      "matches": 34,
+      "wins": 18,
+      "losses": 16,
+      "wr": 52.94,
+      "kda": 1.74,
+      "elim": 11.35,
+      "deaths": 7.41,
+      "dmg": 5113.51,
+      "heal": 6524.74,
+      "time": 22355,
       "tot": {
-        "e": 329,
-        "a": 45,
-        "dd": 228,
-        "dm": 144155,
-        "he": 218126
+        "e": 423,
+        "a": 58,
+        "dd": 276,
+        "dm": 190521,
+        "he": 243101
       }
     },
     "roles": {
       "Damage": {
-        "g": 7,
+        "g": 10,
         "w": 3,
-        "l": 4,
-        "time": 3161,
-        "wr": 42.86,
-        "kda": 1.11,
-        "elim": 10.63,
-        "deaths": 10.63,
-        "dmg": 8718.51,
-        "heal": 101.17
+        "l": 7,
+        "time": 5737,
+        "wr": 30,
+        "kda": 1.49,
+        "elim": 12.34,
+        "deaths": 8.99,
+        "dmg": 8469.34,
+        "heal": 115.25
       },
       "Support": {
-        "g": 22,
-        "w": 14,
-        "l": 8,
-        "time": 15073,
-        "wr": 63.64,
-        "kda": 1.81,
-        "elim": 10.87,
-        "deaths": 6.85,
-        "dmg": 3909.89,
-        "heal": 8661.57
+        "g": 24,
+        "w": 15,
+        "l": 9,
+        "time": 16618,
+        "wr": 62.5,
+        "kda": 1.86,
+        "elim": 11.01,
+        "deaths": 6.86,
+        "dmg": 3954.99,
+        "heal": 8737.48
       }
     },
     "heroes": [
@@ -12394,9 +12503,9 @@ const PLAYERS_COMP = [
         "slug": "kiriko",
         "n": "Kiriko",
         "role": "Support",
-        "g": 9,
-        "wr": 66.67,
-        "kda": 1.91
+        "g": 10,
+        "wr": 60,
+        "kda": 1.75
       },
       {
         "slug": "doctrine",
@@ -12412,15 +12521,23 @@ const PLAYERS_COMP = [
         "role": "Support",
         "g": 4,
         "wr": 50,
-        "kda": 2.35
+        "kda": 2.31
       },
       {
         "slug": "junkrat",
         "n": "Junkrat",
         "role": "Damage",
+        "g": 3,
+        "wr": 66.67,
+        "kda": 2.07
+      },
+      {
+        "slug": "cassidy",
+        "n": "Cassidy",
+        "role": "Damage",
         "g": 2,
-        "wr": 100,
-        "kda": 2.2
+        "wr": 50,
+        "kda": 1.8
       },
       {
         "slug": "juno",
@@ -12447,8 +12564,8 @@ const PLAYERS_COMP = [
         "kda": 0.88
       },
       {
-        "slug": "cassidy",
-        "n": "Cassidy",
+        "slug": "echo",
+        "n": "Echo",
         "role": "Damage",
         "g": 1,
         "wr": 0,
@@ -12459,8 +12576,8 @@ const PLAYERS_COMP = [
         "n": "Emre",
         "role": "Damage",
         "g": 1,
-        "wr": 100,
-        "kda": 0.67
+        "wr": 0,
+        "kda": 0.58
       },
       {
         "slug": "sierra",
@@ -12468,7 +12585,15 @@ const PLAYERS_COMP = [
         "role": "Damage",
         "g": 1,
         "wr": 0,
-        "kda": 0.6
+        "kda": 3.13
+      },
+      {
+        "slug": "sombra",
+        "n": "Sombra",
+        "role": "Support",
+        "g": 1,
+        "wr": 100,
+        "kda": 4
       },
       {
         "slug": "symmetra",
@@ -12484,7 +12609,7 @@ const PLAYERS_COMP = [
         "role": "Damage",
         "g": 1,
         "wr": 0,
-        "kda": 0.57
+        "kda": 0.5
       }
     ],
     "bscore": {
@@ -12506,31 +12631,35 @@ const PLAYERS_COMP = [
           "as10": 9.19,
           "wa": 0,
           "ca": 0
-        }
+        },
+        "rankDelta": -4,
+        "rankDeltaPower": -4
       },
       "cassidy": {
-        "finalScore": 35.52,
-        "battleScore": 31.4,
+        "finalScore": 41.71,
+        "battleScore": 36.87,
         "coeff": 1.33,
         "matchCoef": 0.85,
-        "gamesPlayed": 1,
+        "gamesPlayed": 2,
         "rankIndex": 3,
         "det": {
-          "g": 1,
-          "time": 560,
-          "wr": 0,
-          "el10": 10.71,
-          "de10": 10.71,
-          "dm10": 5837,
+          "g": 2,
+          "time": 1092,
+          "wr": 49,
+          "el10": 14.84,
+          "de10": 8.24,
+          "dm10": 7169,
           "he10": 0,
-          "as10": 0,
-          "wa": 34,
-          "ca": 10
-        }
+          "as10": 1.65,
+          "wa": 35,
+          "ca": 9
+        },
+        "rankDelta": 1,
+        "rankDeltaPower": 1
       },
       "doctrine": {
-        "finalScore": 42.81,
-        "battleScore": 37.84,
+        "finalScore": 42.84,
+        "battleScore": 37.86,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 4,
@@ -12546,47 +12675,74 @@ const PLAYERS_COMP = [
           "as10": 16.21,
           "wa": 49,
           "ca": 0
-        }
+        },
+        "rankDelta": -1,
+        "rankDeltaPower": -2
       },
-      "emre": {
-        "finalScore": 41.01,
-        "battleScore": 36.25,
+      "echo": {
+        "finalScore": 42.62,
+        "battleScore": 37.67,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
         "rankIndex": 3,
         "det": {
           "g": 1,
-          "time": 333,
-          "wr": 47,
-          "el10": 7.21,
-          "de10": 10.82,
-          "dm10": 8167,
-          "he10": 478,
-          "as10": 0,
-          "wa": 23,
-          "ca": 12
-        }
+          "time": 236,
+          "wr": 0,
+          "el10": 2.54,
+          "de10": 2.54,
+          "dm10": 8816,
+          "he10": 777,
+          "as10": 2.54,
+          "wa": 17,
+          "ca": 9
+        },
+        "rankNew": true
       },
-      "junkrat": {
-        "finalScore": 45.88,
-        "battleScore": 40.55,
+      "emre": {
+        "finalScore": 40.98,
+        "battleScore": 36.22,
         "coeff": 1.33,
         "matchCoef": 0.85,
-        "gamesPlayed": 2,
+        "gamesPlayed": 1,
         "rankIndex": 3,
         "det": {
-          "g": 2,
-          "time": 1107,
-          "wr": 89,
-          "el10": 14.63,
-          "de10": 8.13,
-          "dm10": 9882,
+          "g": 1,
+          "time": 676,
+          "wr": 52,
+          "el10": 6.21,
+          "de10": 10.65,
+          "dm10": 7112,
+          "he10": 469,
+          "as10": 0,
+          "wa": 24,
+          "ca": 12
+        },
+        "rankDelta": -4,
+        "rankDeltaPower": -4
+      },
+      "junkrat": {
+        "finalScore": 44.24,
+        "battleScore": 39.1,
+        "coeff": 1.33,
+        "matchCoef": 0.85,
+        "gamesPlayed": 3,
+        "rankIndex": 3,
+        "det": {
+          "g": 3,
+          "time": 1911,
+          "wr": 60,
+          "el10": 14.44,
+          "de10": 8.48,
+          "dm10": 8617,
           "he10": 0,
-          "as10": 3.25,
+          "as10": 3.14,
           "wa": 23,
           "ca": 0
-        }
+        },
+        "rankDelta": -3,
+        "rankDeltaPower": -2
       },
       "juno": {
         "finalScore": 53.74,
@@ -12597,36 +12753,38 @@ const PLAYERS_COMP = [
         "rankIndex": 3,
         "det": {
           "g": 2,
-          "time": 1326,
+          "time": 1331,
           "wr": 100,
-          "el10": 18.56,
-          "de10": 3.17,
-          "dm10": 3621,
-          "he10": 8857,
-          "as10": 21.27,
+          "el10": 18.49,
+          "de10": 3.16,
+          "dm10": 3608,
+          "he10": 8824,
+          "as10": 21.19,
           "wa": 36,
           "ca": 9
         }
       },
       "kiriko": {
-        "finalScore": 47.17,
-        "battleScore": 38.88,
+        "finalScore": 45.9,
+        "battleScore": 37.46,
         "coeff": 1.33,
-        "matchCoef": 0.91,
-        "gamesPlayed": 9,
+        "matchCoef": 0.92,
+        "gamesPlayed": 10,
         "rankIndex": 3,
         "det": {
-          "g": 9,
-          "time": 6054,
-          "wr": 66,
-          "el10": 8.92,
-          "de10": 6.44,
-          "dm10": 2537,
-          "he10": 9351,
-          "as10": 16.75,
+          "g": 10,
+          "time": 6643,
+          "wr": 61,
+          "el10": 8.4,
+          "de10": 6.59,
+          "dm10": 2583,
+          "he10": 9577,
+          "as10": 15.81,
           "wa": 23,
-          "ca": 13
-        }
+          "ca": 12
+        },
+        "rankDelta": -4,
+        "rankDeltaPower": -2
       },
       "mizuki": {
         "finalScore": 42.07,
@@ -12646,51 +12804,77 @@ const PLAYERS_COMP = [
           "as10": 7.04,
           "wa": 31,
           "ca": 11
-        }
+        },
+        "rankDelta": -3,
+        "rankDeltaPower": -3
       },
       "moira": {
-        "finalScore": 58.18,
-        "battleScore": 39.88,
+        "finalScore": 57.79,
+        "battleScore": 39.32,
         "coeff": 1.33,
         "matchCoef": 0.92,
         "gamesPlayed": 4,
         "rankIndex": 3,
         "det": {
           "g": 4,
-          "time": 2691,
-          "wr": 55,
-          "el10": 17.84,
-          "de10": 7.58,
-          "dm10": 6066,
-          "he10": 8726,
-          "as10": 10.92,
+          "time": 2789,
+          "wr": 53,
+          "el10": 17.43,
+          "de10": 7.53,
+          "dm10": 6016,
+          "he10": 8665,
+          "as10": 10.76,
           "wa": 0,
           "ca": 0
-        }
+        },
+        "rankDelta": -1
       },
       "sierra": {
-        "finalScore": 36.21,
-        "battleScore": 32,
+        "finalScore": 46.34,
+        "battleScore": 40.96,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
         "rankIndex": 3,
         "det": {
           "g": 1,
-          "time": 238,
-          "wr": 0,
-          "el10": 7.57,
-          "de10": 12.62,
-          "dm10": 11356,
+          "time": 745,
+          "wr": 47,
+          "el10": 20.13,
+          "de10": 6.44,
+          "dm10": 9418,
           "he10": 0,
-          "as10": 0,
-          "wa": 26,
+          "as10": 4.83,
+          "wa": 24,
+          "ca": 7
+        },
+        "rankDelta": 6,
+        "rankDeltaPower": 5
+      },
+      "sombra": {
+        "finalScore": 48.36,
+        "battleScore": 42.74,
+        "coeff": 1.33,
+        "matchCoef": 0.85,
+        "gamesPlayed": 1,
+        "rankIndex": 3,
+        "det": {
+          "g": 1,
+          "time": 853,
+          "wr": 100,
+          "el10": 19.69,
+          "de10": 6.33,
+          "dm10": 2470,
+          "he10": 8158,
+          "as10": 18.99,
+          "wa": 19,
           "ca": 8
-        }
+        },
+        "rankNew": true
       },
       "symmetra": {
-        "finalScore": 33.51,
-        "battleScore": 29.62,
+        "finalScore": 33.81,
+        "battleScore": 29.89,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -12706,80 +12890,34 @@ const PLAYERS_COMP = [
           "as10": 2.15,
           "wa": 31,
           "ca": 0
-        }
+        },
+        "rankDelta": -2,
+        "rankDeltaPower": -2
       },
       "tracer": {
-        "finalScore": 35.93,
-        "battleScore": 31.76,
+        "finalScore": 35.84,
+        "battleScore": 31.68,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
         "rankIndex": 3,
         "det": {
           "g": 1,
-          "time": 379,
-          "wr": 6,
-          "el10": 6.33,
-          "de10": 11.08,
-          "dm10": 4605,
+          "time": 418,
+          "wr": 13,
+          "el10": 5.74,
+          "de10": 11.48,
+          "dm10": 4394,
           "he10": 0,
           "as10": 0,
-          "wa": 23,
-          "ca": 10
-        }
+          "wa": 24,
+          "ca": 9
+        },
+        "rankDelta": -3,
+        "rankDeltaPower": -3
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 117,
-        "w": 72,
-        "l": 45,
-        "t": 73188,
-        "k": 1.85,
-        "tot": {
-          "e": 1419,
-          "a": 218,
-          "dd": 887,
-          "dm": 749445,
-          "he": 565439
-        },
-        "r": {
-          "Tank": null,
-          "Damage": "platinum-4",
-          "Support": "platinum-5"
-        },
-        "s": {
-          "ana": 48.1,
-          "anran": 58.6,
-          "ashe": 41,
-          "bastion": 55.8,
-          "brigitte": 47.3,
-          "cassidy": 40.4,
-          "doctrine": 49.5,
-          "echo": 39.7,
-          "emre": 44.7,
-          "genji": 47.9,
-          "junkrat": 62,
-          "juno": 36.7,
-          "kiriko": 40.6,
-          "lifeweaver": 45.7,
-          "mizuki": 55.5,
-          "moira": 58.5,
-          "pharah": 47.5,
-          "reaper": 57.4,
-          "shion": 46.5,
-          "sierra": 41.9,
-          "sojourn": 45.3,
-          "sombra": 46.6,
-          "symmetra": 35.8,
-          "tracer": 46,
-          "vendetta": 39.5,
-          "wuyang": 49,
-          "zenyatta": 37
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {
@@ -13973,6 +14111,49 @@ const PLAYERS_COMP = [
           "symmetra": 33.5,
           "tracer": 35.9
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {
+          "cassidy": 1,
+          "echo": 1,
+          "junkrat": 1,
+          "kiriko": 1,
+          "sombra": 1
+        },
+        "m": 34,
+        "w": 18,
+        "l": 16,
+        "t": 22355,
+        "k": 1.74,
+        "tot": {
+          "e": 423,
+          "a": 58,
+          "dd": 276,
+          "dm": 190521,
+          "he": 243101
+        },
+        "r": {
+          "Tank": null,
+          "Damage": "platinum-5",
+          "Support": "platinum-3"
+        },
+        "s": {
+          "brigitte": 38.7,
+          "cassidy": 41.7,
+          "doctrine": 42.8,
+          "echo": 42.6,
+          "emre": 41,
+          "junkrat": 44.2,
+          "juno": 53.7,
+          "kiriko": 45.9,
+          "mizuki": 42.1,
+          "moira": 57.8,
+          "sierra": 46.3,
+          "sombra": 48.4,
+          "symmetra": 33.8,
+          "tracer": 35.8
+        }
       }
     ]
   },
@@ -14121,8 +14302,8 @@ const PLAYERS_COMP = [
         }
       },
       "cassidy": {
-        "finalScore": 32.41,
-        "battleScore": 34.67,
+        "finalScore": 31.04,
+        "battleScore": 33.19,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -14141,8 +14322,8 @@ const PLAYERS_COMP = [
         }
       },
       "kiriko": {
-        "finalScore": 34.99,
-        "battleScore": 37.42,
+        "finalScore": 34.64,
+        "battleScore": 37.05,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 2,
@@ -14161,8 +14342,8 @@ const PLAYERS_COMP = [
         }
       },
       "reaper": {
-        "finalScore": 55.55,
-        "battleScore": 42.13,
+        "finalScore": 55.56,
+        "battleScore": 42.19,
         "coeff": 1.1,
         "matchCoef": 0.92,
         "gamesPlayed": 1,
@@ -14201,8 +14382,8 @@ const PLAYERS_COMP = [
         }
       },
       "tracer": {
-        "finalScore": 36.49,
-        "battleScore": 39.03,
+        "finalScore": 36.55,
+        "battleScore": 39.09,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -14222,41 +14403,6 @@ const PLAYERS_COMP = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 97,
-        "w": 57,
-        "l": 40,
-        "t": 63552,
-        "k": 3.42,
-        "tot": {
-          "e": 1754,
-          "a": 120,
-          "dd": 548,
-          "dm": 833783,
-          "he": 400638
-        },
-        "r": {
-          "Tank": "silver-5",
-          "Damage": "silver-5",
-          "Support": "silver-2"
-        },
-        "s": {
-          "ana": 37.4,
-          "brigitte": 28.9,
-          "cassidy": 33.4,
-          "dmon": 40.8,
-          "kiriko": 46.2,
-          "moira": 55.7,
-          "orisa": 36.7,
-          "reaper": 55.2,
-          "sigma": 54.4,
-          "sombra": 36.9,
-          "tracer": 35.4,
-          "winston": 51.6
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -15247,6 +15393,35 @@ const PLAYERS_COMP = [
           "sojourn": 36.6,
           "tracer": 36.5
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 7,
+        "w": 3,
+        "l": 4,
+        "t": 5178,
+        "k": 2.31,
+        "tot": {
+          "e": 110,
+          "a": 10,
+          "dd": 52,
+          "dm": 51721,
+          "he": 22645
+        },
+        "r": {
+          "Tank": "silver-5",
+          "Damage": "silver-4",
+          "Support": "silver-2"
+        },
+        "s": {
+          "bastion": 49.1,
+          "cassidy": 31,
+          "kiriko": 34.6,
+          "reaper": 55.6,
+          "sojourn": 36.6,
+          "tracer": 36.6
+        }
       }
     ]
   },
@@ -15555,8 +15730,8 @@ const PLAYERS_COMP = [
         }
       },
       "ashe": {
-        "finalScore": 43.63,
-        "battleScore": 42.42,
+        "finalScore": 43.75,
+        "battleScore": 42.54,
         "coeff": 1.21,
         "matchCoef": 0.85,
         "gamesPlayed": 3,
@@ -15572,11 +15747,13 @@ const PLAYERS_COMP = [
           "as10": 0.29,
           "wa": 41,
           "ca": 12
-        }
+        },
+        "rankDelta": 2,
+        "rankDeltaPower": 1
       },
       "cassidy": {
-        "finalScore": 40.94,
-        "battleScore": 38.6,
+        "finalScore": 40.16,
+        "battleScore": 37.87,
         "coeff": 1.21,
         "matchCoef": 0.88,
         "gamesPlayed": 6,
@@ -15592,11 +15769,12 @@ const PLAYERS_COMP = [
           "as10": 1.44,
           "wa": 39,
           "ca": 7
-        }
+        },
+        "rankDelta": -1
       },
       "echo": {
-        "finalScore": 47.45,
-        "battleScore": 43.5,
+        "finalScore": 45.27,
+        "battleScore": 41.5,
         "coeff": 1.21,
         "matchCoef": 0.9,
         "gamesPlayed": 8,
@@ -15612,7 +15790,9 @@ const PLAYERS_COMP = [
           "as10": 0.71,
           "wa": 24,
           "ca": 10
-        }
+        },
+        "rankDelta": -4,
+        "rankDeltaPower": -1
       },
       "freja": {
         "finalScore": 46.31,
@@ -15632,7 +15812,8 @@ const PLAYERS_COMP = [
           "as10": 0,
           "wa": 23,
           "ca": 21
-        }
+        },
+        "rankDeltaPower": 1
       },
       "genji": {
         "finalScore": 56.43,
@@ -15672,7 +15853,9 @@ const PLAYERS_COMP = [
           "as10": 8.23,
           "wa": 33,
           "ca": 8
-        }
+        },
+        "rankDelta": 1,
+        "rankDeltaPower": 1
       },
       "lucio": {
         "finalScore": 29.61,
@@ -15695,8 +15878,8 @@ const PLAYERS_COMP = [
         }
       },
       "mauga": {
-        "finalScore": 64.79,
-        "battleScore": 48.46,
+        "finalScore": 64.29,
+        "battleScore": 47.94,
         "coeff": 1.21,
         "matchCoef": 0.92,
         "gamesPlayed": 1,
@@ -15776,7 +15959,7 @@ const PLAYERS_COMP = [
       },
       "reaper": {
         "finalScore": 56.32,
-        "battleScore": 39.83,
+        "battleScore": 39.88,
         "coeff": 1.21,
         "matchCoef": 0.92,
         "gamesPlayed": 3,
@@ -15835,8 +16018,8 @@ const PLAYERS_COMP = [
         }
       },
       "sierra": {
-        "finalScore": 42.99,
-        "battleScore": 41.8,
+        "finalScore": 42.44,
+        "battleScore": 41.27,
         "coeff": 1.21,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -15852,7 +16035,9 @@ const PLAYERS_COMP = [
           "as10": 1.98,
           "wa": 27,
           "ca": 8
-        }
+        },
+        "rankDelta": -2,
+        "rankDeltaPower": -1
       },
       "sojourn": {
         "finalScore": 47.95,
@@ -15872,7 +16057,8 @@ const PLAYERS_COMP = [
           "as10": 0,
           "wa": 26,
           "ca": 10
-        }
+        },
+        "rankDelta": 1
       },
       "soldier-76": {
         "finalScore": 38.12,
@@ -15895,8 +16081,8 @@ const PLAYERS_COMP = [
         }
       },
       "symmetra": {
-        "finalScore": 47.92,
-        "battleScore": 46.6,
+        "finalScore": 47.81,
+        "battleScore": 46.48,
         "coeff": 1.21,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -15915,8 +16101,8 @@ const PLAYERS_COMP = [
         }
       },
       "tracer": {
-        "finalScore": 55.67,
-        "battleScore": 42.34,
+        "finalScore": 55.72,
+        "battleScore": 42.38,
         "coeff": 1.21,
         "matchCoef": 1.09,
         "gamesPlayed": 68,
@@ -15932,7 +16118,8 @@ const PLAYERS_COMP = [
           "as10": 0,
           "wa": 30,
           "ca": 7
-        }
+        },
+        "rankDelta": 1
       },
       "vendetta": {
         "finalScore": 43.31,
@@ -15952,7 +16139,8 @@ const PLAYERS_COMP = [
           "as10": 1.78,
           "wa": 0,
           "ca": 0
-        }
+        },
+        "rankDelta": 1
       },
       "venture": {
         "finalScore": 43.67,
@@ -15972,7 +16160,8 @@ const PLAYERS_COMP = [
           "as10": 1.7,
           "wa": 56,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": -1
       },
       "winston": {
         "finalScore": 33.63,
@@ -16032,54 +16221,11 @@ const PLAYERS_COMP = [
           "as10": 23.35,
           "wa": 24,
           "ca": 0
-        }
+        },
+        "rankDelta": 1
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 149,
-        "w": 85,
-        "l": 64,
-        "t": 92705,
-        "k": 2.25,
-        "tot": {
-          "e": 2614,
-          "a": 18,
-          "dd": 1168,
-          "dm": 1342851,
-          "he": 54574
-        },
-        "r": {
-          "Tank": "gold-3",
-          "Damage": "gold-2",
-          "Support": null
-        },
-        "s": {
-          "anran": 57.7,
-          "ashe": 42.2,
-          "cassidy": 40.4,
-          "echo": 43,
-          "freja": 46.2,
-          "genji": 50.4,
-          "lucio": 29.6,
-          "mauga": 64.7,
-          "mei": 35.4,
-          "mizuki": 37.8,
-          "pharah": 38.8,
-          "reaper": 55.7,
-          "shion": 49.6,
-          "sierra": 41.7,
-          "sojourn": 48,
-          "symmetra": 47.4,
-          "tracer": 53.1,
-          "vendetta": 42.7,
-          "venture": 43.7,
-          "wrecking-ball": 49.1,
-          "wuyang": 38.4
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {
@@ -17484,6 +17630,54 @@ const PLAYERS_COMP = [
           "wrecking-ball": 49.1,
           "wuyang": 39.4
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 178,
+        "w": 99,
+        "l": 79,
+        "t": 111823,
+        "k": 2.28,
+        "tot": {
+          "e": 3145,
+          "a": 28,
+          "dd": 1394,
+          "dm": 1636266,
+          "he": 63838
+        },
+        "r": {
+          "Tank": "gold-2",
+          "Damage": "gold-2",
+          "Support": null
+        },
+        "s": {
+          "anran": 54,
+          "ashe": 43.8,
+          "cassidy": 40.2,
+          "echo": 45.3,
+          "freja": 46.3,
+          "genji": 56.4,
+          "hazard": 42.5,
+          "lucio": 29.6,
+          "mauga": 64.3,
+          "mei": 35.1,
+          "mizuki": 38.2,
+          "pharah": 40.1,
+          "reaper": 56.3,
+          "reinhardt": 42.4,
+          "shion": 48.2,
+          "sierra": 42.4,
+          "sojourn": 48,
+          "soldier-76": 38.1,
+          "symmetra": 47.8,
+          "tracer": 55.7,
+          "vendetta": 43.3,
+          "venture": 43.7,
+          "winston": 33.6,
+          "wrecking-ball": 49.1,
+          "wuyang": 39.4
+        }
       }
     ]
   },
@@ -17745,7 +17939,8 @@ const PLAYERS_COMP = [
           "as10": 11.42,
           "wa": 54,
           "ca": 0
-        }
+        },
+        "rankDelta": 1
       },
       "baptiste": {
         "finalScore": 36.11,
@@ -17788,8 +17983,8 @@ const PLAYERS_COMP = [
         }
       },
       "cassidy": {
-        "finalScore": 46.09,
-        "battleScore": 38.92,
+        "finalScore": 45.34,
+        "battleScore": 38.29,
         "coeff": 1.33,
         "matchCoef": 0.89,
         "gamesPlayed": 7,
@@ -17805,11 +18000,12 @@ const PLAYERS_COMP = [
           "as10": 1.53,
           "wa": 40,
           "ca": 9
-        }
+        },
+        "rankDelta": -1
       },
       "doctrine": {
-        "finalScore": 35.33,
-        "battleScore": 34.35,
+        "finalScore": 35.12,
+        "battleScore": 34.15,
         "coeff": 1.21,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -17848,8 +18044,8 @@ const PLAYERS_COMP = [
         }
       },
       "kiriko": {
-        "finalScore": 41.4,
-        "battleScore": 39.75,
+        "finalScore": 40.86,
+        "battleScore": 39.23,
         "coeff": 1.21,
         "matchCoef": 0.86,
         "gamesPlayed": 5,
@@ -17865,11 +18061,12 @@ const PLAYERS_COMP = [
           "as10": 15.24,
           "wa": 29,
           "ca": 8
-        }
+        },
+        "rankDelta": -2
       },
       "mauga": {
-        "finalScore": 60.84,
-        "battleScore": 44.37,
+        "finalScore": 60.95,
+        "battleScore": 44.58,
         "coeff": 1.21,
         "matchCoef": 0.92,
         "gamesPlayed": 3,
@@ -17888,8 +18085,8 @@ const PLAYERS_COMP = [
         }
       },
       "mei": {
-        "finalScore": 47.07,
-        "battleScore": 41.6,
+        "finalScore": 47.09,
+        "battleScore": 41.62,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -17928,8 +18125,8 @@ const PLAYERS_COMP = [
         }
       },
       "moira": {
-        "finalScore": 58.63,
-        "battleScore": 42.15,
+        "finalScore": 57.94,
+        "battleScore": 41.1,
         "coeff": 1.21,
         "matchCoef": 0.97,
         "gamesPlayed": 14,
@@ -17945,11 +18142,12 @@ const PLAYERS_COMP = [
           "as10": 12.6,
           "wa": 0,
           "ca": 0
-        }
+        },
+        "rankDelta": -1
       },
       "orisa": {
-        "finalScore": 52.69,
-        "battleScore": 47.77,
+        "finalScore": 52.12,
+        "battleScore": 47.26,
         "coeff": 1.21,
         "matchCoef": 0.91,
         "gamesPlayed": 9,
@@ -17985,11 +18183,12 @@ const PLAYERS_COMP = [
           "as10": 1.91,
           "wa": 26,
           "ca": 17
-        }
+        },
+        "rankDelta": 1
       },
       "reaper": {
-        "finalScore": 56.82,
-        "battleScore": 37.1,
+        "finalScore": 56.79,
+        "battleScore": 37.09,
         "coeff": 1.33,
         "matchCoef": 0.92,
         "gamesPlayed": 1,
@@ -18045,7 +18244,8 @@ const PLAYERS_COMP = [
           "as10": 0,
           "wa": 25,
           "ca": 6
-        }
+        },
+        "rankDelta": 1
       },
       "vendetta": {
         "finalScore": 33.62,
@@ -18088,8 +18288,8 @@ const PLAYERS_COMP = [
         }
       },
       "zenyatta": {
-        "finalScore": 40.56,
-        "battleScore": 39.44,
+        "finalScore": 40.55,
+        "battleScore": 39.42,
         "coeff": 1.21,
         "matchCoef": 0.85,
         "gamesPlayed": 2,
@@ -18105,52 +18305,11 @@ const PLAYERS_COMP = [
           "as10": 17.15,
           "wa": 22,
           "ca": 17
-        }
+        },
+        "rankDelta": 1
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 89,
-        "w": 44,
-        "l": 45,
-        "t": 50643,
-        "k": 2.54,
-        "tot": {
-          "e": 1307,
-          "a": 146,
-          "dd": 571,
-          "dm": 865880,
-          "he": 355769
-        },
-        "r": {
-          "Tank": "gold-3",
-          "Damage": "platinum-5",
-          "Support": "gold-1"
-        },
-        "s": {
-          "ana": 46.3,
-          "baptiste": 36.1,
-          "bastion": 57.6,
-          "cassidy": 43.6,
-          "doctrine": 35.7,
-          "freja": 41.7,
-          "kiriko": 41,
-          "mauga": 60.7,
-          "mei": 46,
-          "mizuki": 38.1,
-          "moira": 58.2,
-          "orisa": 48.3,
-          "ramattra": 61.4,
-          "reaper": 55,
-          "sigma": 61.7,
-          "torbjorn": 37.5,
-          "vendetta": 33.7,
-          "winston": 42.9,
-          "zenyatta": 43.8
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -19368,6 +19527,48 @@ const PLAYERS_COMP = [
           "winston": 44.1,
           "zenyatta": 40.6
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 89,
+        "w": 44,
+        "l": 45,
+        "t": 50643,
+        "k": 2.54,
+        "tot": {
+          "e": 1307,
+          "a": 146,
+          "dd": 571,
+          "dm": 865880,
+          "he": 355769
+        },
+        "r": {
+          "Tank": "gold-3",
+          "Damage": "platinum-5",
+          "Support": "gold-1"
+        },
+        "s": {
+          "ana": 46.5,
+          "baptiste": 36.1,
+          "bastion": 56.5,
+          "cassidy": 45.3,
+          "doctrine": 35.1,
+          "freja": 42,
+          "kiriko": 40.9,
+          "mauga": 61,
+          "mei": 47.1,
+          "mizuki": 39.7,
+          "moira": 57.9,
+          "orisa": 52.1,
+          "ramattra": 61.4,
+          "reaper": 56.8,
+          "sigma": 60.8,
+          "torbjorn": 40.7,
+          "vendetta": 33.6,
+          "winston": 44.1,
+          "zenyatta": 40.6
+        }
       }
     ]
   }
@@ -19931,8 +20132,8 @@ const PLAYERS_ALL = [
         }
       },
       "cassidy": {
-        "finalScore": 62.59,
-        "battleScore": 42.99,
+        "finalScore": 62.58,
+        "battleScore": 42.98,
         "coeff": 1.33,
         "matchCoef": 1.09,
         "gamesPlayed": 74,
@@ -19948,12 +20149,11 @@ const PLAYERS_ALL = [
           "as10": 2.0983783783783783,
           "wa": 43.729729729729726,
           "ca": 14.783783783783784
-        },
-        "rankDelta": -1
+        }
       },
       "doctrine": {
-        "finalScore": 32.05,
-        "battleScore": 35.56,
+        "finalScore": 32.04,
+        "battleScore": 35.54,
         "coeff": 1,
         "matchCoef": 0.9,
         "gamesPlayed": 8,
@@ -19972,7 +20172,7 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 58.85,
+        "finalScore": 58.81,
         "battleScore": 33.25,
         "coeff": 1.33,
         "matchCoef": 0.97,
@@ -20012,8 +20212,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 60.85,
-        "battleScore": 46.41,
+        "finalScore": 60.68,
+        "battleScore": 46.29,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 21,
@@ -20029,7 +20229,8 @@ const PLAYERS_ALL = [
           "as10": 1.5295238095238097,
           "wa": 28.80952380952381,
           "ca": 10.19047619047619
-        }
+        },
+        "rankDeltaPower": -1
       },
       "sojourn": {
         "finalScore": 63.62,
@@ -20212,8 +20413,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 58.8,
-        "battleScore": 45.25,
+        "finalScore": 58.78,
+        "battleScore": 45.24,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 19,
@@ -20372,7 +20573,7 @@ const PLAYERS_ALL = [
         }
       },
       "junkrat": {
-        "finalScore": 51.81,
+        "finalScore": 51.82,
         "battleScore": 43.19,
         "coeff": 1.33,
         "matchCoef": 0.9,
@@ -20389,8 +20590,7 @@ const PLAYERS_ALL = [
           "as10": 3.66,
           "wa": 27,
           "ca": 0
-        },
-        "rankDelta": 1
+        }
       },
       "juno": {
         "finalScore": 40.57,
@@ -20413,7 +20613,7 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 37.02,
+        "finalScore": 37.03,
         "battleScore": 35.23,
         "coeff": 1,
         "matchCoef": 1.05,
@@ -20473,7 +20673,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 60.61,
+        "finalScore": 60.44,
         "battleScore": 43.18,
         "coeff": 1,
         "matchCoef": 1.01,
@@ -20553,8 +20753,8 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 58.94,
-        "battleScore": 38.59,
+        "finalScore": 58.84,
+        "battleScore": 38.58,
         "coeff": 1,
         "matchCoef": 0.99,
         "gamesPlayed": 21,
@@ -20573,8 +20773,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 43.72,
-        "battleScore": 43.29,
+        "finalScore": 43.71,
+        "battleScore": 43.28,
         "coeff": 1,
         "matchCoef": 1.01,
         "gamesPlayed": 28,
@@ -20693,8 +20893,8 @@ const PLAYERS_ALL = [
         }
       },
       "sombra": {
-        "finalScore": 36.92,
-        "battleScore": 39.42,
+        "finalScore": 36.9,
+        "battleScore": 39.4,
         "coeff": 1,
         "matchCoef": 0.94,
         "gamesPlayed": 12,
@@ -20710,11 +20910,12 @@ const PLAYERS_ALL = [
           "as10": 7.52,
           "wa": 35,
           "ca": 10
-        }
+        },
+        "rankDeltaPower": -1
       },
       "symmetra": {
-        "finalScore": 51.43,
-        "battleScore": 39.4,
+        "finalScore": 51.47,
+        "battleScore": 39.43,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 20,
@@ -20770,7 +20971,8 @@ const PLAYERS_ALL = [
           "as10": 0.11,
           "wa": 32,
           "ca": 12
-        }
+        },
+        "rankDeltaPower": 1
       },
       "vendetta": {
         "finalScore": 39.03,
@@ -20850,7 +21052,8 @@ const PLAYERS_ALL = [
           "as10": 3.11,
           "wa": 49,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": 1
       },
       "wrecking-ball": {
         "finalScore": 39.09,
@@ -20975,8 +21178,8 @@ const PLAYERS_ALL = [
         }
       },
       "cassidy": {
-        "finalScore": 62.59,
-        "battleScore": 42.99,
+        "finalScore": 62.58,
+        "battleScore": 42.98,
         "coeff": 1.33,
         "matchCoef": 1.09,
         "gamesPlayed": 74,
@@ -20992,12 +21195,11 @@ const PLAYERS_ALL = [
           "as10": 2.0983783783783783,
           "wa": 43.729729729729726,
           "ca": 14.783783783783784
-        },
-        "rankDelta": -1
+        }
       },
       "doctrine": {
-        "finalScore": 32.05,
-        "battleScore": 35.56,
+        "finalScore": 32.04,
+        "battleScore": 35.54,
         "coeff": 1,
         "matchCoef": 0.9,
         "gamesPlayed": 8,
@@ -21016,7 +21218,7 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 58.85,
+        "finalScore": 58.81,
         "battleScore": 33.25,
         "coeff": 1.33,
         "matchCoef": 0.97,
@@ -21056,8 +21258,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 60.85,
-        "battleScore": 46.41,
+        "finalScore": 60.68,
+        "battleScore": 46.29,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 21,
@@ -21073,7 +21275,8 @@ const PLAYERS_ALL = [
           "as10": 1.5295238095238097,
           "wa": 28.80952380952381,
           "ca": 10.19047619047619
-        }
+        },
+        "rankDeltaPower": -1
       },
       "sojourn": {
         "finalScore": 63.62,
@@ -21256,8 +21459,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 58.8,
-        "battleScore": 45.25,
+        "finalScore": 58.78,
+        "battleScore": 45.24,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 19,
@@ -21416,7 +21619,7 @@ const PLAYERS_ALL = [
         }
       },
       "junkrat": {
-        "finalScore": 51.81,
+        "finalScore": 51.82,
         "battleScore": 43.19,
         "coeff": 1.33,
         "matchCoef": 0.9,
@@ -21433,8 +21636,7 @@ const PLAYERS_ALL = [
           "as10": 3.66,
           "wa": 27,
           "ca": 0
-        },
-        "rankDelta": 1
+        }
       },
       "juno": {
         "finalScore": 40.57,
@@ -21457,7 +21659,7 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 37.02,
+        "finalScore": 37.03,
         "battleScore": 35.23,
         "coeff": 1,
         "matchCoef": 1.05,
@@ -21517,7 +21719,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 60.61,
+        "finalScore": 60.44,
         "battleScore": 43.18,
         "coeff": 1,
         "matchCoef": 1.01,
@@ -21597,8 +21799,8 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 58.94,
-        "battleScore": 38.59,
+        "finalScore": 58.84,
+        "battleScore": 38.58,
         "coeff": 1,
         "matchCoef": 0.99,
         "gamesPlayed": 21,
@@ -21617,8 +21819,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 43.72,
-        "battleScore": 43.29,
+        "finalScore": 43.71,
+        "battleScore": 43.28,
         "coeff": 1,
         "matchCoef": 1.01,
         "gamesPlayed": 28,
@@ -21737,8 +21939,8 @@ const PLAYERS_ALL = [
         }
       },
       "sombra": {
-        "finalScore": 36.92,
-        "battleScore": 39.42,
+        "finalScore": 36.9,
+        "battleScore": 39.4,
         "coeff": 1,
         "matchCoef": 0.94,
         "gamesPlayed": 12,
@@ -21754,11 +21956,12 @@ const PLAYERS_ALL = [
           "as10": 7.52,
           "wa": 35,
           "ca": 10
-        }
+        },
+        "rankDeltaPower": -1
       },
       "symmetra": {
-        "finalScore": 51.43,
-        "battleScore": 39.4,
+        "finalScore": 51.47,
+        "battleScore": 39.43,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 20,
@@ -21814,7 +22017,8 @@ const PLAYERS_ALL = [
           "as10": 0.11,
           "wa": 32,
           "ca": 12
-        }
+        },
+        "rankDeltaPower": 1
       },
       "vendetta": {
         "finalScore": 39.03,
@@ -21894,7 +22098,8 @@ const PLAYERS_ALL = [
           "as10": 3.11,
           "wa": 49,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": 1
       },
       "wrecking-ball": {
         "finalScore": 39.09,
@@ -21958,81 +22163,6 @@ const PLAYERS_ALL = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 1334,
-        "w": 666,
-        "l": 668,
-        "t": 672819,
-        "k": 2.33,
-        "tot": {
-          "e": 18634,
-          "a": 1549,
-          "dd": 8655,
-          "dm": 10942942,
-          "he": 2406550
-        },
-        "r": {
-          "Tank": null,
-          "Damage": "platinum-5",
-          "Support": null
-        },
-        "s": {
-          "anran": 62.8,
-          "ashe": 55.3,
-          "bastion": 63.6,
-          "cassidy": 61.6,
-          "doctrine": 32.2,
-          "reaper": 57.6,
-          "shion": 59.5,
-          "sierra": 60.3,
-          "sojourn": 62.4,
-          "soldier-76": 67.6,
-          "ana": 35.5,
-          "baptiste": 41.5,
-          "brigitte": 38.4,
-          "dmon": 33.6,
-          "domina": 48.3,
-          "doomfist": 35.3,
-          "dva": 44.7,
-          "echo": 58.7,
-          "emre": 52.5,
-          "freja": 45.3,
-          "genji": 46.6,
-          "hazard": 31.5,
-          "hanzo": 49.3,
-          "illari": 38.7,
-          "junker-queen": 42.9,
-          "junkrat": 51.8,
-          "juno": 40.4,
-          "kiriko": 37,
-          "lifeweaver": 36.4,
-          "lucio": 41.5,
-          "mauga": 57.1,
-          "mei": 49.8,
-          "mercy": 30.9,
-          "mizuki": 36.1,
-          "moira": 58.5,
-          "orisa": 42.9,
-          "pharah": 56.4,
-          "ramattra": 54.8,
-          "reinhardt": 32.9,
-          "roadhog": 36.3,
-          "sigma": 56.1,
-          "sombra": 36.9,
-          "symmetra": 51.3,
-          "torbjorn": 39.2,
-          "tracer": 61.1,
-          "vendetta": 39.3,
-          "venture": 42.9,
-          "widowmaker": 50.8,
-          "winston": 36.9,
-          "wrecking-ball": 39.1,
-          "zarya": 49.3,
-          "zenyatta": 38.8
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -24231,6 +24361,81 @@ const PLAYERS_ALL = [
           "zarya": 50.3,
           "zenyatta": 38.3
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 1359,
+        "w": 682,
+        "l": 677,
+        "t": 685112,
+        "k": 2.33,
+        "tot": {
+          "e": 19035,
+          "a": 1556,
+          "dd": 8831,
+          "dm": 11158784,
+          "he": 2418938
+        },
+        "r": {
+          "Tank": null,
+          "Damage": "platinum-5",
+          "Support": null
+        },
+        "s": {
+          "anran": 64.9,
+          "ashe": 57.2,
+          "bastion": 63.8,
+          "cassidy": 62.6,
+          "doctrine": 32,
+          "reaper": 58.8,
+          "shion": 59.7,
+          "sierra": 60.7,
+          "sojourn": 63.6,
+          "soldier-76": 67.1,
+          "ana": 36.1,
+          "baptiste": 41.3,
+          "brigitte": 38.3,
+          "dmon": 33.5,
+          "domina": 47.9,
+          "doomfist": 35.4,
+          "dva": 44.7,
+          "echo": 58.8,
+          "emre": 53.6,
+          "freja": 45,
+          "genji": 46.8,
+          "hazard": 31.5,
+          "hanzo": 49.5,
+          "illari": 38.6,
+          "junker-queen": 42.7,
+          "junkrat": 51.8,
+          "juno": 40.6,
+          "kiriko": 37,
+          "lifeweaver": 36.4,
+          "lucio": 41.4,
+          "mauga": 60.4,
+          "mei": 50.1,
+          "mercy": 30.9,
+          "mizuki": 36.2,
+          "moira": 58.8,
+          "orisa": 43.7,
+          "pharah": 57,
+          "ramattra": 57.4,
+          "reinhardt": 32.9,
+          "roadhog": 36.3,
+          "sigma": 56.1,
+          "sombra": 36.9,
+          "symmetra": 51.5,
+          "torbjorn": 39.2,
+          "tracer": 60.9,
+          "vendetta": 39,
+          "venture": 42.9,
+          "widowmaker": 51.8,
+          "winston": 36.9,
+          "wrecking-ball": 39.1,
+          "zarya": 50.3,
+          "zenyatta": 38.3
+        }
       }
     ]
   },
@@ -24795,8 +25000,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 55.96,
-        "battleScore": 43.73,
+        "finalScore": 55.94,
+        "battleScore": 43.72,
         "coeff": 1.33,
         "matchCoef": 0.96,
         "gamesPlayed": 16,
@@ -24835,8 +25040,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 66.85,
-        "battleScore": 50.22,
+        "finalScore": 66.79,
+        "battleScore": 50.2,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 17,
@@ -24875,7 +25080,7 @@ const PLAYERS_ALL = [
         }
       },
       "zenyatta": {
-        "finalScore": 57.74,
+        "finalScore": 57.75,
         "battleScore": 44.44,
         "coeff": 1.33,
         "matchCoef": 0.98,
@@ -24935,7 +25140,7 @@ const PLAYERS_ALL = [
         }
       },
       "ashe": {
-        "finalScore": 55.88,
+        "finalScore": 55.89,
         "battleScore": 41.71,
         "coeff": 1.33,
         "matchCoef": 1.01,
@@ -24995,8 +25200,8 @@ const PLAYERS_ALL = [
         }
       },
       "cassidy": {
-        "finalScore": 64.62,
-        "battleScore": 43.78,
+        "finalScore": 64.61,
+        "battleScore": 43.77,
         "coeff": 1.33,
         "matchCoef": 1.11,
         "gamesPlayed": 88,
@@ -25035,8 +25240,8 @@ const PLAYERS_ALL = [
         }
       },
       "doctrine": {
-        "finalScore": 60.97,
-        "battleScore": 46.51,
+        "finalScore": 60.95,
+        "battleScore": 46.49,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 21,
@@ -25055,7 +25260,7 @@ const PLAYERS_ALL = [
         }
       },
       "domina": {
-        "finalScore": 49.91,
+        "finalScore": 49.92,
         "battleScore": 48.53,
         "coeff": 1.21,
         "matchCoef": 0.85,
@@ -25112,7 +25317,8 @@ const PLAYERS_ALL = [
           "as10": 0,
           "wa": 33,
           "ca": 11
-        }
+        },
+        "rankDelta": -1
       },
       "freja": {
         "finalScore": 57.2,
@@ -25236,7 +25442,7 @@ const PLAYERS_ALL = [
       },
       "junkrat": {
         "finalScore": 48.58,
-        "battleScore": 37.96,
+        "battleScore": 37.97,
         "coeff": 1.33,
         "matchCoef": 0.96,
         "gamesPlayed": 16,
@@ -25275,8 +25481,8 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 60.71,
-        "battleScore": 42.58,
+        "finalScore": 60.69,
+        "battleScore": 42.56,
         "coeff": 1.33,
         "matchCoef": 1.07,
         "gamesPlayed": 57,
@@ -25292,7 +25498,8 @@ const PLAYERS_ALL = [
           "as10": 15.7,
           "wa": 28,
           "ca": 14
-        }
+        },
+        "rankDeltaPower": -1
       },
       "lifeweaver": {
         "finalScore": 49.47,
@@ -25335,7 +25542,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 62.67,
+        "finalScore": 62.51,
         "battleScore": 43.74,
         "coeff": 1.21,
         "matchCoef": 0.95,
@@ -25352,11 +25559,12 @@ const PLAYERS_ALL = [
           "as10": 8.46,
           "wa": 31,
           "ca": 11
-        }
+        },
+        "rankDeltaPower": -1
       },
       "mei": {
         "finalScore": 54.57,
-        "battleScore": 45.48,
+        "battleScore": 45.49,
         "coeff": 1.33,
         "matchCoef": 0.9,
         "gamesPlayed": 8,
@@ -25415,8 +25623,8 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 65.47,
-        "battleScore": 43.5,
+        "finalScore": 65.4,
+        "battleScore": 43.49,
         "coeff": 1.33,
         "matchCoef": 1.01,
         "gamesPlayed": 33,
@@ -25435,8 +25643,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 54.01,
-        "battleScore": 46.43,
+        "finalScore": 53.99,
+        "battleScore": 46.41,
         "coeff": 1.21,
         "matchCoef": 0.96,
         "gamesPlayed": 16,
@@ -25472,7 +25680,8 @@ const PLAYERS_ALL = [
           "as10": 5.3,
           "wa": 42,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": 1
       },
       "ramattra": {
         "finalScore": 60.92,
@@ -25552,7 +25761,8 @@ const PLAYERS_ALL = [
           "as10": 1.74,
           "wa": 32,
           "ca": 12
-        }
+        },
+        "rankDeltaPower": 1
       },
       "sigma": {
         "finalScore": 57.32,
@@ -25575,8 +25785,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 52.27,
-        "battleScore": 39.27,
+        "finalScore": 52.29,
+        "battleScore": 39.28,
         "coeff": 1.33,
         "matchCoef": 1,
         "gamesPlayed": 25,
@@ -25635,8 +25845,8 @@ const PLAYERS_ALL = [
         }
       },
       "sombra": {
-        "finalScore": 54.86,
-        "battleScore": 42.03,
+        "finalScore": 54.91,
+        "battleScore": 42.07,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 20,
@@ -25655,8 +25865,8 @@ const PLAYERS_ALL = [
         }
       },
       "symmetra": {
-        "finalScore": 45.55,
-        "battleScore": 39.04,
+        "finalScore": 45.58,
+        "battleScore": 39.07,
         "coeff": 1.33,
         "matchCoef": 0.88,
         "gamesPlayed": 6,
@@ -25672,7 +25882,8 @@ const PLAYERS_ALL = [
           "as10": 4.16,
           "wa": 34,
           "ca": 0
-        }
+        },
+        "rankDelta": 1
       },
       "torbjorn": {
         "finalScore": 52.14,
@@ -25877,8 +26088,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 55.96,
-        "battleScore": 43.73,
+        "finalScore": 55.94,
+        "battleScore": 43.72,
         "coeff": 1.33,
         "matchCoef": 0.96,
         "gamesPlayed": 16,
@@ -25917,8 +26128,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 66.85,
-        "battleScore": 50.22,
+        "finalScore": 66.79,
+        "battleScore": 50.2,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 17,
@@ -25957,7 +26168,7 @@ const PLAYERS_ALL = [
         }
       },
       "zenyatta": {
-        "finalScore": 57.74,
+        "finalScore": 57.75,
         "battleScore": 44.44,
         "coeff": 1.33,
         "matchCoef": 0.98,
@@ -26017,7 +26228,7 @@ const PLAYERS_ALL = [
         }
       },
       "ashe": {
-        "finalScore": 55.88,
+        "finalScore": 55.89,
         "battleScore": 41.71,
         "coeff": 1.33,
         "matchCoef": 1.01,
@@ -26077,8 +26288,8 @@ const PLAYERS_ALL = [
         }
       },
       "cassidy": {
-        "finalScore": 64.62,
-        "battleScore": 43.78,
+        "finalScore": 64.61,
+        "battleScore": 43.77,
         "coeff": 1.33,
         "matchCoef": 1.11,
         "gamesPlayed": 88,
@@ -26117,8 +26328,8 @@ const PLAYERS_ALL = [
         }
       },
       "doctrine": {
-        "finalScore": 60.97,
-        "battleScore": 46.51,
+        "finalScore": 60.95,
+        "battleScore": 46.49,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 21,
@@ -26137,7 +26348,7 @@ const PLAYERS_ALL = [
         }
       },
       "domina": {
-        "finalScore": 49.91,
+        "finalScore": 49.92,
         "battleScore": 48.53,
         "coeff": 1.21,
         "matchCoef": 0.85,
@@ -26194,7 +26405,8 @@ const PLAYERS_ALL = [
           "as10": 0,
           "wa": 33,
           "ca": 11
-        }
+        },
+        "rankDelta": -1
       },
       "freja": {
         "finalScore": 57.2,
@@ -26318,7 +26530,7 @@ const PLAYERS_ALL = [
       },
       "junkrat": {
         "finalScore": 48.58,
-        "battleScore": 37.96,
+        "battleScore": 37.97,
         "coeff": 1.33,
         "matchCoef": 0.96,
         "gamesPlayed": 16,
@@ -26357,8 +26569,8 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 60.71,
-        "battleScore": 42.58,
+        "finalScore": 60.69,
+        "battleScore": 42.56,
         "coeff": 1.33,
         "matchCoef": 1.07,
         "gamesPlayed": 57,
@@ -26374,7 +26586,8 @@ const PLAYERS_ALL = [
           "as10": 15.7,
           "wa": 28,
           "ca": 14
-        }
+        },
+        "rankDeltaPower": -1
       },
       "lifeweaver": {
         "finalScore": 49.47,
@@ -26417,7 +26630,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 62.67,
+        "finalScore": 62.51,
         "battleScore": 43.74,
         "coeff": 1.21,
         "matchCoef": 0.95,
@@ -26434,11 +26647,12 @@ const PLAYERS_ALL = [
           "as10": 8.46,
           "wa": 31,
           "ca": 11
-        }
+        },
+        "rankDeltaPower": -1
       },
       "mei": {
         "finalScore": 54.57,
-        "battleScore": 45.48,
+        "battleScore": 45.49,
         "coeff": 1.33,
         "matchCoef": 0.9,
         "gamesPlayed": 8,
@@ -26497,8 +26711,8 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 65.47,
-        "battleScore": 43.5,
+        "finalScore": 65.4,
+        "battleScore": 43.49,
         "coeff": 1.33,
         "matchCoef": 1.01,
         "gamesPlayed": 33,
@@ -26517,8 +26731,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 54.01,
-        "battleScore": 46.43,
+        "finalScore": 53.99,
+        "battleScore": 46.41,
         "coeff": 1.21,
         "matchCoef": 0.96,
         "gamesPlayed": 16,
@@ -26554,7 +26768,8 @@ const PLAYERS_ALL = [
           "as10": 5.3,
           "wa": 42,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": 1
       },
       "ramattra": {
         "finalScore": 60.92,
@@ -26634,7 +26849,8 @@ const PLAYERS_ALL = [
           "as10": 1.74,
           "wa": 32,
           "ca": 12
-        }
+        },
+        "rankDeltaPower": 1
       },
       "sigma": {
         "finalScore": 57.32,
@@ -26657,8 +26873,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 52.27,
-        "battleScore": 39.27,
+        "finalScore": 52.29,
+        "battleScore": 39.28,
         "coeff": 1.33,
         "matchCoef": 1,
         "gamesPlayed": 25,
@@ -26717,8 +26933,8 @@ const PLAYERS_ALL = [
         }
       },
       "sombra": {
-        "finalScore": 54.86,
-        "battleScore": 42.03,
+        "finalScore": 54.91,
+        "battleScore": 42.07,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 20,
@@ -26737,8 +26953,8 @@ const PLAYERS_ALL = [
         }
       },
       "symmetra": {
-        "finalScore": 45.55,
-        "battleScore": 39.04,
+        "finalScore": 45.58,
+        "battleScore": 39.07,
         "coeff": 1.33,
         "matchCoef": 0.88,
         "gamesPlayed": 6,
@@ -26754,7 +26970,8 @@ const PLAYERS_ALL = [
           "as10": 4.16,
           "wa": 34,
           "ca": 0
-        }
+        },
+        "rankDelta": 1
       },
       "torbjorn": {
         "finalScore": 52.14,
@@ -26918,83 +27135,6 @@ const PLAYERS_ALL = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 1341,
-        "w": 722,
-        "l": 619,
-        "t": 699513,
-        "k": 2.98,
-        "tot": {
-          "e": 19099,
-          "a": 1803,
-          "dd": 7025,
-          "dm": 9845301,
-          "he": 3248763
-        },
-        "r": {
-          "Tank": "gold-2",
-          "Damage": "platinum-2",
-          "Support": "platinum-3"
-        },
-        "s": {
-          "ana": 60.5,
-          "anran": 62,
-          "ashe": 55.5,
-          "bastion": 63.9,
-          "cassidy": 64.9,
-          "dmon": 55.7,
-          "doctrine": 60.2,
-          "doomfist": 61.8,
-          "echo": 58.2,
-          "freja": 59.5,
-          "genji": 66.5,
-          "jetpack-cat": 60,
-          "junkrat": 47.1,
-          "juno": 56.6,
-          "kiriko": 60.3,
-          "reaper": 65.2,
-          "sierra": 51.5,
-          "sojourn": 61.3,
-          "symmetra": 45.7,
-          "tracer": 59,
-          "vendetta": 60.7,
-          "widowmaker": 62.4,
-          "baptiste": 48.7,
-          "brigitte": 57.8,
-          "domina": 50,
-          "dva": 61.6,
-          "emre": 47.9,
-          "hazard": 51.4,
-          "hanzo": 44.4,
-          "illari": 55.2,
-          "junker-queen": 39.6,
-          "lifeweaver": 49.5,
-          "lucio": 46.2,
-          "mauga": 60,
-          "mei": 53.7,
-          "mercy": 40.2,
-          "mizuki": 50.8,
-          "moira": 65,
-          "orisa": 53.5,
-          "pharah": 60.6,
-          "ramattra": 57.9,
-          "reinhardt": 54.8,
-          "roadhog": 58.4,
-          "shion": 62.3,
-          "sigma": 57.3,
-          "soldier-76": 52.9,
-          "sombra": 55.2,
-          "torbjorn": 52.2,
-          "venture": 45,
-          "winston": 51.3,
-          "wrecking-ball": 56.2,
-          "wuyang": 53.9,
-          "zarya": 54,
-          "zenyatta": 55.8
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {
@@ -29314,6 +29454,83 @@ const PLAYERS_ALL = [
           "wrecking-ball": 55.4,
           "zarya": 54
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 1394,
+        "w": 747,
+        "l": 647,
+        "t": 724420,
+        "k": 2.98,
+        "tot": {
+          "e": 19781,
+          "a": 1967,
+          "dd": 7294,
+          "dm": 10256415,
+          "he": 3446552
+        },
+        "r": {
+          "Tank": "gold-2",
+          "Damage": "platinum-1",
+          "Support": "platinum-3"
+        },
+        "s": {
+          "brigitte": 58.1,
+          "doomfist": 58.4,
+          "echo": 55.9,
+          "genji": 66.2,
+          "reaper": 66.8,
+          "wuyang": 53.8,
+          "zenyatta": 57.8,
+          "ana": 60.8,
+          "anran": 64.1,
+          "ashe": 55.9,
+          "baptiste": 52.7,
+          "bastion": 63.4,
+          "cassidy": 64.6,
+          "dmon": 56.2,
+          "doctrine": 61,
+          "domina": 49.9,
+          "dva": 60.9,
+          "emre": 47.8,
+          "freja": 57.2,
+          "hazard": 54.7,
+          "hanzo": 44.3,
+          "illari": 55.1,
+          "jetpack-cat": 59.3,
+          "junker-queen": 50.3,
+          "junkrat": 48.6,
+          "juno": 56.8,
+          "kiriko": 60.7,
+          "lifeweaver": 49.5,
+          "lucio": 50,
+          "mauga": 62.5,
+          "mei": 54.6,
+          "mercy": 40.2,
+          "mizuki": 50.7,
+          "moira": 65.4,
+          "orisa": 54,
+          "pharah": 60.7,
+          "ramattra": 60.9,
+          "reinhardt": 54.4,
+          "roadhog": 58.1,
+          "shion": 62.6,
+          "sigma": 57.3,
+          "sierra": 52.3,
+          "sojourn": 62,
+          "soldier-76": 52.8,
+          "sombra": 54.9,
+          "symmetra": 45.6,
+          "torbjorn": 52.1,
+          "tracer": 59.2,
+          "vendetta": 60.2,
+          "venture": 45,
+          "widowmaker": 63.1,
+          "winston": 53.5,
+          "wrecking-ball": 55.4,
+          "zarya": 54
+        }
       }
     ]
   },
@@ -29340,66 +29557,66 @@ const PLAYERS_ALL = [
       },
       "Support": {
         "division": "platinum",
-        "tier": 2,
+        "tier": 3,
         "icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_PlatinumTier.694340e3a5b2031d4fac9eb1d8f52c6855d4c072.png"
       }
     },
     "rankTier": "Emerald 4",
     "overall": {
-      "matches": 1144,
-      "wins": 597,
-      "losses": 547,
-      "wr": 52.19,
+      "matches": 1152,
+      "wins": 603,
+      "losses": 549,
+      "wr": 52.34,
       "kda": 2.79,
-      "elim": 15.82,
-      "deaths": 6.27,
-      "dmg": 9635.38,
-      "heal": 3762.04,
-      "time": 595192,
+      "elim": 15.81,
+      "deaths": 6.28,
+      "dmg": 9633.66,
+      "heal": 3778.45,
+      "time": 599312,
       "tot": {
-        "e": 15695,
-        "a": 1661,
-        "dd": 6220,
-        "dm": 9558166,
-        "he": 3731897
+        "e": 15796,
+        "a": 1669,
+        "dd": 6269,
+        "dm": 9622617,
+        "he": 3774116
       }
     },
     "roles": {
       "Tank": {
-        "g": 371,
-        "w": 191,
+        "g": 373,
+        "w": 193,
         "l": 180,
-        "time": 191153,
-        "wr": 51.48,
-        "kda": 3.44,
-        "elim": 18.92,
+        "time": 191778,
+        "wr": 51.74,
+        "kda": 3.45,
+        "elim": 18.93,
         "deaths": 6.01,
-        "dmg": 12720.53,
-        "heal": 1393.18
+        "dmg": 12725.53,
+        "heal": 1390.7
       },
       "Damage": {
-        "g": 344,
+        "g": 345,
         "w": 186,
-        "l": 158,
-        "time": 179614,
-        "wr": 54.07,
-        "kda": 2.31,
-        "elim": 16.61,
-        "deaths": 7.39,
-        "dmg": 11503.05,
-        "heal": 285.78
+        "l": 159,
+        "time": 180900,
+        "wr": 53.91,
+        "kda": 2.3,
+        "elim": 16.58,
+        "deaths": 7.4,
+        "dmg": 11523.28,
+        "heal": 291.36
       },
       "Support": {
-        "g": 429,
-        "w": 220,
-        "l": 209,
-        "time": 224425,
-        "wr": 51.28,
+        "g": 434,
+        "w": 224,
+        "l": 210,
+        "time": 226634,
+        "wr": 51.61,
         "kda": 2.7,
         "elim": 12.56,
         "deaths": 5.6,
-        "dmg": 5512.86,
-        "heal": 8561.86
+        "dmg": 5509.02,
+        "heal": 8582.37
       }
     },
     "heroes": [
@@ -29415,17 +29632,17 @@ const PLAYERS_ALL = [
         "slug": "moira",
         "n": "Moira",
         "role": "Support",
-        "g": 88,
-        "wr": 61.36,
-        "kda": 3.8
+        "g": 89,
+        "wr": 60.67,
+        "kda": 3.78
       },
       {
         "slug": "kiriko",
         "n": "Kiriko",
         "role": "Support",
-        "g": 67,
-        "wr": 37.31,
-        "kda": 1.75
+        "g": 68,
+        "wr": 38.24,
+        "kda": 1.77
       },
       {
         "slug": "ana",
@@ -29439,9 +29656,9 @@ const PLAYERS_ALL = [
         "slug": "domina",
         "n": "Domina",
         "role": "Tank",
-        "g": 45,
-        "wr": 64.44,
-        "kda": 5.2
+        "g": 46,
+        "wr": 65.22,
+        "kda": 5.18
       },
       {
         "slug": "anran",
@@ -29460,20 +29677,20 @@ const PLAYERS_ALL = [
         "kda": 1.86
       },
       {
+        "slug": "mauga",
+        "n": "Mauga",
+        "role": "Tank",
+        "g": 39,
+        "wr": 61.54,
+        "kda": 4.55
+      },
+      {
         "slug": "vendetta",
         "n": "Vendetta",
         "role": "Damage",
         "g": 39,
         "wr": 56.41,
         "kda": 2.12
-      },
-      {
-        "slug": "mauga",
-        "n": "Mauga",
-        "role": "Tank",
-        "g": 38,
-        "wr": 60.53,
-        "kda": 4.6
       },
       {
         "slug": "sierra",
@@ -29489,7 +29706,7 @@ const PLAYERS_ALL = [
         "role": "Tank",
         "g": 34,
         "wr": 44.12,
-        "kda": 3.87
+        "kda": 3.95
       },
       {
         "slug": "lifeweaver",
@@ -29503,8 +29720,8 @@ const PLAYERS_ALL = [
         "slug": "doctrine",
         "n": "Doctrine",
         "role": "Support",
-        "g": 31,
-        "wr": 67.74,
+        "g": 32,
+        "wr": 68.75,
         "kda": 2.56
       },
       {
@@ -29520,8 +29737,8 @@ const PLAYERS_ALL = [
         "n": "Junkrat",
         "role": "Damage",
         "g": 25,
-        "wr": 52,
-        "kda": 2.37
+        "wr": 48,
+        "kda": 2.32
       },
       {
         "slug": "winston",
@@ -29530,6 +29747,14 @@ const PLAYERS_ALL = [
         "g": 25,
         "wr": 36,
         "kda": 3.02
+      },
+      {
+        "slug": "zenyatta",
+        "n": "Zenyatta",
+        "role": "Support",
+        "g": 25,
+        "wr": 52,
+        "kda": 3.3
       },
       {
         "slug": "bastion",
@@ -29546,14 +29771,6 @@ const PLAYERS_ALL = [
         "g": 24,
         "wr": 45.83,
         "kda": 1.66
-      },
-      {
-        "slug": "zenyatta",
-        "n": "Zenyatta",
-        "role": "Support",
-        "g": 24,
-        "wr": 50,
-        "kda": 3.31
       },
       {
         "slug": "juno",
@@ -29575,9 +29792,9 @@ const PLAYERS_ALL = [
         "slug": "sombra",
         "n": "Sombra",
         "role": "Support",
-        "g": 21,
-        "wr": 57.14,
-        "kda": 5.94
+        "g": 22,
+        "wr": 59.09,
+        "kda": 5.74
       },
       {
         "slug": "freja",
@@ -29609,7 +29826,7 @@ const PLAYERS_ALL = [
         "role": "Damage",
         "g": 14,
         "wr": 35.71,
-        "kda": 2.09
+        "kda": 2.07
       },
       {
         "slug": "widowmaker",
@@ -29649,7 +29866,7 @@ const PLAYERS_ALL = [
         "role": "Damage",
         "g": 12,
         "wr": 66.67,
-        "kda": 4.35
+        "kda": 4.29
       },
       {
         "slug": "pharah",
@@ -29681,7 +29898,7 @@ const PLAYERS_ALL = [
         "role": "Damage",
         "g": 10,
         "wr": 60,
-        "kda": 1.99
+        "kda": 2.1
       },
       {
         "slug": "sojourn",
@@ -29729,7 +29946,7 @@ const PLAYERS_ALL = [
         "role": "Damage",
         "g": 8,
         "wr": 75,
-        "kda": 2.57
+        "kda": 2.56
       },
       {
         "slug": "torbjorn",
@@ -29796,6 +30013,14 @@ const PLAYERS_ALL = [
         "kda": 1.53
       },
       {
+        "slug": "hudson",
+        "n": "Hudson",
+        "role": "Damage",
+        "g": 2,
+        "wr": 50,
+        "kda": 0.56
+      },
+      {
         "slug": "mercy",
         "n": "Mercy",
         "role": "Support",
@@ -29810,14 +30035,6 @@ const PLAYERS_ALL = [
         "g": 2,
         "wr": 0,
         "kda": 1.15
-      },
-      {
-        "slug": "hudson",
-        "n": "Hudson",
-        "role": "Damage",
-        "g": 1,
-        "wr": 0,
-        "kda": 0.62
       }
     ],
     "bscore": {
@@ -29839,8 +30056,7 @@ const PLAYERS_ALL = [
           "as10": 11.16566037735849,
           "wa": 53.113207547169814,
           "ca": 0
-        },
-        "rankDeltaPower": 1
+        }
       },
       "anran": {
         "finalScore": 70.29,
@@ -29863,25 +30079,25 @@ const PLAYERS_ALL = [
         }
       },
       "ashe": {
-        "finalScore": 52.26,
-        "battleScore": 37.58,
+        "finalScore": 52.09,
+        "battleScore": 37.46,
         "coeff": 1.46,
         "matchCoef": 0.95,
         "gamesPlayed": 14,
         "rankIndex": 4,
         "det": {
           "g": 14,
-          "time": 7078,
-          "wr": 40.642857142857146,
-          "el10": 13.14,
-          "de10": 6.268571428571429,
-          "dm10": 8091.357142857143,
+          "time": 7168,
+          "wr": 40.357142857142854,
+          "el10": 13.015,
+          "de10": 6.24,
+          "dm10": 8123.857142857143,
           "he10": 0,
-          "as10": 1.355714285714286,
-          "wa": 39.57142857142857,
-          "ca": 16.714285714285715
+          "as10": 1.3435714285714286,
+          "wa": 39.5,
+          "ca": 16.642857142857142
         },
-        "rankDelta": 1
+        "rankDelta": -1
       },
       "brigitte": {
         "finalScore": 45.86,
@@ -29901,48 +30117,46 @@ const PLAYERS_ALL = [
           "as10": 12.963636363636363,
           "wa": 0,
           "ca": 0
-        },
-        "rankDelta": -1
+        }
       },
       "doctrine": {
-        "finalScore": 64.79,
-        "battleScore": 47.78,
+        "finalScore": 64.69,
+        "battleScore": 47.58,
         "coeff": 1.33,
         "matchCoef": 1.02,
-        "gamesPlayed": 31,
+        "gamesPlayed": 32,
         "rankIndex": 3,
         "det": {
-          "g": 31,
-          "time": 16532,
-          "wr": 67.38709677419355,
-          "el10": 12.331612903225805,
-          "de10": 4.762903225806451,
-          "dm10": 3447.6129032258063,
-          "he10": 9700.612903225807,
-          "as10": 18.604193548387098,
-          "wa": 54.193548387096776,
+          "g": 32,
+          "time": 16817,
+          "wr": 66.125,
+          "el10": 12.2046875,
+          "de10": 4.724375,
+          "dm10": 3415.8125,
+          "he10": 9793.9375,
+          "as10": 18.4715625,
+          "wa": 54.4375,
           "ca": 0
-        },
-        "rankDeltaPower": 3
+        }
       },
       "domina": {
-        "finalScore": 84.62,
-        "battleScore": 55,
+        "finalScore": 84.81,
+        "battleScore": 55.02,
         "coeff": 1.46,
         "matchCoef": 1.05,
-        "gamesPlayed": 45,
+        "gamesPlayed": 46,
         "rankIndex": 4,
         "det": {
-          "g": 45,
-          "time": 24672,
-          "wr": 65.55555555555556,
-          "el10": 23.525333333333336,
-          "de10": 4.529111111111111,
-          "dm10": 12911.022222222222,
-          "he10": 3108.711111111111,
-          "as10": 4.128666666666667,
-          "wa": 48.93333333333333,
-          "ca": 11.355555555555556
+          "g": 46,
+          "time": 24723,
+          "wr": 65.69565217391305,
+          "el10": 23.49586956521739,
+          "de10": 4.539130434782609,
+          "dm10": 12893.5,
+          "he10": 3112.521739130435,
+          "as10": 4.123043478260869,
+          "wa": 48.891304347826086,
+          "ca": 11.369565217391305
         }
       },
       "genji": {
@@ -29965,6 +30179,27 @@ const PLAYERS_ALL = [
           "ca": 7.2
         }
       },
+      "hudson": {
+        "finalScore": 47.2,
+        "battleScore": 37.93,
+        "coeff": 1.46,
+        "matchCoef": 0.85,
+        "gamesPlayed": 2,
+        "rankIndex": 4,
+        "det": {
+          "g": 2,
+          "time": 788,
+          "wr": 29.5,
+          "el10": 7.8149999999999995,
+          "de10": 13.545000000000002,
+          "dm10": 5799.5,
+          "he10": 0,
+          "as10": 3.075,
+          "wa": 44.5,
+          "ca": 11
+        },
+        "rankDelta": -1
+      },
       "junker-queen": {
         "finalScore": 60.22,
         "battleScore": 43.92,
@@ -29986,27 +30221,28 @@ const PLAYERS_ALL = [
         }
       },
       "junkrat": {
-        "finalScore": 59.97,
-        "battleScore": 40.96,
+        "finalScore": 59.7,
+        "battleScore": 40.78,
         "coeff": 1.46,
         "matchCoef": 1,
         "gamesPlayed": 25,
         "rankIndex": 4,
         "det": {
           "g": 25,
-          "time": 13447,
-          "wr": 51.08,
-          "el10": 15.418399999999998,
-          "de10": 7.1752,
-          "dm10": 9191.52,
+          "time": 13643,
+          "wr": 50.6,
+          "el10": 15.2744,
+          "de10": 7.2104,
+          "dm10": 9175.52,
           "he10": 0,
-          "as10": 1.9424000000000001,
+          "as10": 1.9264,
           "wa": 23.32,
           "ca": 0
-        }
+        },
+        "rankDelta": -1
       },
       "juno": {
-        "finalScore": 54.42,
+        "finalScore": 54.43,
         "battleScore": 41.19,
         "coeff": 1.33,
         "matchCoef": 0.99,
@@ -30024,69 +30260,111 @@ const PLAYERS_ALL = [
           "wa": 38.17391304347826,
           "ca": 7.913043478260869
         },
-        "rankDelta": -2,
-        "rankDeltaPower": -1
+        "rankDelta": 1
+      },
+      "kiriko": {
+        "finalScore": 54.27,
+        "battleScore": 37.52,
+        "coeff": 1.33,
+        "matchCoef": 1.09,
+        "gamesPlayed": 68,
+        "rankIndex": 3,
+        "det": {
+          "g": 68,
+          "time": 34585,
+          "wr": 37.9264705882353,
+          "el10": 6.81485294117647,
+          "de10": 6.230441176470588,
+          "dm10": 2957.8676470588234,
+          "he10": 9469.20588235294,
+          "as10": 16.64455882352941,
+          "wa": 28.044117647058822,
+          "ca": 14
+        },
+        "rankDeltaPower": 2
+      },
+      "mauga": {
+        "finalScore": 68.39,
+        "battleScore": 46.39,
+        "coeff": 1.46,
+        "matchCoef": 1.02,
+        "gamesPlayed": 39,
+        "rankIndex": 4,
+        "det": {
+          "g": 39,
+          "time": 19428,
+          "wr": 60.38461538461539,
+          "el10": 24.032820512820514,
+          "de10": 6.356410256410257,
+          "dm10": 11317.615384615385,
+          "he10": 1510.1538461538462,
+          "as10": 7.748205128205129,
+          "wa": 31,
+          "ca": 11.025641025641026
+        }
       },
       "mei": {
-        "finalScore": 66.97,
-        "battleScore": 48.84,
+        "finalScore": 67,
+        "battleScore": 48.87,
         "coeff": 1.46,
         "matchCoef": 0.94,
         "gamesPlayed": 12,
         "rankIndex": 4,
         "det": {
           "g": 12,
-          "time": 7349,
-          "wr": 67.33333333333333,
-          "el10": 19.4175,
-          "de10": 6.0441666666666665,
-          "dm10": 7686.583333333333,
-          "he10": 1352.4166666666667,
-          "as10": 7.376666666666668,
+          "time": 7407,
+          "wr": 67.75,
+          "el10": 19.300833333333333,
+          "de10": 6.069166666666668,
+          "dm10": 7658.666666666667,
+          "he10": 1359.5,
+          "as10": 7.335000000000001,
           "wa": 52.416666666666664,
+          "ca": 0
+        },
+        "rankDelta": 1
+      },
+      "moira": {
+        "finalScore": 68.68,
+        "battleScore": 48.92,
+        "coeff": 1.33,
+        "matchCoef": 1.05,
+        "gamesPlayed": 89,
+        "rankIndex": 3,
+        "det": {
+          "g": 89,
+          "time": 47239,
+          "wr": 60.71910112359551,
+          "el10": 19.087977528089887,
+          "de10": 5.036292134831461,
+          "dm10": 6809.606741573034,
+          "he10": 9216.629213483146,
+          "as10": 13.47011235955056,
+          "wa": 0,
           "ca": 0
         }
       },
-      "moira": {
-        "finalScore": 68.77,
-        "battleScore": 49.06,
-        "coeff": 1.33,
-        "matchCoef": 1.05,
-        "gamesPlayed": 88,
-        "rankIndex": 3,
-        "det": {
-          "g": 88,
-          "time": 46398,
-          "wr": 61.43181818181818,
-          "el10": 19.047954545454544,
-          "de10": 5.0085227272727275,
-          "dm10": 6811.534090909091,
-          "he10": 9188.545454545454,
-          "as10": 13.41159090909091,
-          "wa": 0,
-          "ca": 0
-        },
-        "rankDelta": -1
-      },
       "orisa": {
-        "finalScore": 60.73,
-        "battleScore": 40.4,
+        "finalScore": 61.38,
+        "battleScore": 40.84,
         "coeff": 1.46,
         "matchCoef": 1.03,
         "gamesPlayed": 34,
         "rankIndex": 4,
         "det": {
           "g": 34,
-          "time": 18322,
-          "wr": 42.411764705882355,
-          "el10": 19.23,
-          "de10": 5.958823529411765,
-          "dm10": 10858.058823529413,
+          "time": 18729,
+          "wr": 43.1764705882353,
+          "el10": 19.358823529411765,
+          "de10": 5.919411764705882,
+          "dm10": 10960.70588235294,
           "he10": 23.943529411764708,
           "as10": 3.8623529411764705,
-          "wa": 31.764705882352942,
-          "ca": 10.058823529411764
-        }
+          "wa": 31.88235294117647,
+          "ca": 10.117647058823529
+        },
+        "rankDelta": 2,
+        "rankDeltaPower": 1
       },
       "pharah": {
         "finalScore": 53.38,
@@ -30129,25 +30407,26 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 64.57,
-        "battleScore": 42.15,
+        "finalScore": 65.08,
+        "battleScore": 43.27,
         "coeff": 1.46,
         "matchCoef": 0.96,
         "gamesPlayed": 10,
         "rankIndex": 4,
         "det": {
           "g": 10,
-          "time": 4925,
-          "wr": 54,
-          "el10": 16.188,
-          "de10": 8.193999999999999,
-          "dm10": 6947.4,
-          "he10": 1387,
+          "time": 5467,
+          "wr": 60,
+          "el10": 16.706,
+          "de10": 8.016000000000002,
+          "dm10": 6775.4,
+          "he10": 1358.8,
           "as10": 0,
-          "wa": 32.4,
+          "wa": 32,
           "ca": 11.8
         },
-        "rankDeltaPower": -2
+        "rankDelta": 5,
+        "rankDeltaPower": 3
       },
       "reinhardt": {
         "finalScore": 69.74,
@@ -30167,7 +30446,8 @@ const PLAYERS_ALL = [
           "as10": 1.6837383177570093,
           "wa": 0,
           "ca": 0
-        }
+        },
+        "rankDelta": -1
       },
       "roadhog": {
         "finalScore": 66.39,
@@ -30230,8 +30510,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 57.95,
-        "battleScore": 38.46,
+        "finalScore": 57.89,
+        "battleScore": 38.42,
         "coeff": 1.46,
         "matchCoef": 1.03,
         "gamesPlayed": 35,
@@ -30270,45 +30550,47 @@ const PLAYERS_ALL = [
         }
       },
       "sombra": {
-        "finalScore": 64.95,
-        "battleScore": 49.55,
+        "finalScore": 64.57,
+        "battleScore": 49.05,
         "coeff": 1.33,
-        "matchCoef": 0.98,
-        "gamesPlayed": 21,
+        "matchCoef": 0.99,
+        "gamesPlayed": 22,
         "rankIndex": 3,
         "det": {
-          "g": 21,
-          "time": 11667,
-          "wr": 59.714285714285715,
-          "el10": 17.454285714285714,
-          "de10": 4.368571428571429,
-          "dm10": 4187.285714285715,
-          "he10": 8671,
-          "as10": 20.714285714285715,
-          "wa": 30.285714285714285,
-          "ca": 6.857142857142857
+          "g": 22,
+          "time": 11788,
+          "wr": 58.63636363636363,
+          "el10": 17.303636363636365,
+          "de10": 4.483636363636363,
+          "dm10": 4158.454545454545,
+          "he10": 8666.181818181818,
+          "as10": 20.426363636363636,
+          "wa": 30.363636363636363,
+          "ca": 6.818181818181818
         },
-        "rankDeltaPower": 3
+        "rankDelta": -1,
+        "rankDeltaPower": -2
       },
       "symmetra": {
-        "finalScore": 64.61,
-        "battleScore": 48.96,
+        "finalScore": 63.76,
+        "battleScore": 48.31,
         "coeff": 1.46,
         "matchCoef": 0.9,
         "gamesPlayed": 8,
         "rankIndex": 4,
         "det": {
           "g": 8,
-          "time": 4126,
-          "wr": 78.125,
-          "el10": 19.108750000000004,
-          "de10": 7.376250000000001,
-          "dm10": 8062,
-          "he10": 544.25,
-          "as10": 5.515,
-          "wa": 34.875,
+          "time": 4340,
+          "wr": 74.75,
+          "el10": 19.218750000000004,
+          "de10": 7.35125,
+          "dm10": 8106.75,
+          "he10": 558.875,
+          "as10": 5.404999999999999,
+          "wa": 34.25,
           "ca": 0
         },
+        "rankDelta": -1,
         "rankDeltaPower": -2
       },
       "vendetta": {
@@ -30330,28 +30612,29 @@ const PLAYERS_ALL = [
           "wa": 0,
           "ca": 0
         },
-        "rankDeltaPower": -2
+        "rankDelta": -1,
+        "rankDeltaPower": 1
       },
       "zenyatta": {
-        "finalScore": 56.13,
-        "battleScore": 42.32,
+        "finalScore": 56.52,
+        "battleScore": 42.46,
         "coeff": 1.33,
         "matchCoef": 1,
-        "gamesPlayed": 24,
+        "gamesPlayed": 25,
         "rankIndex": 3,
         "det": {
-          "g": 24,
-          "time": 12072,
-          "wr": 52.75,
-          "el10": 14.27875,
-          "de10": 6.89125,
-          "dm10": 6265.125,
-          "he10": 6714.041666666667,
-          "as10": 16.357499999999998,
-          "wa": 27.25,
-          "ca": 11.291666666666666
+          "g": 25,
+          "time": 12176,
+          "wr": 53.32,
+          "el10": 14.236799999999999,
+          "de10": 6.809200000000001,
+          "dm10": 6235.24,
+          "he10": 6688.08,
+          "as10": 16.4472,
+          "wa": 27.24,
+          "ca": 11.48
         },
-        "rankDeltaPower": -2
+        "rankDeltaPower": 2
       },
       "baptiste": {
         "finalScore": 51.28,
@@ -30371,7 +30654,8 @@ const PLAYERS_ALL = [
           "as10": 12.09,
           "wa": 30,
           "ca": 9
-        }
+        },
+        "rankDelta": -1
       },
       "bastion": {
         "finalScore": 65.16,
@@ -30394,7 +30678,7 @@ const PLAYERS_ALL = [
         }
       },
       "cassidy": {
-        "finalScore": 54.34,
+        "finalScore": 54.33,
         "battleScore": 37.24,
         "coeff": 1.46,
         "matchCoef": 1,
@@ -30431,7 +30715,8 @@ const PLAYERS_ALL = [
           "as10": 4.21,
           "wa": 29,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": -1
       },
       "doomfist": {
         "finalScore": 49.1,
@@ -30472,11 +30757,11 @@ const PLAYERS_ALL = [
           "wa": 24,
           "ca": 7
         },
-        "rankDeltaPower": 1
+        "rankDeltaPower": -1
       },
       "echo": {
         "finalScore": 49.5,
-        "battleScore": 39.78,
+        "battleScore": 39.77,
         "coeff": 1.46,
         "matchCoef": 0.85,
         "gamesPlayed": 4,
@@ -30495,7 +30780,7 @@ const PLAYERS_ALL = [
         }
       },
       "emre": {
-        "finalScore": 43.87,
+        "finalScore": 43.88,
         "battleScore": 35.26,
         "coeff": 1.46,
         "matchCoef": 0.85,
@@ -30552,7 +30837,8 @@ const PLAYERS_ALL = [
           "as10": 5,
           "wa": 33,
           "ca": 10
-        }
+        },
+        "rankDelta": -1
       },
       "hanzo": {
         "finalScore": 65.56,
@@ -30572,26 +30858,6 @@ const PLAYERS_ALL = [
           "as10": 6.46,
           "wa": 21,
           "ca": 11
-        }
-      },
-      "hudson": {
-        "finalScore": 47.47,
-        "battleScore": 38.14,
-        "coeff": 1.46,
-        "matchCoef": 0.85,
-        "gamesPlayed": 1,
-        "rankIndex": 4,
-        "det": {
-          "g": 1,
-          "time": 359,
-          "wr": 0,
-          "el10": 10.04,
-          "de10": 11.71,
-          "dm10": 6583,
-          "he10": 0,
-          "as10": 3.35,
-          "wa": 40,
-          "ca": 15
         }
       },
       "illari": {
@@ -30632,28 +30898,9 @@ const PLAYERS_ALL = [
           "as10": 15.29,
           "wa": 31,
           "ca": 8
-        }
-      },
-      "kiriko": {
-        "finalScore": 53.74,
-        "battleScore": 37.2,
-        "coeff": 1.33,
-        "matchCoef": 1.09,
-        "gamesPlayed": 67,
-        "rankIndex": 3,
-        "det": {
-          "g": 67,
-          "time": 33727,
-          "wr": 37,
-          "el10": 6.76,
-          "de10": 6.24,
-          "dm10": 2940,
-          "he10": 9461,
-          "as10": 16.58,
-          "wa": 28,
-          "ca": 14
         },
-        "rankDelta": 1
+        "rankDelta": -1,
+        "rankDeltaPower": -1
       },
       "lifeweaver": {
         "finalScore": 56.64,
@@ -30673,27 +30920,6 @@ const PLAYERS_ALL = [
           "as10": 12.72,
           "wa": 28,
           "ca": 8
-        },
-        "rankDelta": 1
-      },
-      "mauga": {
-        "finalScore": 68.6,
-        "battleScore": 46.66,
-        "coeff": 1.46,
-        "matchCoef": 1.02,
-        "gamesPlayed": 38,
-        "rankIndex": 4,
-        "det": {
-          "g": 38,
-          "time": 18907,
-          "wr": 61,
-          "el10": 24.18,
-          "de10": 6.19,
-          "dm10": 11334,
-          "he10": 1493,
-          "as10": 7.77,
-          "wa": 31,
-          "ca": 11
         }
       },
       "mercy": {
@@ -30754,7 +30980,8 @@ const PLAYERS_ALL = [
           "as10": 2.02,
           "wa": 35,
           "ca": 8
-        }
+        },
+        "rankDelta": -1
       },
       "torbjorn": {
         "finalScore": 55.34,
@@ -30835,7 +31062,8 @@ const PLAYERS_ALL = [
           "as10": 4.89,
           "wa": 58,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": -1
       },
       "wuyang": {
         "finalScore": 51.98,
@@ -30855,7 +31083,8 @@ const PLAYERS_ALL = [
           "as10": 15.53,
           "wa": 28,
           "ca": 0
-        }
+        },
+        "rankDelta": 1
       },
       "zarya": {
         "finalScore": 56.22,
@@ -30876,7 +31105,7 @@ const PLAYERS_ALL = [
           "wa": 40,
           "ca": 0
         },
-        "rankDeltaPower": 1
+        "rankDeltaPower": -1
       }
     },
     "bscoreAll": {
@@ -30898,8 +31127,7 @@ const PLAYERS_ALL = [
           "as10": 11.16566037735849,
           "wa": 53.113207547169814,
           "ca": 0
-        },
-        "rankDeltaPower": 1
+        }
       },
       "anran": {
         "finalScore": 70.29,
@@ -30922,25 +31150,25 @@ const PLAYERS_ALL = [
         }
       },
       "ashe": {
-        "finalScore": 52.26,
-        "battleScore": 37.58,
+        "finalScore": 52.09,
+        "battleScore": 37.46,
         "coeff": 1.46,
         "matchCoef": 0.95,
         "gamesPlayed": 14,
         "rankIndex": 4,
         "det": {
           "g": 14,
-          "time": 7078,
-          "wr": 40.642857142857146,
-          "el10": 13.14,
-          "de10": 6.268571428571429,
-          "dm10": 8091.357142857143,
+          "time": 7168,
+          "wr": 40.357142857142854,
+          "el10": 13.015,
+          "de10": 6.24,
+          "dm10": 8123.857142857143,
           "he10": 0,
-          "as10": 1.355714285714286,
-          "wa": 39.57142857142857,
-          "ca": 16.714285714285715
+          "as10": 1.3435714285714286,
+          "wa": 39.5,
+          "ca": 16.642857142857142
         },
-        "rankDelta": 1
+        "rankDelta": -1
       },
       "brigitte": {
         "finalScore": 45.86,
@@ -30960,48 +31188,46 @@ const PLAYERS_ALL = [
           "as10": 12.963636363636363,
           "wa": 0,
           "ca": 0
-        },
-        "rankDelta": -1
+        }
       },
       "doctrine": {
-        "finalScore": 64.79,
-        "battleScore": 47.78,
+        "finalScore": 64.69,
+        "battleScore": 47.58,
         "coeff": 1.33,
         "matchCoef": 1.02,
-        "gamesPlayed": 31,
+        "gamesPlayed": 32,
         "rankIndex": 3,
         "det": {
-          "g": 31,
-          "time": 16532,
-          "wr": 67.38709677419355,
-          "el10": 12.331612903225805,
-          "de10": 4.762903225806451,
-          "dm10": 3447.6129032258063,
-          "he10": 9700.612903225807,
-          "as10": 18.604193548387098,
-          "wa": 54.193548387096776,
+          "g": 32,
+          "time": 16817,
+          "wr": 66.125,
+          "el10": 12.2046875,
+          "de10": 4.724375,
+          "dm10": 3415.8125,
+          "he10": 9793.9375,
+          "as10": 18.4715625,
+          "wa": 54.4375,
           "ca": 0
-        },
-        "rankDeltaPower": 3
+        }
       },
       "domina": {
-        "finalScore": 84.62,
-        "battleScore": 55,
+        "finalScore": 84.81,
+        "battleScore": 55.02,
         "coeff": 1.46,
         "matchCoef": 1.05,
-        "gamesPlayed": 45,
+        "gamesPlayed": 46,
         "rankIndex": 4,
         "det": {
-          "g": 45,
-          "time": 24672,
-          "wr": 65.55555555555556,
-          "el10": 23.525333333333336,
-          "de10": 4.529111111111111,
-          "dm10": 12911.022222222222,
-          "he10": 3108.711111111111,
-          "as10": 4.128666666666667,
-          "wa": 48.93333333333333,
-          "ca": 11.355555555555556
+          "g": 46,
+          "time": 24723,
+          "wr": 65.69565217391305,
+          "el10": 23.49586956521739,
+          "de10": 4.539130434782609,
+          "dm10": 12893.5,
+          "he10": 3112.521739130435,
+          "as10": 4.123043478260869,
+          "wa": 48.891304347826086,
+          "ca": 11.369565217391305
         }
       },
       "genji": {
@@ -31024,6 +31250,27 @@ const PLAYERS_ALL = [
           "ca": 7.2
         }
       },
+      "hudson": {
+        "finalScore": 47.2,
+        "battleScore": 37.93,
+        "coeff": 1.46,
+        "matchCoef": 0.85,
+        "gamesPlayed": 2,
+        "rankIndex": 4,
+        "det": {
+          "g": 2,
+          "time": 788,
+          "wr": 29.5,
+          "el10": 7.8149999999999995,
+          "de10": 13.545000000000002,
+          "dm10": 5799.5,
+          "he10": 0,
+          "as10": 3.075,
+          "wa": 44.5,
+          "ca": 11
+        },
+        "rankDelta": -1
+      },
       "junker-queen": {
         "finalScore": 60.22,
         "battleScore": 43.92,
@@ -31045,27 +31292,28 @@ const PLAYERS_ALL = [
         }
       },
       "junkrat": {
-        "finalScore": 59.97,
-        "battleScore": 40.96,
+        "finalScore": 59.7,
+        "battleScore": 40.78,
         "coeff": 1.46,
         "matchCoef": 1,
         "gamesPlayed": 25,
         "rankIndex": 4,
         "det": {
           "g": 25,
-          "time": 13447,
-          "wr": 51.08,
-          "el10": 15.418399999999998,
-          "de10": 7.1752,
-          "dm10": 9191.52,
+          "time": 13643,
+          "wr": 50.6,
+          "el10": 15.2744,
+          "de10": 7.2104,
+          "dm10": 9175.52,
           "he10": 0,
-          "as10": 1.9424000000000001,
+          "as10": 1.9264,
           "wa": 23.32,
           "ca": 0
-        }
+        },
+        "rankDelta": -1
       },
       "juno": {
-        "finalScore": 54.42,
+        "finalScore": 54.43,
         "battleScore": 41.19,
         "coeff": 1.33,
         "matchCoef": 0.99,
@@ -31083,69 +31331,111 @@ const PLAYERS_ALL = [
           "wa": 38.17391304347826,
           "ca": 7.913043478260869
         },
-        "rankDelta": -2,
-        "rankDeltaPower": -1
+        "rankDelta": 1
+      },
+      "kiriko": {
+        "finalScore": 54.27,
+        "battleScore": 37.52,
+        "coeff": 1.33,
+        "matchCoef": 1.09,
+        "gamesPlayed": 68,
+        "rankIndex": 3,
+        "det": {
+          "g": 68,
+          "time": 34585,
+          "wr": 37.9264705882353,
+          "el10": 6.81485294117647,
+          "de10": 6.230441176470588,
+          "dm10": 2957.8676470588234,
+          "he10": 9469.20588235294,
+          "as10": 16.64455882352941,
+          "wa": 28.044117647058822,
+          "ca": 14
+        },
+        "rankDeltaPower": 2
+      },
+      "mauga": {
+        "finalScore": 68.39,
+        "battleScore": 46.39,
+        "coeff": 1.46,
+        "matchCoef": 1.02,
+        "gamesPlayed": 39,
+        "rankIndex": 4,
+        "det": {
+          "g": 39,
+          "time": 19428,
+          "wr": 60.38461538461539,
+          "el10": 24.032820512820514,
+          "de10": 6.356410256410257,
+          "dm10": 11317.615384615385,
+          "he10": 1510.1538461538462,
+          "as10": 7.748205128205129,
+          "wa": 31,
+          "ca": 11.025641025641026
+        }
       },
       "mei": {
-        "finalScore": 66.97,
-        "battleScore": 48.84,
+        "finalScore": 67,
+        "battleScore": 48.87,
         "coeff": 1.46,
         "matchCoef": 0.94,
         "gamesPlayed": 12,
         "rankIndex": 4,
         "det": {
           "g": 12,
-          "time": 7349,
-          "wr": 67.33333333333333,
-          "el10": 19.4175,
-          "de10": 6.0441666666666665,
-          "dm10": 7686.583333333333,
-          "he10": 1352.4166666666667,
-          "as10": 7.376666666666668,
+          "time": 7407,
+          "wr": 67.75,
+          "el10": 19.300833333333333,
+          "de10": 6.069166666666668,
+          "dm10": 7658.666666666667,
+          "he10": 1359.5,
+          "as10": 7.335000000000001,
           "wa": 52.416666666666664,
+          "ca": 0
+        },
+        "rankDelta": 1
+      },
+      "moira": {
+        "finalScore": 68.68,
+        "battleScore": 48.92,
+        "coeff": 1.33,
+        "matchCoef": 1.05,
+        "gamesPlayed": 89,
+        "rankIndex": 3,
+        "det": {
+          "g": 89,
+          "time": 47239,
+          "wr": 60.71910112359551,
+          "el10": 19.087977528089887,
+          "de10": 5.036292134831461,
+          "dm10": 6809.606741573034,
+          "he10": 9216.629213483146,
+          "as10": 13.47011235955056,
+          "wa": 0,
           "ca": 0
         }
       },
-      "moira": {
-        "finalScore": 68.77,
-        "battleScore": 49.06,
-        "coeff": 1.33,
-        "matchCoef": 1.05,
-        "gamesPlayed": 88,
-        "rankIndex": 3,
-        "det": {
-          "g": 88,
-          "time": 46398,
-          "wr": 61.43181818181818,
-          "el10": 19.047954545454544,
-          "de10": 5.0085227272727275,
-          "dm10": 6811.534090909091,
-          "he10": 9188.545454545454,
-          "as10": 13.41159090909091,
-          "wa": 0,
-          "ca": 0
-        },
-        "rankDelta": -1
-      },
       "orisa": {
-        "finalScore": 60.73,
-        "battleScore": 40.4,
+        "finalScore": 61.38,
+        "battleScore": 40.84,
         "coeff": 1.46,
         "matchCoef": 1.03,
         "gamesPlayed": 34,
         "rankIndex": 4,
         "det": {
           "g": 34,
-          "time": 18322,
-          "wr": 42.411764705882355,
-          "el10": 19.23,
-          "de10": 5.958823529411765,
-          "dm10": 10858.058823529413,
+          "time": 18729,
+          "wr": 43.1764705882353,
+          "el10": 19.358823529411765,
+          "de10": 5.919411764705882,
+          "dm10": 10960.70588235294,
           "he10": 23.943529411764708,
           "as10": 3.8623529411764705,
-          "wa": 31.764705882352942,
-          "ca": 10.058823529411764
-        }
+          "wa": 31.88235294117647,
+          "ca": 10.117647058823529
+        },
+        "rankDelta": 2,
+        "rankDeltaPower": 1
       },
       "pharah": {
         "finalScore": 53.38,
@@ -31188,25 +31478,26 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 64.57,
-        "battleScore": 42.15,
+        "finalScore": 65.08,
+        "battleScore": 43.27,
         "coeff": 1.46,
         "matchCoef": 0.96,
         "gamesPlayed": 10,
         "rankIndex": 4,
         "det": {
           "g": 10,
-          "time": 4925,
-          "wr": 54,
-          "el10": 16.188,
-          "de10": 8.193999999999999,
-          "dm10": 6947.4,
-          "he10": 1387,
+          "time": 5467,
+          "wr": 60,
+          "el10": 16.706,
+          "de10": 8.016000000000002,
+          "dm10": 6775.4,
+          "he10": 1358.8,
           "as10": 0,
-          "wa": 32.4,
+          "wa": 32,
           "ca": 11.8
         },
-        "rankDeltaPower": -2
+        "rankDelta": 5,
+        "rankDeltaPower": 3
       },
       "reinhardt": {
         "finalScore": 69.74,
@@ -31226,7 +31517,8 @@ const PLAYERS_ALL = [
           "as10": 1.6837383177570093,
           "wa": 0,
           "ca": 0
-        }
+        },
+        "rankDelta": -1
       },
       "roadhog": {
         "finalScore": 66.39,
@@ -31289,8 +31581,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 57.95,
-        "battleScore": 38.46,
+        "finalScore": 57.89,
+        "battleScore": 38.42,
         "coeff": 1.46,
         "matchCoef": 1.03,
         "gamesPlayed": 35,
@@ -31329,45 +31621,47 @@ const PLAYERS_ALL = [
         }
       },
       "sombra": {
-        "finalScore": 64.95,
-        "battleScore": 49.55,
+        "finalScore": 64.57,
+        "battleScore": 49.05,
         "coeff": 1.33,
-        "matchCoef": 0.98,
-        "gamesPlayed": 21,
+        "matchCoef": 0.99,
+        "gamesPlayed": 22,
         "rankIndex": 3,
         "det": {
-          "g": 21,
-          "time": 11667,
-          "wr": 59.714285714285715,
-          "el10": 17.454285714285714,
-          "de10": 4.368571428571429,
-          "dm10": 4187.285714285715,
-          "he10": 8671,
-          "as10": 20.714285714285715,
-          "wa": 30.285714285714285,
-          "ca": 6.857142857142857
+          "g": 22,
+          "time": 11788,
+          "wr": 58.63636363636363,
+          "el10": 17.303636363636365,
+          "de10": 4.483636363636363,
+          "dm10": 4158.454545454545,
+          "he10": 8666.181818181818,
+          "as10": 20.426363636363636,
+          "wa": 30.363636363636363,
+          "ca": 6.818181818181818
         },
-        "rankDeltaPower": 3
+        "rankDelta": -1,
+        "rankDeltaPower": -2
       },
       "symmetra": {
-        "finalScore": 64.61,
-        "battleScore": 48.96,
+        "finalScore": 63.76,
+        "battleScore": 48.31,
         "coeff": 1.46,
         "matchCoef": 0.9,
         "gamesPlayed": 8,
         "rankIndex": 4,
         "det": {
           "g": 8,
-          "time": 4126,
-          "wr": 78.125,
-          "el10": 19.108750000000004,
-          "de10": 7.376250000000001,
-          "dm10": 8062,
-          "he10": 544.25,
-          "as10": 5.515,
-          "wa": 34.875,
+          "time": 4340,
+          "wr": 74.75,
+          "el10": 19.218750000000004,
+          "de10": 7.35125,
+          "dm10": 8106.75,
+          "he10": 558.875,
+          "as10": 5.404999999999999,
+          "wa": 34.25,
           "ca": 0
         },
+        "rankDelta": -1,
         "rankDeltaPower": -2
       },
       "vendetta": {
@@ -31389,28 +31683,29 @@ const PLAYERS_ALL = [
           "wa": 0,
           "ca": 0
         },
-        "rankDeltaPower": -2
+        "rankDelta": -1,
+        "rankDeltaPower": 1
       },
       "zenyatta": {
-        "finalScore": 56.13,
-        "battleScore": 42.32,
+        "finalScore": 56.52,
+        "battleScore": 42.46,
         "coeff": 1.33,
         "matchCoef": 1,
-        "gamesPlayed": 24,
+        "gamesPlayed": 25,
         "rankIndex": 3,
         "det": {
-          "g": 24,
-          "time": 12072,
-          "wr": 52.75,
-          "el10": 14.27875,
-          "de10": 6.89125,
-          "dm10": 6265.125,
-          "he10": 6714.041666666667,
-          "as10": 16.357499999999998,
-          "wa": 27.25,
-          "ca": 11.291666666666666
+          "g": 25,
+          "time": 12176,
+          "wr": 53.32,
+          "el10": 14.236799999999999,
+          "de10": 6.809200000000001,
+          "dm10": 6235.24,
+          "he10": 6688.08,
+          "as10": 16.4472,
+          "wa": 27.24,
+          "ca": 11.48
         },
-        "rankDeltaPower": -2
+        "rankDeltaPower": 2
       },
       "baptiste": {
         "finalScore": 51.28,
@@ -31430,7 +31725,8 @@ const PLAYERS_ALL = [
           "as10": 12.09,
           "wa": 30,
           "ca": 9
-        }
+        },
+        "rankDelta": -1
       },
       "bastion": {
         "finalScore": 65.16,
@@ -31453,7 +31749,7 @@ const PLAYERS_ALL = [
         }
       },
       "cassidy": {
-        "finalScore": 54.34,
+        "finalScore": 54.33,
         "battleScore": 37.24,
         "coeff": 1.46,
         "matchCoef": 1,
@@ -31490,7 +31786,8 @@ const PLAYERS_ALL = [
           "as10": 4.21,
           "wa": 29,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": -1
       },
       "doomfist": {
         "finalScore": 49.1,
@@ -31531,11 +31828,11 @@ const PLAYERS_ALL = [
           "wa": 24,
           "ca": 7
         },
-        "rankDeltaPower": 1
+        "rankDeltaPower": -1
       },
       "echo": {
         "finalScore": 49.5,
-        "battleScore": 39.78,
+        "battleScore": 39.77,
         "coeff": 1.46,
         "matchCoef": 0.85,
         "gamesPlayed": 4,
@@ -31554,7 +31851,7 @@ const PLAYERS_ALL = [
         }
       },
       "emre": {
-        "finalScore": 43.87,
+        "finalScore": 43.88,
         "battleScore": 35.26,
         "coeff": 1.46,
         "matchCoef": 0.85,
@@ -31611,7 +31908,8 @@ const PLAYERS_ALL = [
           "as10": 5,
           "wa": 33,
           "ca": 10
-        }
+        },
+        "rankDelta": -1
       },
       "hanzo": {
         "finalScore": 65.56,
@@ -31631,26 +31929,6 @@ const PLAYERS_ALL = [
           "as10": 6.46,
           "wa": 21,
           "ca": 11
-        }
-      },
-      "hudson": {
-        "finalScore": 47.47,
-        "battleScore": 38.14,
-        "coeff": 1.46,
-        "matchCoef": 0.85,
-        "gamesPlayed": 1,
-        "rankIndex": 4,
-        "det": {
-          "g": 1,
-          "time": 359,
-          "wr": 0,
-          "el10": 10.04,
-          "de10": 11.71,
-          "dm10": 6583,
-          "he10": 0,
-          "as10": 3.35,
-          "wa": 40,
-          "ca": 15
         }
       },
       "illari": {
@@ -31691,28 +31969,9 @@ const PLAYERS_ALL = [
           "as10": 15.29,
           "wa": 31,
           "ca": 8
-        }
-      },
-      "kiriko": {
-        "finalScore": 53.74,
-        "battleScore": 37.2,
-        "coeff": 1.33,
-        "matchCoef": 1.09,
-        "gamesPlayed": 67,
-        "rankIndex": 3,
-        "det": {
-          "g": 67,
-          "time": 33727,
-          "wr": 37,
-          "el10": 6.76,
-          "de10": 6.24,
-          "dm10": 2940,
-          "he10": 9461,
-          "as10": 16.58,
-          "wa": 28,
-          "ca": 14
         },
-        "rankDelta": 1
+        "rankDelta": -1,
+        "rankDeltaPower": -1
       },
       "lifeweaver": {
         "finalScore": 56.64,
@@ -31732,27 +31991,6 @@ const PLAYERS_ALL = [
           "as10": 12.72,
           "wa": 28,
           "ca": 8
-        },
-        "rankDelta": 1
-      },
-      "mauga": {
-        "finalScore": 68.6,
-        "battleScore": 46.66,
-        "coeff": 1.46,
-        "matchCoef": 1.02,
-        "gamesPlayed": 38,
-        "rankIndex": 4,
-        "det": {
-          "g": 38,
-          "time": 18907,
-          "wr": 61,
-          "el10": 24.18,
-          "de10": 6.19,
-          "dm10": 11334,
-          "he10": 1493,
-          "as10": 7.77,
-          "wa": 31,
-          "ca": 11
         }
       },
       "mercy": {
@@ -31813,7 +32051,8 @@ const PLAYERS_ALL = [
           "as10": 2.02,
           "wa": 35,
           "ca": 8
-        }
+        },
+        "rankDelta": -1
       },
       "torbjorn": {
         "finalScore": 55.34,
@@ -31894,7 +32133,8 @@ const PLAYERS_ALL = [
           "as10": 4.89,
           "wa": 58,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": -1
       },
       "wuyang": {
         "finalScore": 51.98,
@@ -31914,7 +32154,8 @@ const PLAYERS_ALL = [
           "as10": 15.53,
           "wa": 28,
           "ca": 0
-        }
+        },
+        "rankDelta": 1
       },
       "zarya": {
         "finalScore": 56.22,
@@ -31935,84 +32176,10 @@ const PLAYERS_ALL = [
           "wa": 40,
           "ca": 0
         },
-        "rankDeltaPower": 1
+        "rankDeltaPower": -1
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 1278,
-        "w": 669,
-        "l": 609,
-        "t": 681427,
-        "k": 2.78,
-        "tot": {
-          "e": 17948,
-          "a": 1820,
-          "dd": 7107,
-          "dm": 10774393,
-          "he": 4316597
-        },
-        "r": {
-          "Tank": "platinum-2",
-          "Damage": "platinum-4",
-          "Support": "platinum-3"
-        },
-        "s": {
-          "ana": 55.1,
-          "anran": 67.8,
-          "baptiste": 50.1,
-          "bastion": 62.3,
-          "brigitte": 44.3,
-          "cassidy": 48.8,
-          "doctrine": 60.1,
-          "domina": 76.8,
-          "dva": 51.3,
-          "echo": 46.1,
-          "freja": 57.3,
-          "hazard": 51.6,
-          "illari": 46.7,
-          "junker-queen": 60.8,
-          "junkrat": 57.6,
-          "juno": 58,
-          "kiriko": 54.6,
-          "lifeweaver": 56.9,
-          "mauga": 64.2,
-          "mei": 57.9,
-          "mizuki": 58.9,
-          "moira": 68.2,
-          "orisa": 56.9,
-          "ramattra": 61.8,
-          "reinhardt": 61.9,
-          "roadhog": 61,
-          "sigma": 58.3,
-          "sierra": 53.3,
-          "soldier-76": 50.8,
-          "sombra": 62.6,
-          "symmetra": 61.6,
-          "torbjorn": 50.8,
-          "vendetta": 59.3,
-          "winston": 64.8,
-          "wuyang": 53.6,
-          "zarya": 52.9,
-          "zenyatta": 54.5,
-          "ashe": 46.8,
-          "dmon": 48.3,
-          "doomfist": 45.6,
-          "emre": 39.9,
-          "genji": 46.1,
-          "hanzo": 56,
-          "jetpack-cat": 53.9,
-          "mercy": 38.3,
-          "pharah": 47.6,
-          "reaper": 60,
-          "shion": 50.8,
-          "sojourn": 46,
-          "tracer": 38,
-          "widowmaker": 56.2
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {
@@ -34300,6 +34467,90 @@ const PLAYERS_ALL = [
           "wuyang": 52,
           "zarya": 56.2
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {
+          "doctrine": 1,
+          "domina": 1,
+          "hudson": 1,
+          "kiriko": 1,
+          "mauga": 1,
+          "moira": 1,
+          "sombra": 1,
+          "zenyatta": 1
+        },
+        "m": 1152,
+        "w": 603,
+        "l": 549,
+        "t": 599312,
+        "k": 2.79,
+        "tot": {
+          "e": 15796,
+          "a": 1669,
+          "dd": 6269,
+          "dm": 9622617,
+          "he": 3774116
+        },
+        "r": {
+          "Tank": "emerald-4",
+          "Damage": "emerald-5",
+          "Support": "platinum-3"
+        },
+        "s": {
+          "ana": 54.5,
+          "anran": 70.3,
+          "ashe": 52.1,
+          "brigitte": 45.9,
+          "doctrine": 64.7,
+          "domina": 84.8,
+          "genji": 48.5,
+          "hudson": 47.2,
+          "junker-queen": 60.2,
+          "junkrat": 59.7,
+          "juno": 54.4,
+          "kiriko": 54.3,
+          "mauga": 68.4,
+          "mei": 67,
+          "moira": 68.7,
+          "orisa": 61.4,
+          "pharah": 53.4,
+          "ramattra": 65.1,
+          "reaper": 65.1,
+          "reinhardt": 69.7,
+          "roadhog": 66.4,
+          "shion": 59.3,
+          "sigma": 59.7,
+          "sierra": 57.9,
+          "sojourn": 49.6,
+          "sombra": 64.6,
+          "symmetra": 63.8,
+          "vendetta": 64.6,
+          "zenyatta": 56.5,
+          "baptiste": 51.3,
+          "bastion": 65.2,
+          "cassidy": 54.3,
+          "dmon": 54.1,
+          "doomfist": 49.1,
+          "dva": 56.2,
+          "echo": 49.5,
+          "emre": 43.9,
+          "freja": 63.3,
+          "hazard": 56.8,
+          "hanzo": 65.6,
+          "illari": 47.2,
+          "jetpack-cat": 53.9,
+          "lifeweaver": 56.6,
+          "mercy": 38.3,
+          "mizuki": 59,
+          "soldier-76": 56.5,
+          "torbjorn": 55.3,
+          "tracer": 40.7,
+          "widowmaker": 62.2,
+          "winston": 61.2,
+          "wuyang": 52,
+          "zarya": 56.2
+        }
       }
     ]
   },
@@ -34828,8 +35079,8 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 143.82,
-        "battleScore": 43.35,
+        "finalScore": 143.8,
+        "battleScore": 43.34,
         "coeff": 1.61,
         "matchCoef": 2,
         "gamesPlayed": 787,
@@ -34968,7 +35219,7 @@ const PLAYERS_ALL = [
         }
       },
       "cassidy": {
-        "finalScore": 134.72,
+        "finalScore": 134.71,
         "battleScore": 42.8,
         "coeff": 1.61,
         "matchCoef": 1.72,
@@ -35008,8 +35259,8 @@ const PLAYERS_ALL = [
         }
       },
       "doctrine": {
-        "finalScore": 100.43,
-        "battleScore": 42.93,
+        "finalScore": 100.41,
+        "battleScore": 42.89,
         "coeff": 1.61,
         "matchCoef": 0.54,
         "gamesPlayed": 13,
@@ -35088,8 +35339,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 124.5,
-        "battleScore": 44.39,
+        "finalScore": 124.48,
+        "battleScore": 44.37,
         "coeff": 1.61,
         "matchCoef": 1.32,
         "gamesPlayed": 111,
@@ -35369,7 +35620,7 @@ const PLAYERS_ALL = [
       },
       "mei": {
         "finalScore": 103.68,
-        "battleScore": 40.18,
+        "battleScore": 40.17,
         "coeff": 1.61,
         "matchCoef": 0.7,
         "gamesPlayed": 20,
@@ -35428,8 +35679,8 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 143.13,
-        "battleScore": 45.51,
+        "finalScore": 143.12,
+        "battleScore": 45.5,
         "coeff": 1.61,
         "matchCoef": 1.51,
         "gamesPlayed": 187,
@@ -35448,8 +35699,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 126.74,
-        "battleScore": 45.2,
+        "finalScore": 126.73,
+        "battleScore": 45.19,
         "coeff": 1.61,
         "matchCoef": 1.37,
         "gamesPlayed": 127,
@@ -35508,8 +35759,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 124.17,
-        "battleScore": 42.12,
+        "finalScore": 124.19,
+        "battleScore": 42.13,
         "coeff": 1.61,
         "matchCoef": 1.1,
         "gamesPlayed": 61,
@@ -35648,8 +35899,8 @@ const PLAYERS_ALL = [
         }
       },
       "sombra": {
-        "finalScore": 114.65,
-        "battleScore": 37.98,
+        "finalScore": 114.64,
+        "battleScore": 37.97,
         "coeff": 1.61,
         "matchCoef": 1.16,
         "gamesPlayed": 72,
@@ -35668,8 +35919,8 @@ const PLAYERS_ALL = [
         }
       },
       "symmetra": {
-        "finalScore": 117.11,
-        "battleScore": 41.44,
+        "finalScore": 117.13,
+        "battleScore": 41.46,
         "coeff": 1.61,
         "matchCoef": 1.15,
         "gamesPlayed": 70,
@@ -35890,8 +36141,8 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 143.82,
-        "battleScore": 43.35,
+        "finalScore": 143.8,
+        "battleScore": 43.34,
         "coeff": 1.61,
         "matchCoef": 2,
         "gamesPlayed": 787,
@@ -36030,7 +36281,7 @@ const PLAYERS_ALL = [
         }
       },
       "cassidy": {
-        "finalScore": 134.72,
+        "finalScore": 134.71,
         "battleScore": 42.8,
         "coeff": 1.61,
         "matchCoef": 1.72,
@@ -36070,8 +36321,8 @@ const PLAYERS_ALL = [
         }
       },
       "doctrine": {
-        "finalScore": 100.43,
-        "battleScore": 42.93,
+        "finalScore": 100.41,
+        "battleScore": 42.89,
         "coeff": 1.61,
         "matchCoef": 0.54,
         "gamesPlayed": 13,
@@ -36150,8 +36401,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 124.5,
-        "battleScore": 44.39,
+        "finalScore": 124.48,
+        "battleScore": 44.37,
         "coeff": 1.61,
         "matchCoef": 1.32,
         "gamesPlayed": 111,
@@ -36431,7 +36682,7 @@ const PLAYERS_ALL = [
       },
       "mei": {
         "finalScore": 103.68,
-        "battleScore": 40.18,
+        "battleScore": 40.17,
         "coeff": 1.61,
         "matchCoef": 0.7,
         "gamesPlayed": 20,
@@ -36490,8 +36741,8 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 143.13,
-        "battleScore": 45.51,
+        "finalScore": 143.12,
+        "battleScore": 45.5,
         "coeff": 1.61,
         "matchCoef": 1.51,
         "gamesPlayed": 187,
@@ -36510,8 +36761,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 126.74,
-        "battleScore": 45.2,
+        "finalScore": 126.73,
+        "battleScore": 45.19,
         "coeff": 1.61,
         "matchCoef": 1.37,
         "gamesPlayed": 127,
@@ -36570,8 +36821,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 124.17,
-        "battleScore": 42.12,
+        "finalScore": 124.19,
+        "battleScore": 42.13,
         "coeff": 1.61,
         "matchCoef": 1.1,
         "gamesPlayed": 61,
@@ -36710,8 +36961,8 @@ const PLAYERS_ALL = [
         }
       },
       "sombra": {
-        "finalScore": 114.65,
-        "battleScore": 37.98,
+        "finalScore": 114.64,
+        "battleScore": 37.97,
         "coeff": 1.61,
         "matchCoef": 1.16,
         "gamesPlayed": 72,
@@ -36730,8 +36981,8 @@ const PLAYERS_ALL = [
         }
       },
       "symmetra": {
-        "finalScore": 117.11,
-        "battleScore": 41.44,
+        "finalScore": 117.13,
+        "battleScore": 41.46,
         "coeff": 1.61,
         "matchCoef": 1.15,
         "gamesPlayed": 70,
@@ -36931,82 +37182,6 @@ const PLAYERS_ALL = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 10394,
-        "w": 5427,
-        "l": 4967,
-        "t": 5437065,
-        "k": 3.22,
-        "tot": {
-          "e": 137227,
-          "a": 24467,
-          "dd": 50160,
-          "dm": 70933523,
-          "he": 38191762
-        },
-        "r": {
-          "Tank": null,
-          "Damage": "diamond-4",
-          "Support": "master-5"
-        },
-        "s": {
-          "cassidy": 138,
-          "echo": 126.4,
-          "genji": 150.2,
-          "sojourn": 138.5,
-          "tracer": 143.8,
-          "ana": 152.4,
-          "anran": 92.7,
-          "ashe": 139.7,
-          "baptiste": 135.9,
-          "bastion": 113.3,
-          "brigitte": 142.5,
-          "dmon": 90,
-          "doctrine": 102.3,
-          "domina": 90.6,
-          "doomfist": 132.3,
-          "dva": 124.7,
-          "emre": 108.5,
-          "freja": 123.5,
-          "hazard": 109.4,
-          "hanzo": 123.2,
-          "illari": 132.6,
-          "jetpack-cat": 92.6,
-          "junker-queen": 127.2,
-          "junkrat": 115.7,
-          "juno": 132.5,
-          "kiriko": 153.4,
-          "lifeweaver": 99.7,
-          "lucio": 140.5,
-          "mauga": 130.2,
-          "mei": 104.4,
-          "mercy": 116.2,
-          "mizuki": 103.7,
-          "moira": 152.7,
-          "orisa": 129,
-          "pharah": 130.4,
-          "ramattra": 138.9,
-          "reaper": 126.7,
-          "reinhardt": 129.5,
-          "roadhog": 116.1,
-          "shion": 98.4,
-          "sigma": 150.1,
-          "soldier-76": 100,
-          "sombra": 119.4,
-          "symmetra": 118.7,
-          "torbjorn": 108.1,
-          "vendetta": 91.3,
-          "venture": 111.1,
-          "widowmaker": 124.2,
-          "winston": 128.4,
-          "wrecking-ball": 118.6,
-          "wuyang": 121.6,
-          "zarya": 136.7,
-          "zenyatta": 130.7
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -39262,6 +39437,82 @@ const PLAYERS_ALL = [
           "zarya": 134.2,
           "zenyatta": 124
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 10461,
+        "w": 5452,
+        "l": 5009,
+        "t": 5476239,
+        "k": 3.22,
+        "tot": {
+          "e": 138470,
+          "a": 24581,
+          "dd": 50570,
+          "dm": 71530973,
+          "he": 38540405
+        },
+        "r": {
+          "Tank": null,
+          "Damage": "diamond-4",
+          "Support": null
+        },
+        "s": {
+          "brigitte": 134.6,
+          "kiriko": 143.8,
+          "tracer": 140.8,
+          "ana": 143,
+          "anran": 92.5,
+          "ashe": 136.9,
+          "baptiste": 128.6,
+          "bastion": 111.8,
+          "cassidy": 134.7,
+          "dmon": 90,
+          "doctrine": 100.4,
+          "domina": 90.5,
+          "doomfist": 129.9,
+          "dva": 122.7,
+          "echo": 124.5,
+          "emre": 107.5,
+          "freja": 121.5,
+          "genji": 146.9,
+          "hazard": 108.2,
+          "hanzo": 121.5,
+          "illari": 126.6,
+          "jetpack-cat": 91.7,
+          "junker-queen": 124.9,
+          "junkrat": 114.2,
+          "juno": 126.5,
+          "lifeweaver": 97.8,
+          "lucio": 132.7,
+          "mauga": 127.8,
+          "mei": 103.7,
+          "mercy": 112,
+          "mizuki": 101.3,
+          "moira": 143.1,
+          "orisa": 126.7,
+          "pharah": 128.2,
+          "ramattra": 136.1,
+          "reaper": 124.2,
+          "reinhardt": 126.9,
+          "roadhog": 114.6,
+          "shion": 99.5,
+          "sigma": 146.6,
+          "sojourn": 135.8,
+          "soldier-76": 99.4,
+          "sombra": 114.6,
+          "symmetra": 117.1,
+          "torbjorn": 107,
+          "vendetta": 91.5,
+          "venture": 109.9,
+          "widowmaker": 122.3,
+          "winston": 126.4,
+          "wrecking-ball": 116.9,
+          "wuyang": 116.9,
+          "zarya": 134.2,
+          "zenyatta": 124
+        }
       }
     ]
   },
@@ -39822,7 +40073,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 58.97,
+        "finalScore": 58.79,
         "battleScore": 40.31,
         "coeff": 1,
         "matchCoef": 0.95,
@@ -39842,8 +40093,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 57.22,
-        "battleScore": 38.12,
+        "finalScore": 57.18,
+        "battleScore": 38.11,
         "coeff": 1,
         "matchCoef": 1.01,
         "gamesPlayed": 29,
@@ -39859,7 +40110,8 @@ const PLAYERS_ALL = [
           "as10": 0.04655172413793104,
           "wa": 27.448275862068964,
           "ca": 8.931034482758621
-        }
+        },
+        "rankDelta": -1
       },
       "reinhardt": {
         "finalScore": 39.81,
@@ -39943,7 +40195,7 @@ const PLAYERS_ALL = [
       },
       "ashe": {
         "finalScore": 38.11,
-        "battleScore": 39.03,
+        "battleScore": 39.04,
         "coeff": 1,
         "matchCoef": 0.98,
         "gamesPlayed": 19,
@@ -40022,8 +40274,8 @@ const PLAYERS_ALL = [
         }
       },
       "cassidy": {
-        "finalScore": 39,
-        "battleScore": 37.81,
+        "finalScore": 38.99,
+        "battleScore": 37.8,
         "coeff": 1,
         "matchCoef": 1.03,
         "gamesPlayed": 36,
@@ -40062,8 +40314,8 @@ const PLAYERS_ALL = [
         }
       },
       "doctrine": {
-        "finalScore": 34.96,
-        "battleScore": 41.13,
+        "finalScore": 34.98,
+        "battleScore": 41.15,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 3,
@@ -40122,8 +40374,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 36.93,
-        "battleScore": 39.44,
+        "finalScore": 36.92,
+        "battleScore": 39.42,
         "coeff": 1,
         "matchCoef": 0.94,
         "gamesPlayed": 12,
@@ -40239,11 +40491,12 @@ const PLAYERS_ALL = [
           "as10": 3.65,
           "wa": 21,
           "ca": 7
-        }
+        },
+        "rankDelta": 1
       },
       "hudson": {
-        "finalScore": 26.89,
-        "battleScore": 31.64,
+        "finalScore": 27.1,
+        "battleScore": 31.88,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -40322,8 +40575,8 @@ const PLAYERS_ALL = [
         }
       },
       "junkrat": {
-        "finalScore": 45.87,
-        "battleScore": 47.21,
+        "finalScore": 45.88,
+        "battleScore": 47.22,
         "coeff": 1,
         "matchCoef": 0.97,
         "gamesPlayed": 18,
@@ -40362,7 +40615,7 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 34.07,
+        "finalScore": 34.06,
         "battleScore": 33.95,
         "coeff": 1,
         "matchCoef": 1,
@@ -40399,7 +40652,8 @@ const PLAYERS_ALL = [
           "as10": 14.26,
           "wa": 27,
           "ca": 12
-        }
+        },
+        "rankDeltaPower": -1
       },
       "lucio": {
         "finalScore": 41.04,
@@ -40482,8 +40736,8 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 61.01,
-        "battleScore": 44.51,
+        "finalScore": 60.92,
+        "battleScore": 44.5,
         "coeff": 1,
         "matchCoef": 1,
         "gamesPlayed": 28,
@@ -40502,8 +40756,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 35.49,
-        "battleScore": 36.19,
+        "finalScore": 35.48,
+        "battleScore": 36.17,
         "coeff": 1,
         "matchCoef": 0.98,
         "gamesPlayed": 20,
@@ -40602,8 +40856,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 38.58,
-        "battleScore": 41.91,
+        "finalScore": 38.5,
+        "battleScore": 41.81,
         "coeff": 1,
         "matchCoef": 0.92,
         "gamesPlayed": 10,
@@ -40619,7 +40873,8 @@ const PLAYERS_ALL = [
           "as10": 1.25,
           "wa": 27,
           "ca": 8
-        }
+        },
+        "rankDelta": -1
       },
       "sojourn": {
         "finalScore": 33.7,
@@ -40659,11 +40914,12 @@ const PLAYERS_ALL = [
           "as10": 1.02,
           "wa": 27,
           "ca": 8
-        }
+        },
+        "rankDelta": 1
       },
       "sombra": {
-        "finalScore": 42.52,
-        "battleScore": 42.38,
+        "finalScore": 42.55,
+        "battleScore": 42.4,
         "coeff": 1,
         "matchCoef": 1,
         "gamesPlayed": 26,
@@ -40679,11 +40935,12 @@ const PLAYERS_ALL = [
           "as10": 12.13,
           "wa": 29,
           "ca": 8
-        }
+        },
+        "rankDeltaPower": 1
       },
       "symmetra": {
-        "finalScore": 38.95,
-        "battleScore": 45.26,
+        "finalScore": 38.97,
+        "battleScore": 45.28,
         "coeff": 1,
         "matchCoef": 0.86,
         "gamesPlayed": 5,
@@ -40862,8 +41119,8 @@ const PLAYERS_ALL = [
         }
       },
       "zenyatta": {
-        "finalScore": 42.44,
-        "battleScore": 42.03,
+        "finalScore": 42.45,
+        "battleScore": 42.04,
         "coeff": 1,
         "matchCoef": 1.01,
         "gamesPlayed": 28,
@@ -40924,7 +41181,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 58.97,
+        "finalScore": 58.79,
         "battleScore": 40.31,
         "coeff": 1,
         "matchCoef": 0.95,
@@ -40944,8 +41201,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 57.22,
-        "battleScore": 38.12,
+        "finalScore": 57.18,
+        "battleScore": 38.11,
         "coeff": 1,
         "matchCoef": 1.01,
         "gamesPlayed": 29,
@@ -40961,7 +41218,8 @@ const PLAYERS_ALL = [
           "as10": 0.04655172413793104,
           "wa": 27.448275862068964,
           "ca": 8.931034482758621
-        }
+        },
+        "rankDelta": -1
       },
       "reinhardt": {
         "finalScore": 39.81,
@@ -41045,7 +41303,7 @@ const PLAYERS_ALL = [
       },
       "ashe": {
         "finalScore": 38.11,
-        "battleScore": 39.03,
+        "battleScore": 39.04,
         "coeff": 1,
         "matchCoef": 0.98,
         "gamesPlayed": 19,
@@ -41124,8 +41382,8 @@ const PLAYERS_ALL = [
         }
       },
       "cassidy": {
-        "finalScore": 39,
-        "battleScore": 37.81,
+        "finalScore": 38.99,
+        "battleScore": 37.8,
         "coeff": 1,
         "matchCoef": 1.03,
         "gamesPlayed": 36,
@@ -41164,8 +41422,8 @@ const PLAYERS_ALL = [
         }
       },
       "doctrine": {
-        "finalScore": 34.96,
-        "battleScore": 41.13,
+        "finalScore": 34.98,
+        "battleScore": 41.15,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 3,
@@ -41224,8 +41482,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 36.93,
-        "battleScore": 39.44,
+        "finalScore": 36.92,
+        "battleScore": 39.42,
         "coeff": 1,
         "matchCoef": 0.94,
         "gamesPlayed": 12,
@@ -41341,11 +41599,12 @@ const PLAYERS_ALL = [
           "as10": 3.65,
           "wa": 21,
           "ca": 7
-        }
+        },
+        "rankDelta": 1
       },
       "hudson": {
-        "finalScore": 26.89,
-        "battleScore": 31.64,
+        "finalScore": 27.1,
+        "battleScore": 31.88,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -41424,8 +41683,8 @@ const PLAYERS_ALL = [
         }
       },
       "junkrat": {
-        "finalScore": 45.87,
-        "battleScore": 47.21,
+        "finalScore": 45.88,
+        "battleScore": 47.22,
         "coeff": 1,
         "matchCoef": 0.97,
         "gamesPlayed": 18,
@@ -41464,7 +41723,7 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 34.07,
+        "finalScore": 34.06,
         "battleScore": 33.95,
         "coeff": 1,
         "matchCoef": 1,
@@ -41501,7 +41760,8 @@ const PLAYERS_ALL = [
           "as10": 14.26,
           "wa": 27,
           "ca": 12
-        }
+        },
+        "rankDeltaPower": -1
       },
       "lucio": {
         "finalScore": 41.04,
@@ -41584,8 +41844,8 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 61.01,
-        "battleScore": 44.51,
+        "finalScore": 60.92,
+        "battleScore": 44.5,
         "coeff": 1,
         "matchCoef": 1,
         "gamesPlayed": 28,
@@ -41604,8 +41864,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 35.49,
-        "battleScore": 36.19,
+        "finalScore": 35.48,
+        "battleScore": 36.17,
         "coeff": 1,
         "matchCoef": 0.98,
         "gamesPlayed": 20,
@@ -41704,8 +41964,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 38.58,
-        "battleScore": 41.91,
+        "finalScore": 38.5,
+        "battleScore": 41.81,
         "coeff": 1,
         "matchCoef": 0.92,
         "gamesPlayed": 10,
@@ -41721,7 +41981,8 @@ const PLAYERS_ALL = [
           "as10": 1.25,
           "wa": 27,
           "ca": 8
-        }
+        },
+        "rankDelta": -1
       },
       "sojourn": {
         "finalScore": 33.7,
@@ -41761,11 +42022,12 @@ const PLAYERS_ALL = [
           "as10": 1.02,
           "wa": 27,
           "ca": 8
-        }
+        },
+        "rankDelta": 1
       },
       "sombra": {
-        "finalScore": 42.52,
-        "battleScore": 42.38,
+        "finalScore": 42.55,
+        "battleScore": 42.4,
         "coeff": 1,
         "matchCoef": 1,
         "gamesPlayed": 26,
@@ -41781,11 +42043,12 @@ const PLAYERS_ALL = [
           "as10": 12.13,
           "wa": 29,
           "ca": 8
-        }
+        },
+        "rankDeltaPower": 1
       },
       "symmetra": {
-        "finalScore": 38.95,
-        "battleScore": 45.26,
+        "finalScore": 38.97,
+        "battleScore": 45.28,
         "coeff": 1,
         "matchCoef": 0.86,
         "gamesPlayed": 5,
@@ -41964,8 +42227,8 @@ const PLAYERS_ALL = [
         }
       },
       "zenyatta": {
-        "finalScore": 42.44,
-        "battleScore": 42.03,
+        "finalScore": 42.45,
+        "battleScore": 42.04,
         "coeff": 1,
         "matchCoef": 1.01,
         "gamesPlayed": 28,
@@ -41985,83 +42248,6 @@ const PLAYERS_ALL = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 1006,
-        "w": 518,
-        "l": 488,
-        "t": 496173,
-        "k": 2.32,
-        "tot": {
-          "e": 11559,
-          "a": 1601,
-          "dd": 5665,
-          "dm": 6699399,
-          "he": 2603782
-        },
-        "r": {
-          "Tank": "silver-2",
-          "Damage": null,
-          "Support": null
-        },
-        "s": {
-          "ana": 44,
-          "doomfist": 52.2,
-          "mauga": 56.5,
-          "reaper": 55.9,
-          "reinhardt": 43.8,
-          "sigma": 57,
-          "winston": 39.9,
-          "anran": 58.1,
-          "ashe": 38.1,
-          "baptiste": 33.2,
-          "bastion": 58.5,
-          "brigitte": 37.2,
-          "cassidy": 39,
-          "dmon": 38.3,
-          "doctrine": 35.1,
-          "domina": 42.1,
-          "dva": 37.2,
-          "echo": 36.7,
-          "emre": 32,
-          "freja": 32.1,
-          "genji": 40.1,
-          "hazard": 38,
-          "hanzo": 39.4,
-          "illari": 38.2,
-          "jetpack-cat": 34.8,
-          "junker-queen": 35.2,
-          "junkrat": 45.8,
-          "juno": 36.9,
-          "kiriko": 34,
-          "lifeweaver": 42.5,
-          "lucio": 41.1,
-          "mei": 39,
-          "mercy": 29.8,
-          "mizuki": 35.2,
-          "moira": 60.6,
-          "orisa": 39,
-          "pharah": 32.6,
-          "ramattra": 52.3,
-          "roadhog": 47.4,
-          "shion": 36.9,
-          "sierra": 38.3,
-          "sojourn": 33.6,
-          "soldier-76": 37.7,
-          "sombra": 42.7,
-          "symmetra": 38.9,
-          "torbjorn": 41.3,
-          "tracer": 31.7,
-          "vendetta": 36.6,
-          "venture": 38.8,
-          "widowmaker": 32.5,
-          "wrecking-ball": 37.5,
-          "wuyang": 34.7,
-          "zarya": 47.7,
-          "zenyatta": 43
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -44313,6 +44499,84 @@ const PLAYERS_ALL = [
           "zarya": 47.4,
           "zenyatta": 42.4
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 1007,
+        "w": 518,
+        "l": 489,
+        "t": 496416,
+        "k": 2.32,
+        "tot": {
+          "e": 11560,
+          "a": 1601,
+          "dd": 5671,
+          "dm": 6701858,
+          "he": 2603782
+        },
+        "r": {
+          "Tank": null,
+          "Damage": null,
+          "Support": null
+        },
+        "s": {
+          "ana": 44,
+          "doomfist": 47.7,
+          "mauga": 58.8,
+          "reaper": 57.2,
+          "reinhardt": 39.8,
+          "sigma": 54.9,
+          "winston": 36.2,
+          "anran": 60.4,
+          "ashe": 38.1,
+          "baptiste": 33,
+          "bastion": 58.2,
+          "brigitte": 37.2,
+          "cassidy": 39,
+          "dmon": 34.7,
+          "doctrine": 35,
+          "domina": 38,
+          "dva": 33.8,
+          "echo": 36.9,
+          "emre": 32,
+          "freja": 32.2,
+          "genji": 40.2,
+          "hazard": 34.4,
+          "hanzo": 39.5,
+          "hudson": 27.1,
+          "illari": 38,
+          "jetpack-cat": 34.8,
+          "junker-queen": 31.6,
+          "junkrat": 45.9,
+          "juno": 37,
+          "kiriko": 34.1,
+          "lifeweaver": 42.5,
+          "lucio": 41,
+          "mei": 39.4,
+          "mercy": 29.8,
+          "mizuki": 35.2,
+          "moira": 60.9,
+          "orisa": 35.5,
+          "pharah": 33.5,
+          "ramattra": 54.2,
+          "roadhog": 43.1,
+          "shion": 36.8,
+          "sierra": 38.5,
+          "sojourn": 33.7,
+          "soldier-76": 37.7,
+          "sombra": 42.6,
+          "symmetra": 39,
+          "torbjorn": 41.3,
+          "tracer": 31.6,
+          "vendetta": 36.4,
+          "venture": 38.9,
+          "widowmaker": 32.6,
+          "wrecking-ball": 34.1,
+          "wuyang": 34.7,
+          "zarya": 47.4,
+          "zenyatta": 42.5
+        }
       }
     ]
   },
@@ -44860,7 +45124,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 60.24,
+        "finalScore": 60.07,
         "battleScore": 33.54,
         "coeff": 1.33,
         "matchCoef": 0.95,
@@ -44880,8 +45144,8 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 64.59,
-        "battleScore": 39.79,
+        "finalScore": 64.52,
+        "battleScore": 39.78,
         "coeff": 1.33,
         "matchCoef": 1.05,
         "gamesPlayed": 89,
@@ -44940,7 +45204,7 @@ const PLAYERS_ALL = [
         }
       },
       "ashe": {
-        "finalScore": 49.89,
+        "finalScore": 49.9,
         "battleScore": 37.62,
         "coeff": 1.33,
         "matchCoef": 1,
@@ -45001,7 +45265,7 @@ const PLAYERS_ALL = [
       },
       "cassidy": {
         "finalScore": 31.99,
-        "battleScore": 27.92,
+        "battleScore": 27.93,
         "coeff": 1.33,
         "matchCoef": 0.86,
         "gamesPlayed": 5,
@@ -45100,8 +45364,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 44.01,
-        "battleScore": 35.31,
+        "finalScore": 43.97,
+        "battleScore": 35.28,
         "coeff": 1.33,
         "matchCoef": 0.94,
         "gamesPlayed": 12,
@@ -45280,8 +45544,8 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 46.68,
-        "battleScore": 40.02,
+        "finalScore": 46.66,
+        "battleScore": 40,
         "coeff": 1.33,
         "matchCoef": 0.88,
         "gamesPlayed": 6,
@@ -45337,7 +45601,8 @@ const PLAYERS_ALL = [
           "as10": 5.16,
           "wa": 45,
           "ca": 0
-        }
+        },
+        "rankDelta": 1
       },
       "mercy": {
         "finalScore": 49.92,
@@ -45381,7 +45646,7 @@ const PLAYERS_ALL = [
       },
       "orisa": {
         "finalScore": 45.75,
-        "battleScore": 33.66,
+        "battleScore": 33.65,
         "coeff": 1.33,
         "matchCoef": 1.02,
         "gamesPlayed": 32,
@@ -45440,8 +45705,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 60.82,
-        "battleScore": 37.71,
+        "finalScore": 60.78,
+        "battleScore": 37.72,
         "coeff": 1.33,
         "matchCoef": 0.97,
         "gamesPlayed": 12,
@@ -45540,8 +45805,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 40.34,
-        "battleScore": 35.66,
+        "finalScore": 40.17,
+        "battleScore": 35.5,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 2,
@@ -45557,7 +45822,8 @@ const PLAYERS_ALL = [
           "as10": 1.73,
           "wa": 22,
           "ca": 8
-        }
+        },
+        "rankDelta": -1
       },
       "sojourn": {
         "finalScore": 45.95,
@@ -45580,8 +45846,8 @@ const PLAYERS_ALL = [
         }
       },
       "sombra": {
-        "finalScore": 39.56,
-        "battleScore": 33.4,
+        "finalScore": 39.54,
+        "battleScore": 33.39,
         "coeff": 1.33,
         "matchCoef": 0.89,
         "gamesPlayed": 7,
@@ -45600,7 +45866,7 @@ const PLAYERS_ALL = [
         }
       },
       "symmetra": {
-        "finalScore": 41.67,
+        "finalScore": 41.66,
         "battleScore": 36.83,
         "coeff": 1.33,
         "matchCoef": 0.85,
@@ -45842,7 +46108,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 60.24,
+        "finalScore": 60.07,
         "battleScore": 33.54,
         "coeff": 1.33,
         "matchCoef": 0.95,
@@ -45862,8 +46128,8 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 64.59,
-        "battleScore": 39.79,
+        "finalScore": 64.52,
+        "battleScore": 39.78,
         "coeff": 1.33,
         "matchCoef": 1.05,
         "gamesPlayed": 89,
@@ -45922,7 +46188,7 @@ const PLAYERS_ALL = [
         }
       },
       "ashe": {
-        "finalScore": 49.89,
+        "finalScore": 49.9,
         "battleScore": 37.62,
         "coeff": 1.33,
         "matchCoef": 1,
@@ -45983,7 +46249,7 @@ const PLAYERS_ALL = [
       },
       "cassidy": {
         "finalScore": 31.99,
-        "battleScore": 27.92,
+        "battleScore": 27.93,
         "coeff": 1.33,
         "matchCoef": 0.86,
         "gamesPlayed": 5,
@@ -46082,8 +46348,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 44.01,
-        "battleScore": 35.31,
+        "finalScore": 43.97,
+        "battleScore": 35.28,
         "coeff": 1.33,
         "matchCoef": 0.94,
         "gamesPlayed": 12,
@@ -46262,8 +46528,8 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 46.68,
-        "battleScore": 40.02,
+        "finalScore": 46.66,
+        "battleScore": 40,
         "coeff": 1.33,
         "matchCoef": 0.88,
         "gamesPlayed": 6,
@@ -46319,7 +46585,8 @@ const PLAYERS_ALL = [
           "as10": 5.16,
           "wa": 45,
           "ca": 0
-        }
+        },
+        "rankDelta": 1
       },
       "mercy": {
         "finalScore": 49.92,
@@ -46363,7 +46630,7 @@ const PLAYERS_ALL = [
       },
       "orisa": {
         "finalScore": 45.75,
-        "battleScore": 33.66,
+        "battleScore": 33.65,
         "coeff": 1.33,
         "matchCoef": 1.02,
         "gamesPlayed": 32,
@@ -46422,8 +46689,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 60.82,
-        "battleScore": 37.71,
+        "finalScore": 60.78,
+        "battleScore": 37.72,
         "coeff": 1.33,
         "matchCoef": 0.97,
         "gamesPlayed": 12,
@@ -46522,8 +46789,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 40.34,
-        "battleScore": 35.66,
+        "finalScore": 40.17,
+        "battleScore": 35.5,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 2,
@@ -46539,7 +46806,8 @@ const PLAYERS_ALL = [
           "as10": 1.73,
           "wa": 22,
           "ca": 8
-        }
+        },
+        "rankDelta": -1
       },
       "sojourn": {
         "finalScore": 45.95,
@@ -46562,8 +46830,8 @@ const PLAYERS_ALL = [
         }
       },
       "sombra": {
-        "finalScore": 39.56,
-        "battleScore": 33.4,
+        "finalScore": 39.54,
+        "battleScore": 33.39,
         "coeff": 1.33,
         "matchCoef": 0.89,
         "gamesPlayed": 7,
@@ -46582,7 +46850,7 @@ const PLAYERS_ALL = [
         }
       },
       "symmetra": {
-        "finalScore": 41.67,
+        "finalScore": 41.66,
         "battleScore": 36.83,
         "coeff": 1.33,
         "matchCoef": 0.85,
@@ -46763,78 +47031,6 @@ const PLAYERS_ALL = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 803,
-        "w": 380,
-        "l": 423,
-        "t": 409730,
-        "k": 2.05,
-        "tot": {
-          "e": 9820,
-          "a": 1191,
-          "dd": 5380,
-          "dm": 6151728,
-          "he": 1887125
-        },
-        "r": {
-          "Tank": "platinum-5",
-          "Damage": "platinum-5",
-          "Support": "platinum-5"
-        },
-        "s": {
-          "ana": 58.3,
-          "bastion": 56.9,
-          "mauga": 57.3,
-          "moira": 64.2,
-          "soldier-76": 46.7,
-          "anran": 63,
-          "ashe": 49.8,
-          "baptiste": 49.9,
-          "brigitte": 35.8,
-          "cassidy": 32.1,
-          "dmon": 50.2,
-          "domina": 45.7,
-          "doomfist": 56.1,
-          "dva": 38.4,
-          "echo": 44.1,
-          "freja": 43,
-          "genji": 58.7,
-          "hazard": 35.5,
-          "hanzo": 43.7,
-          "illari": 38.3,
-          "jetpack-cat": 51.6,
-          "junker-queen": 50.6,
-          "junkrat": 49,
-          "juno": 42.1,
-          "kiriko": 46.6,
-          "lucio": 50.8,
-          "mei": 44.5,
-          "mercy": 49.9,
-          "mizuki": 42.5,
-          "orisa": 45.8,
-          "pharah": 50.8,
-          "ramattra": 56.6,
-          "reaper": 59.8,
-          "reinhardt": 44.9,
-          "roadhog": 34.6,
-          "shion": 48,
-          "sigma": 59.8,
-          "sierra": 39.5,
-          "sojourn": 45.8,
-          "sombra": 40.3,
-          "symmetra": 41.7,
-          "torbjorn": 42.4,
-          "tracer": 47.3,
-          "vendetta": 56.5,
-          "winston": 43.4,
-          "wrecking-ball": 36.7,
-          "wuyang": 49.6,
-          "zarya": 54,
-          "zenyatta": 47.5
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -48937,6 +49133,78 @@ const PLAYERS_ALL = [
           "zarya": 54.8,
           "zenyatta": 46.8
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 816,
+        "w": 383,
+        "l": 433,
+        "t": 418587,
+        "k": 2.04,
+        "tot": {
+          "e": 10013,
+          "a": 1209,
+          "dd": 5511,
+          "dm": 6282911,
+          "he": 1941171
+        },
+        "r": {
+          "Tank": "platinum-5",
+          "Damage": "platinum-5",
+          "Support": "platinum-5"
+        },
+        "s": {
+          "ana": 57.7,
+          "bastion": 57,
+          "genji": 58.5,
+          "mauga": 60.1,
+          "moira": 64.5,
+          "soldier-76": 46.7,
+          "anran": 64.9,
+          "ashe": 49.9,
+          "baptiste": 49.6,
+          "brigitte": 35.7,
+          "cassidy": 32,
+          "dmon": 50.1,
+          "domina": 49.9,
+          "doomfist": 55.6,
+          "dva": 38.4,
+          "echo": 44,
+          "freja": 42.8,
+          "hazard": 35.5,
+          "hanzo": 43.7,
+          "illari": 38.3,
+          "jetpack-cat": 51.6,
+          "junker-queen": 50.5,
+          "junkrat": 49.1,
+          "juno": 42.1,
+          "kiriko": 46.7,
+          "lucio": 50.8,
+          "mei": 44.8,
+          "mercy": 49.9,
+          "mizuki": 42.5,
+          "orisa": 45.8,
+          "pharah": 51.5,
+          "ramattra": 58.9,
+          "reaper": 60.8,
+          "reinhardt": 44.9,
+          "roadhog": 34.5,
+          "shion": 48,
+          "sigma": 59.9,
+          "sierra": 40.2,
+          "sojourn": 46,
+          "sombra": 39.5,
+          "symmetra": 41.7,
+          "torbjorn": 42.5,
+          "tracer": 46.8,
+          "vendetta": 55.8,
+          "winston": 43.4,
+          "wrecking-ball": 36.7,
+          "wuyang": 49.6,
+          "zarya": 54.8,
+          "zenyatta": 46.8
+        }
       }
     ]
   },
@@ -49421,8 +49689,8 @@ const PLAYERS_ALL = [
         }
       },
       "doctrine": {
-        "finalScore": 39.2,
-        "battleScore": 38.05,
+        "finalScore": 39.22,
+        "battleScore": 38.07,
         "coeff": 1.1,
         "matchCoef": 0.94,
         "gamesPlayed": 12,
@@ -49441,8 +49709,8 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 38.08,
-        "battleScore": 34.28,
+        "finalScore": 38.07,
+        "battleScore": 34.27,
         "coeff": 1.1,
         "matchCoef": 1.01,
         "gamesPlayed": 28,
@@ -49501,7 +49769,7 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 59.43,
+        "finalScore": 59.34,
         "battleScore": 37.53,
         "coeff": 1.1,
         "matchCoef": 0.96,
@@ -49521,8 +49789,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 36.34,
-        "battleScore": 36.9,
+        "finalScore": 36.32,
+        "battleScore": 36.88,
         "coeff": 1,
         "matchCoef": 0.98,
         "gamesPlayed": 21,
@@ -49601,7 +49869,7 @@ const PLAYERS_ALL = [
         }
       },
       "ashe": {
-        "finalScore": 28.66,
+        "finalScore": 28.67,
         "battleScore": 33.72,
         "coeff": 1,
         "matchCoef": 0.85,
@@ -49618,7 +49886,8 @@ const PLAYERS_ALL = [
           "as10": 0.31,
           "wa": 36,
           "ca": 15
-        }
+        },
+        "rankDeltaPower": 1
       },
       "baptiste": {
         "finalScore": 29.65,
@@ -49661,8 +49930,8 @@ const PLAYERS_ALL = [
         }
       },
       "cassidy": {
-        "finalScore": 35.97,
-        "battleScore": 35.31,
+        "finalScore": 35.96,
+        "battleScore": 35.3,
         "coeff": 1,
         "matchCoef": 1.02,
         "gamesPlayed": 31,
@@ -49862,7 +50131,7 @@ const PLAYERS_ALL = [
       },
       "junkrat": {
         "finalScore": 30.11,
-        "battleScore": 35.42,
+        "battleScore": 35.43,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 3,
@@ -49921,8 +50190,8 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 57.87,
-        "battleScore": 35.87,
+        "finalScore": 57.67,
+        "battleScore": 35.88,
         "coeff": 1,
         "matchCoef": 0.97,
         "gamesPlayed": 12,
@@ -50001,8 +50270,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 54.85,
-        "battleScore": 33.26,
+        "finalScore": 54.79,
+        "battleScore": 33.19,
         "coeff": 1,
         "matchCoef": 0.95,
         "gamesPlayed": 8,
@@ -50038,7 +50307,8 @@ const PLAYERS_ALL = [
           "as10": 0.78,
           "wa": 0,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": -1
       },
       "roadhog": {
         "finalScore": 23.59,
@@ -50121,8 +50391,8 @@ const PLAYERS_ALL = [
         }
       },
       "symmetra": {
-        "finalScore": 26.77,
-        "battleScore": 31.5,
+        "finalScore": 26.81,
+        "battleScore": 31.54,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -50261,8 +50531,8 @@ const PLAYERS_ALL = [
         }
       },
       "zenyatta": {
-        "finalScore": 34.88,
-        "battleScore": 37.31,
+        "finalScore": 34.89,
+        "battleScore": 37.32,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 3,
@@ -50323,8 +50593,8 @@ const PLAYERS_ALL = [
         }
       },
       "doctrine": {
-        "finalScore": 39.2,
-        "battleScore": 38.05,
+        "finalScore": 39.22,
+        "battleScore": 38.07,
         "coeff": 1.1,
         "matchCoef": 0.94,
         "gamesPlayed": 12,
@@ -50343,8 +50613,8 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 38.08,
-        "battleScore": 34.28,
+        "finalScore": 38.07,
+        "battleScore": 34.27,
         "coeff": 1.1,
         "matchCoef": 1.01,
         "gamesPlayed": 28,
@@ -50403,7 +50673,7 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 59.43,
+        "finalScore": 59.34,
         "battleScore": 37.53,
         "coeff": 1.1,
         "matchCoef": 0.96,
@@ -50423,8 +50693,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 36.34,
-        "battleScore": 36.9,
+        "finalScore": 36.32,
+        "battleScore": 36.88,
         "coeff": 1,
         "matchCoef": 0.98,
         "gamesPlayed": 21,
@@ -50503,7 +50773,7 @@ const PLAYERS_ALL = [
         }
       },
       "ashe": {
-        "finalScore": 28.66,
+        "finalScore": 28.67,
         "battleScore": 33.72,
         "coeff": 1,
         "matchCoef": 0.85,
@@ -50520,7 +50790,8 @@ const PLAYERS_ALL = [
           "as10": 0.31,
           "wa": 36,
           "ca": 15
-        }
+        },
+        "rankDeltaPower": 1
       },
       "baptiste": {
         "finalScore": 29.65,
@@ -50563,8 +50834,8 @@ const PLAYERS_ALL = [
         }
       },
       "cassidy": {
-        "finalScore": 35.97,
-        "battleScore": 35.31,
+        "finalScore": 35.96,
+        "battleScore": 35.3,
         "coeff": 1,
         "matchCoef": 1.02,
         "gamesPlayed": 31,
@@ -50764,7 +51035,7 @@ const PLAYERS_ALL = [
       },
       "junkrat": {
         "finalScore": 30.11,
-        "battleScore": 35.42,
+        "battleScore": 35.43,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 3,
@@ -50823,8 +51094,8 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 57.87,
-        "battleScore": 35.87,
+        "finalScore": 57.67,
+        "battleScore": 35.88,
         "coeff": 1,
         "matchCoef": 0.97,
         "gamesPlayed": 12,
@@ -50903,8 +51174,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 54.85,
-        "battleScore": 33.26,
+        "finalScore": 54.79,
+        "battleScore": 33.19,
         "coeff": 1,
         "matchCoef": 0.95,
         "gamesPlayed": 8,
@@ -50940,7 +51211,8 @@ const PLAYERS_ALL = [
           "as10": 0.78,
           "wa": 0,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": -1
       },
       "roadhog": {
         "finalScore": 23.59,
@@ -51023,8 +51295,8 @@ const PLAYERS_ALL = [
         }
       },
       "symmetra": {
-        "finalScore": 26.77,
-        "battleScore": 31.5,
+        "finalScore": 26.81,
+        "battleScore": 31.54,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -51163,8 +51435,8 @@ const PLAYERS_ALL = [
         }
       },
       "zenyatta": {
-        "finalScore": 34.88,
-        "battleScore": 37.31,
+        "finalScore": 34.89,
+        "battleScore": 37.32,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 3,
@@ -51184,76 +51456,6 @@ const PLAYERS_ALL = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {
-          "ana": 3,
-          "brigitte": 1
-        },
-        "m": 520,
-        "w": 249,
-        "l": 271,
-        "t": 266241,
-        "k": 1.95,
-        "tot": {
-          "e": 5225,
-          "a": 1114,
-          "dd": 3251,
-          "dm": 2887780,
-          "he": 1348885
-        },
-        "r": {
-          "Tank": null,
-          "Damage": null,
-          "Support": "silver-4"
-        },
-        "s": {
-          "ana": 48,
-          "brigitte": 40.1,
-          "doctrine": 39.7,
-          "kiriko": 38.6,
-          "mercy": 38.8,
-          "moira": 58.9,
-          "sojourn": 37.3,
-          "anran": 55.8,
-          "ashe": 28.6,
-          "baptiste": 29.8,
-          "bastion": 55,
-          "cassidy": 36.6,
-          "domina": 30.3,
-          "doomfist": 24.1,
-          "dva": 37.8,
-          "emre": 30.3,
-          "freja": 32.2,
-          "genji": 27,
-          "hanzo": 31.9,
-          "jetpack-cat": 27.3,
-          "junker-queen": 23.5,
-          "junkrat": 30.6,
-          "juno": 33.9,
-          "lifeweaver": 31.2,
-          "mauga": 53.9,
-          "mei": 35.3,
-          "mizuki": 31.2,
-          "orisa": 36.9,
-          "ramattra": 49.8,
-          "reaper": 53.2,
-          "reinhardt": 29.5,
-          "roadhog": 23.6,
-          "shion": 31.6,
-          "sigma": 47.8,
-          "soldier-76": 42.4,
-          "symmetra": 26.8,
-          "torbjorn": 28.5,
-          "tracer": 30.7,
-          "vendetta": 29.2,
-          "venture": 29.7,
-          "widowmaker": 30,
-          "winston": 29.5,
-          "zarya": 42.5,
-          "zenyatta": 28.3
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {
@@ -53232,6 +53434,74 @@ const PLAYERS_ALL = [
           "winston": 29.5,
           "zenyatta": 34.9
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 553,
+        "w": 265,
+        "l": 288,
+        "t": 282512,
+        "k": 1.97,
+        "tot": {
+          "e": 5533,
+          "a": 1220,
+          "dd": 3420,
+          "dm": 3099551,
+          "he": 1431062
+        },
+        "r": {
+          "Tank": null,
+          "Damage": null,
+          "Support": "silver-4"
+        },
+        "s": {
+          "ana": 47.8,
+          "brigitte": 40.2,
+          "doctrine": 39.2,
+          "kiriko": 38.1,
+          "mei": 35,
+          "mercy": 38.8,
+          "moira": 59.3,
+          "orisa": 36.3,
+          "sojourn": 37,
+          "zarya": 44.2,
+          "anran": 58.3,
+          "ashe": 28.7,
+          "baptiste": 29.7,
+          "bastion": 55.2,
+          "cassidy": 36,
+          "domina": 29.8,
+          "doomfist": 24.1,
+          "dva": 37.9,
+          "emre": 30.3,
+          "freja": 32.2,
+          "genji": 26.9,
+          "hanzo": 31.8,
+          "jetpack-cat": 27.3,
+          "junker-queen": 24.2,
+          "junkrat": 30.1,
+          "juno": 34,
+          "lifeweaver": 31.2,
+          "mauga": 57.7,
+          "mizuki": 31.1,
+          "pharah": 23.2,
+          "ramattra": 53.1,
+          "reaper": 54.8,
+          "reinhardt": 28.7,
+          "roadhog": 23.6,
+          "shion": 33.5,
+          "sigma": 47.9,
+          "soldier-76": 42.8,
+          "symmetra": 26.8,
+          "torbjorn": 28.4,
+          "tracer": 30.4,
+          "vendetta": 29.1,
+          "venture": 29.7,
+          "widowmaker": 30.2,
+          "winston": 29.5,
+          "zenyatta": 34.9
+        }
       }
     ]
   },
@@ -53432,8 +53702,8 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 32.91,
-        "battleScore": 29.93,
+        "finalScore": 32.92,
+        "battleScore": 29.94,
         "coeff": 1,
         "matchCoef": 1.1,
         "gamesPlayed": 79,
@@ -53452,8 +53722,8 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 58.09,
-        "battleScore": 38.75,
+        "finalScore": 57.99,
+        "battleScore": 38.74,
         "coeff": 1,
         "matchCoef": 0.92,
         "gamesPlayed": 4,
@@ -53472,8 +53742,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 55.37,
-        "battleScore": 35.06,
+        "finalScore": 55.34,
+        "battleScore": 35.07,
         "coeff": 1,
         "matchCoef": 0.94,
         "gamesPlayed": 7,
@@ -53614,8 +53884,8 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 32.91,
-        "battleScore": 29.93,
+        "finalScore": 32.92,
+        "battleScore": 29.94,
         "coeff": 1,
         "matchCoef": 1.1,
         "gamesPlayed": 79,
@@ -53634,8 +53904,8 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 58.09,
-        "battleScore": 38.75,
+        "finalScore": 57.99,
+        "battleScore": 38.74,
         "coeff": 1,
         "matchCoef": 0.92,
         "gamesPlayed": 4,
@@ -53654,8 +53924,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 55.37,
-        "battleScore": 35.06,
+        "finalScore": 55.34,
+        "battleScore": 35.07,
         "coeff": 1,
         "matchCoef": 0.94,
         "gamesPlayed": 7,
@@ -53735,38 +54005,6 @@ const PLAYERS_ALL = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 167,
-        "w": 66,
-        "l": 101,
-        "t": 82059,
-        "k": 1.4,
-        "tot": {
-          "e": 1267,
-          "a": 140,
-          "dd": 1005,
-          "dm": 669354,
-          "he": 573324
-        },
-        "r": {
-          "Tank": null,
-          "Damage": null,
-          "Support": null
-        },
-        "s": {
-          "emre": 36.8,
-          "ana": 33.1,
-          "cassidy": 28.7,
-          "kiriko": 32.8,
-          "moira": 57.6,
-          "reaper": 53.8,
-          "sojourn": 33.1,
-          "soldier-76": 25.5,
-          "widowmaker": 27.9
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -54694,6 +54932,38 @@ const PLAYERS_ALL = [
           "soldier-76": 25.5,
           "widowmaker": 28.2
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 167,
+        "w": 66,
+        "l": 101,
+        "t": 82059,
+        "k": 1.4,
+        "tot": {
+          "e": 1267,
+          "a": 140,
+          "dd": 1005,
+          "dm": 669354,
+          "he": 573324
+        },
+        "r": {
+          "Tank": null,
+          "Damage": null,
+          "Support": null
+        },
+        "s": {
+          "emre": 36.8,
+          "ana": 33.2,
+          "cassidy": 28.6,
+          "kiriko": 32.9,
+          "moira": 58,
+          "reaper": 55.3,
+          "sojourn": 33,
+          "soldier-76": 25.5,
+          "widowmaker": 28.2
+        }
       }
     ]
   },
@@ -55155,7 +55425,7 @@ const PLAYERS_ALL = [
       },
       "doctrine": {
         "finalScore": 33.26,
-        "battleScore": 31.64,
+        "battleScore": 31.63,
         "coeff": 1.1,
         "matchCoef": 0.96,
         "gamesPlayed": 15,
@@ -55174,8 +55444,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 29.38,
-        "battleScore": 33.52,
+        "finalScore": 29.36,
+        "battleScore": 33.5,
         "coeff": 1,
         "matchCoef": 0.88,
         "gamesPlayed": 6,
@@ -55214,8 +55484,8 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 39.8,
-        "battleScore": 33.92,
+        "finalScore": 39.81,
+        "battleScore": 33.93,
         "coeff": 1.1,
         "matchCoef": 1.07,
         "gamesPlayed": 54,
@@ -55274,8 +55544,8 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 59.84,
-        "battleScore": 36.41,
+        "finalScore": 59.75,
+        "battleScore": 36.4,
         "coeff": 1.1,
         "matchCoef": 1.03,
         "gamesPlayed": 46,
@@ -55314,8 +55584,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 56.16,
-        "battleScore": 36.17,
+        "finalScore": 56.12,
+        "battleScore": 36.16,
         "coeff": 1,
         "matchCoef": 0.98,
         "gamesPlayed": 15,
@@ -55354,8 +55624,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 45.7,
-        "battleScore": 47.81,
+        "finalScore": 45.62,
+        "battleScore": 47.73,
         "coeff": 1,
         "matchCoef": 0.96,
         "gamesPlayed": 15,
@@ -55374,8 +55644,8 @@ const PLAYERS_ALL = [
         }
       },
       "sombra": {
-        "finalScore": 39.62,
-        "battleScore": 36.15,
+        "finalScore": 39.65,
+        "battleScore": 36.17,
         "coeff": 1.1,
         "matchCoef": 1,
         "gamesPlayed": 24,
@@ -55634,7 +55904,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 56.6,
+        "finalScore": 56.39,
         "battleScore": 32.88,
         "coeff": 1,
         "matchCoef": 0.93,
@@ -55674,8 +55944,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 35.96,
-        "battleScore": 42.31,
+        "finalScore": 35.95,
+        "battleScore": 42.3,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 4,
@@ -55774,8 +56044,8 @@ const PLAYERS_ALL = [
         }
       },
       "symmetra": {
-        "finalScore": 26.87,
-        "battleScore": 31.61,
+        "finalScore": 26.89,
+        "battleScore": 31.63,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 4,
@@ -55855,7 +56125,7 @@ const PLAYERS_ALL = [
       },
       "zenyatta": {
         "finalScore": 42.48,
-        "battleScore": 42.84,
+        "battleScore": 42.85,
         "coeff": 1.1,
         "matchCoef": 0.9,
         "gamesPlayed": 8,
@@ -55937,7 +56207,7 @@ const PLAYERS_ALL = [
       },
       "doctrine": {
         "finalScore": 33.26,
-        "battleScore": 31.64,
+        "battleScore": 31.63,
         "coeff": 1.1,
         "matchCoef": 0.96,
         "gamesPlayed": 15,
@@ -55956,8 +56226,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 29.38,
-        "battleScore": 33.52,
+        "finalScore": 29.36,
+        "battleScore": 33.5,
         "coeff": 1,
         "matchCoef": 0.88,
         "gamesPlayed": 6,
@@ -55996,8 +56266,8 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 39.8,
-        "battleScore": 33.92,
+        "finalScore": 39.81,
+        "battleScore": 33.93,
         "coeff": 1.1,
         "matchCoef": 1.07,
         "gamesPlayed": 54,
@@ -56056,8 +56326,8 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 59.84,
-        "battleScore": 36.41,
+        "finalScore": 59.75,
+        "battleScore": 36.4,
         "coeff": 1.1,
         "matchCoef": 1.03,
         "gamesPlayed": 46,
@@ -56096,8 +56366,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 56.16,
-        "battleScore": 36.17,
+        "finalScore": 56.12,
+        "battleScore": 36.16,
         "coeff": 1,
         "matchCoef": 0.98,
         "gamesPlayed": 15,
@@ -56136,8 +56406,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 45.7,
-        "battleScore": 47.81,
+        "finalScore": 45.62,
+        "battleScore": 47.73,
         "coeff": 1,
         "matchCoef": 0.96,
         "gamesPlayed": 15,
@@ -56156,8 +56426,8 @@ const PLAYERS_ALL = [
         }
       },
       "sombra": {
-        "finalScore": 39.62,
-        "battleScore": 36.15,
+        "finalScore": 39.65,
+        "battleScore": 36.17,
         "coeff": 1.1,
         "matchCoef": 1,
         "gamesPlayed": 24,
@@ -56416,7 +56686,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 56.6,
+        "finalScore": 56.39,
         "battleScore": 32.88,
         "coeff": 1,
         "matchCoef": 0.93,
@@ -56456,8 +56726,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 35.96,
-        "battleScore": 42.31,
+        "finalScore": 35.95,
+        "battleScore": 42.3,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 4,
@@ -56556,8 +56826,8 @@ const PLAYERS_ALL = [
         }
       },
       "symmetra": {
-        "finalScore": 26.87,
-        "battleScore": 31.61,
+        "finalScore": 26.89,
+        "battleScore": 31.63,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 4,
@@ -56637,7 +56907,7 @@ const PLAYERS_ALL = [
       },
       "zenyatta": {
         "finalScore": 42.48,
-        "battleScore": 42.84,
+        "battleScore": 42.85,
         "coeff": 1.1,
         "matchCoef": 0.9,
         "gamesPlayed": 8,
@@ -56657,68 +56927,6 @@ const PLAYERS_ALL = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 368,
-        "w": 163,
-        "l": 205,
-        "t": 192294,
-        "k": 1.61,
-        "tot": {
-          "e": 3412,
-          "a": 356,
-          "dd": 2337,
-          "dm": 2017344,
-          "he": 1323949
-        },
-        "r": {
-          "Tank": null,
-          "Damage": "bronze-1",
-          "Support": "silver-3"
-        },
-        "s": {
-          "ana": 30.9,
-          "anran": 56.8,
-          "bastion": 54.8,
-          "doctrine": 33.4,
-          "echo": 29.2,
-          "genji": 31.9,
-          "kiriko": 39.7,
-          "lucio": 35.3,
-          "mizuki": 32.9,
-          "moira": 59.4,
-          "pharah": 32.4,
-          "reaper": 54.7,
-          "shion": 30.4,
-          "sierra": 44.8,
-          "sombra": 39.8,
-          "torbjorn": 35.9,
-          "wuyang": 37.9,
-          "brigitte": 26,
-          "cassidy": 31.6,
-          "dva": 42.6,
-          "emre": 31.1,
-          "freja": 23.8,
-          "hazard": 31.1,
-          "jetpack-cat": 25.2,
-          "junkrat": 25.9,
-          "juno": 28.4,
-          "lifeweaver": 26.3,
-          "mauga": 52.2,
-          "mei": 27.8,
-          "orisa": 36.2,
-          "roadhog": 31.3,
-          "sigma": 50.1,
-          "sojourn": 30.8,
-          "soldier-76": 30.8,
-          "symmetra": 26.9,
-          "tracer": 29.1,
-          "vendetta": 25.6,
-          "winston": 38.5,
-          "zenyatta": 43.6
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -58516,6 +58724,68 @@ const PLAYERS_ALL = [
           "winston": 38.6,
           "zenyatta": 42.5
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 368,
+        "w": 163,
+        "l": 205,
+        "t": 192294,
+        "k": 1.61,
+        "tot": {
+          "e": 3412,
+          "a": 356,
+          "dd": 2337,
+          "dm": 2017344,
+          "he": 1323949
+        },
+        "r": {
+          "Tank": null,
+          "Damage": "bronze-1",
+          "Support": "silver-3"
+        },
+        "s": {
+          "ana": 30.9,
+          "anran": 59.3,
+          "bastion": 54.6,
+          "doctrine": 33.3,
+          "echo": 29.4,
+          "genji": 31.9,
+          "kiriko": 39.8,
+          "lucio": 35.3,
+          "mizuki": 32.8,
+          "moira": 59.8,
+          "pharah": 34,
+          "reaper": 56.1,
+          "shion": 30.5,
+          "sierra": 45.6,
+          "sombra": 39.7,
+          "torbjorn": 36,
+          "wuyang": 38,
+          "brigitte": 26,
+          "cassidy": 31.6,
+          "dva": 42.6,
+          "emre": 31.1,
+          "freja": 24,
+          "hazard": 31,
+          "jetpack-cat": 25.2,
+          "junkrat": 26,
+          "juno": 28.3,
+          "lifeweaver": 26.3,
+          "mauga": 56.4,
+          "mei": 28.2,
+          "orisa": 36,
+          "roadhog": 31.4,
+          "sigma": 50.2,
+          "sojourn": 30.8,
+          "soldier-76": 30.7,
+          "symmetra": 26.9,
+          "tracer": 29.1,
+          "vendetta": 25.5,
+          "winston": 38.6,
+          "zenyatta": 42.5
+        }
       }
     ]
   },
@@ -58533,7 +58803,7 @@ const PLAYERS_ALL = [
       "Tank": null,
       "Damage": {
         "division": "platinum",
-        "tier": 4,
+        "tier": 5,
         "icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_PlatinumTier.694340e3a5b2031d4fac9eb1d8f52c6855d4c072.png"
       },
       "Support": {
@@ -58544,22 +58814,22 @@ const PLAYERS_ALL = [
     },
     "rankTier": "Platinum 3",
     "overall": {
-      "matches": 2427,
-      "wins": 1211,
-      "losses": 1216,
-      "wr": 49.9,
+      "matches": 2432,
+      "wins": 1212,
+      "losses": 1220,
+      "wr": 49.84,
       "kda": 2.1,
       "elim": 12.67,
       "deaths": 6.98,
-      "dmg": 6775.07,
-      "heal": 4106.44,
-      "time": 1224726,
+      "dmg": 6774.99,
+      "heal": 4104.87,
+      "time": 1228847,
       "tot": {
-        "e": 25864,
-        "a": 4048,
-        "dd": 14250,
-        "dm": 13829336,
-        "he": 8382113
+        "e": 25958,
+        "a": 4061,
+        "dd": 14298,
+        "dm": 13875702,
+        "he": 8407088
       }
     },
     "roles": {
@@ -58576,28 +58846,28 @@ const PLAYERS_ALL = [
         "heal": 1281.91
       },
       "Damage": {
-        "g": 969,
+        "g": 972,
         "w": 478,
-        "l": 491,
-        "time": 481544,
-        "wr": 49.33,
+        "l": 494,
+        "time": 484120,
+        "wr": 49.18,
         "kda": 1.94,
         "elim": 14.49,
         "deaths": 7.88,
-        "dmg": 9184.37,
-        "heal": 147.63
+        "dmg": 9178.94,
+        "heal": 147.55
       },
       "Support": {
-        "g": 1232,
-        "w": 622,
-        "l": 610,
-        "time": 628568,
+        "g": 1234,
+        "w": 623,
+        "l": 611,
+        "time": 630113,
         "wr": 50.49,
         "kda": 2.09,
         "elim": 10.65,
         "deaths": 6.51,
-        "dmg": 4188.3,
-        "heal": 7654.31
+        "dmg": 4188.81,
+        "heal": 7658.78
       }
     },
     "heroes": [
@@ -58605,17 +58875,17 @@ const PLAYERS_ALL = [
         "slug": "junkrat",
         "n": "Junkrat",
         "role": "Damage",
-        "g": 282,
-        "wr": 55.32,
+        "g": 283,
+        "wr": 55.12,
         "kda": 2.3
       },
       {
         "slug": "kiriko",
         "n": "Kiriko",
         "role": "Support",
-        "g": 282,
-        "wr": 48.23,
-        "kda": 1.82
+        "g": 283,
+        "wr": 48.06,
+        "kda": 1.81
       },
       {
         "slug": "ana",
@@ -58655,14 +58925,14 @@ const PLAYERS_ALL = [
         "role": "Support",
         "g": 75,
         "wr": 48,
-        "kda": 2.62
+        "kda": 2.61
       },
       {
         "slug": "echo",
         "n": "Echo",
         "role": "Damage",
-        "g": 70,
-        "wr": 42.86,
+        "g": 71,
+        "wr": 42.25,
         "kda": 1.7
       },
       {
@@ -58674,20 +58944,20 @@ const PLAYERS_ALL = [
         "kda": 1.83
       },
       {
+        "slug": "cassidy",
+        "n": "Cassidy",
+        "role": "Damage",
+        "g": 62,
+        "wr": 38.71,
+        "kda": 1.64
+      },
+      {
         "slug": "lifeweaver",
         "n": "Lifeweaver",
         "role": "Support",
         "g": 62,
         "wr": 46.77,
         "kda": 1.59
-      },
-      {
-        "slug": "cassidy",
-        "n": "Cassidy",
-        "role": "Damage",
-        "g": 61,
-        "wr": 37.7,
-        "kda": 1.61
       },
       {
         "slug": "baptiste",
@@ -58717,9 +58987,9 @@ const PLAYERS_ALL = [
         "slug": "sombra",
         "n": "Sombra",
         "role": "Support",
-        "g": 51,
-        "wr": 52.94,
-        "kda": 3.16
+        "g": 52,
+        "wr": 53.85,
+        "kda": 3.18
       },
       {
         "slug": "tracer",
@@ -58727,7 +58997,7 @@ const PLAYERS_ALL = [
         "role": "Damage",
         "g": 46,
         "wr": 54.35,
-        "kda": 2.03
+        "kda": 2.02
       },
       {
         "slug": "freja",
@@ -58766,8 +59036,8 @@ const PLAYERS_ALL = [
         "n": "Emre",
         "role": "Damage",
         "g": 33,
-        "wr": 54.55,
-        "kda": 2.17
+        "wr": 51.52,
+        "kda": 2.12
       },
       {
         "slug": "sigma",
@@ -58783,7 +59053,7 @@ const PLAYERS_ALL = [
         "role": "Damage",
         "g": 30,
         "wr": 36.67,
-        "kda": 2
+        "kda": 1.99
       },
       {
         "slug": "doctrine",
@@ -58807,7 +59077,7 @@ const PLAYERS_ALL = [
         "role": "Damage",
         "g": 26,
         "wr": 50,
-        "kda": 1.44
+        "kda": 1.43
       },
       {
         "slug": "junker-queen",
@@ -58919,7 +59189,7 @@ const PLAYERS_ALL = [
         "role": "Damage",
         "g": 14,
         "wr": 42.86,
-        "kda": 2.27
+        "kda": 2.43
       },
       {
         "slug": "doomfist",
@@ -59064,27 +59334,27 @@ const PLAYERS_ALL = [
         }
       },
       "cassidy": {
-        "finalScore": 49.55,
-        "battleScore": 34.56,
+        "finalScore": 50.06,
+        "battleScore": 34.87,
         "coeff": 1.33,
         "matchCoef": 1.08,
-        "gamesPlayed": 61,
+        "gamesPlayed": 62,
         "rankIndex": 3,
         "det": {
-          "g": 61,
-          "time": 31049,
-          "wr": 37.377049180327866,
-          "el10": 13.454262295081968,
-          "de10": 8.319836065573769,
-          "dm10": 6757.6557377049185,
-          "he10": 26.734426229508195,
-          "as10": 1.642622950819672,
-          "wa": 39.90163934426229,
-          "ca": 10
+          "g": 62,
+          "time": 31581,
+          "wr": 38.354838709677416,
+          "el10": 13.543225806451613,
+          "de10": 8.278709677419354,
+          "dm10": 6785.774193548387,
+          "he10": 26.30322580645161,
+          "as10": 1.6693548387096773,
+          "wa": 39.83870967741935,
+          "ca": 9.96774193548387
         }
       },
       "doctrine": {
-        "finalScore": 52.03,
+        "finalScore": 52.02,
         "battleScore": 38.59,
         "coeff": 1.33,
         "matchCoef": 1.01,
@@ -59101,45 +59371,68 @@ const PLAYERS_ALL = [
           "as10": 14.718620689655173,
           "wa": 52.44827586206897,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": -1
+      },
+      "echo": {
+        "finalScore": 53.85,
+        "battleScore": 37.11,
+        "coeff": 1.33,
+        "matchCoef": 1.09,
+        "gamesPlayed": 71,
+        "rankIndex": 3,
+        "det": {
+          "g": 71,
+          "time": 35496,
+          "wr": 42.394366197183096,
+          "el10": 14.045633802816901,
+          "de10": 8.28788732394366,
+          "dm10": 6417.267605633803,
+          "he10": 86.39577464788734,
+          "as10": 0.48929577464788737,
+          "wa": 24.887323943661972,
+          "ca": 9
+        },
+        "rankDelta": 1
       },
       "emre": {
-        "finalScore": 56.27,
-        "battleScore": 41.28,
+        "finalScore": 56.3,
+        "battleScore": 41.31,
         "coeff": 1.33,
         "matchCoef": 1.02,
         "gamesPlayed": 33,
         "rankIndex": 3,
         "det": {
           "g": 33,
-          "time": 15317,
-          "wr": 53.78787878787879,
-          "el10": 14.822121212121212,
-          "de10": 6.892727272727272,
-          "dm10": 8083.606060606061,
-          "he10": 712.6666666666666,
+          "time": 15660,
+          "wr": 53.93939393939394,
+          "el10": 14.791818181818181,
+          "de10": 6.887575757575758,
+          "dm10": 8051.636363636364,
+          "he10": 712.3939393939394,
           "as10": 0.03878787878787879,
-          "wa": 29.78787878787879,
+          "wa": 29.818181818181817,
           "ca": 12.969696969696969
-        }
+        },
+        "rankDelta": -1
       },
       "junkrat": {
-        "finalScore": 64.7,
-        "battleScore": 42.27,
+        "finalScore": 64.61,
+        "battleScore": 42.21,
         "coeff": 1.33,
         "matchCoef": 1.15,
-        "gamesPlayed": 282,
+        "gamesPlayed": 283,
         "rankIndex": 3,
         "det": {
-          "g": 282,
-          "time": 144334,
-          "wr": 55.241134751773046,
-          "el10": 15.007304964539008,
-          "de10": 7.564042553191489,
-          "dm10": 7998.45390070922,
+          "g": 283,
+          "time": 145138,
+          "wr": 55.053003533568905,
+          "el10": 15.003957597173144,
+          "de10": 7.569752650176678,
+          "dm10": 7991.699646643109,
           "he10": 0,
-          "as10": 2.386170212765957,
-          "wa": 24.98581560283688,
+          "as10": 2.3880565371024733,
+          "wa": 24.978798586572438,
           "ca": 0
         }
       },
@@ -59152,36 +59445,37 @@ const PLAYERS_ALL = [
         "rankIndex": 3,
         "det": {
           "g": 56,
-          "time": 28645,
+          "time": 28650,
           "wr": 45.035714285714285,
-          "el10": 11.781071428571428,
-          "de10": 6.419642857142857,
-          "dm10": 2872.714285714286,
-          "he10": 7665.142857142857,
-          "as10": 10.016785714285714,
+          "el10": 11.778571428571428,
+          "de10": 6.4192857142857145,
+          "dm10": 2872.25,
+          "he10": 7663.964285714285,
+          "as10": 10.01392857142857,
           "wa": 37.92857142857143,
           "ca": 4.178571428571429
         }
       },
       "kiriko": {
-        "finalScore": 59.66,
-        "battleScore": 38.98,
+        "finalScore": 59.56,
+        "battleScore": 38.91,
         "coeff": 1.33,
         "matchCoef": 1.15,
-        "gamesPlayed": 282,
+        "gamesPlayed": 283,
         "rankIndex": 3,
         "det": {
-          "g": 282,
-          "time": 143279,
-          "wr": 48.57446808510638,
-          "el10": 8.242340425531918,
-          "de10": 6.343191489361702,
-          "dm10": 2648.3297872340427,
-          "he10": 8996.68085106383,
-          "as10": 14.687978723404257,
-          "wa": 27.840425531914892,
-          "ca": 13
-        }
+          "g": 283,
+          "time": 143868,
+          "wr": 48.459363957597176,
+          "el10": 8.22636042402827,
+          "de10": 6.348833922261484,
+          "dm10": 2649.5618374558303,
+          "he10": 9005.918727915194,
+          "as10": 14.662049469964662,
+          "wa": 27.823321554770317,
+          "ca": 12.964664310954063
+        },
+        "rankDelta": -1
       },
       "mizuki": {
         "finalScore": 62.12,
@@ -59204,48 +59498,72 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 64.88,
-        "battleScore": 40.71,
+        "finalScore": 64.8,
+        "battleScore": 40.66,
         "coeff": 1.33,
         "matchCoef": 1.05,
         "gamesPlayed": 75,
         "rankIndex": 3,
         "det": {
           "g": 75,
-          "time": 39859,
-          "wr": 48.373333333333335,
-          "el10": 18.445866666666664,
-          "de10": 7.0404,
-          "dm10": 5444.04,
-          "he10": 8084.16,
-          "as10": 12.765999999999998,
+          "time": 39957,
+          "wr": 48.266666666666666,
+          "el10": 18.424,
+          "de10": 7.037733333333333,
+          "dm10": 5441.373333333333,
+          "he10": 8080.906666666667,
+          "as10": 12.757466666666666,
           "wa": 0,
           "ca": 0
-        }
+        },
+        "rankDelta": -1
       },
       "sierra": {
-        "finalScore": 50.46,
-        "battleScore": 39.92,
+        "finalScore": 52.14,
+        "battleScore": 41.25,
         "coeff": 1.33,
         "matchCoef": 0.95,
         "gamesPlayed": 14,
         "rankIndex": 3,
         "det": {
           "g": 14,
-          "time": 7520,
-          "wr": 43.642857142857146,
-          "el10": 16.45642857142857,
-          "de10": 7.633571428571429,
-          "dm10": 9076.357142857143,
+          "time": 8027,
+          "wr": 47,
+          "el10": 17.353571428571428,
+          "de10": 7.192142857142857,
+          "dm10": 8937.92857142857,
           "he10": 30.98642857142857,
-          "as10": 1.7642857142857142,
-          "wa": 26.928571428571427,
+          "as10": 2.1092857142857144,
+          "wa": 26.785714285714285,
+          "ca": 7.928571428571429
+        },
+        "rankDelta": 5,
+        "rankDeltaPower": 1
+      },
+      "sombra": {
+        "finalScore": 57.17,
+        "battleScore": 40.39,
+        "coeff": 1.33,
+        "matchCoef": 1.06,
+        "gamesPlayed": 52,
+        "rankIndex": 3,
+        "det": {
+          "g": 52,
+          "time": 26578,
+          "wr": 53.90384615384615,
+          "el10": 15.865,
+          "de10": 7.163653846153846,
+          "dm10": 4144.173076923077,
+          "he10": 4086.826923076923,
+          "as10": 13.311346153846152,
+          "wa": 29.78846153846154,
           "ca": 8
-        }
+        },
+        "rankDelta": 1
       },
       "symmetra": {
-        "finalScore": 50.38,
-        "battleScore": 38.28,
+        "finalScore": 50.42,
+        "battleScore": 38.3,
         "coeff": 1.33,
         "matchCoef": 0.99,
         "gamesPlayed": 22,
@@ -59264,24 +59582,26 @@ const PLAYERS_ALL = [
         }
       },
       "tracer": {
-        "finalScore": 57.84,
-        "battleScore": 41.28,
+        "finalScore": 57.9,
+        "battleScore": 41.32,
         "coeff": 1.33,
         "matchCoef": 1.05,
         "gamesPlayed": 46,
         "rankIndex": 3,
         "det": {
           "g": 46,
-          "time": 23271,
-          "wr": 53.93478260869565,
-          "el10": 14.625652173913045,
-          "de10": 7.245217391304347,
-          "dm10": 4780.108695652174,
+          "time": 23310,
+          "wr": 54.08695652173913,
+          "el10": 14.612826086956522,
+          "de10": 7.253913043478261,
+          "dm10": 4775.521739130435,
           "he10": 45.16630434782609,
           "as10": 0.02934782608695652,
-          "wa": 30.82608695652174,
-          "ca": 10
-        }
+          "wa": 30.847826086956523,
+          "ca": 9.978260869565217
+        },
+        "rankDelta": 1,
+        "rankDeltaPower": 1
       },
       "ana": {
         "finalScore": 61.44,
@@ -59301,7 +59621,8 @@ const PLAYERS_ALL = [
           "as10": 11.19,
           "wa": 52,
           "ca": 0
-        }
+        },
+        "rankDelta": -2
       },
       "anran": {
         "finalScore": 63.85,
@@ -59321,10 +59642,11 @@ const PLAYERS_ALL = [
           "as10": 0.11,
           "wa": 30,
           "ca": 8
-        }
+        },
+        "rankDelta": 1
       },
       "ashe": {
-        "finalScore": 49.54,
+        "finalScore": 49.55,
         "battleScore": 36,
         "coeff": 1.33,
         "matchCoef": 1.03,
@@ -59463,26 +59785,6 @@ const PLAYERS_ALL = [
           "ca": 9
         }
       },
-      "echo": {
-        "finalScore": 53.79,
-        "battleScore": 37.1,
-        "coeff": 1.33,
-        "matchCoef": 1.09,
-        "gamesPlayed": 70,
-        "rankIndex": 3,
-        "det": {
-          "g": 70,
-          "time": 35260,
-          "wr": 43,
-          "el10": 14.21,
-          "de10": 8.37,
-          "dm10": 6383,
-          "he10": 76.53,
-          "as10": 0.46,
-          "wa": 25,
-          "ca": 9
-        }
-      },
       "freja": {
         "finalScore": 54.4,
         "battleScore": 39.28,
@@ -59561,11 +59863,12 @@ const PLAYERS_ALL = [
           "as10": 4.75,
           "wa": 21,
           "ca": 12
-        }
+        },
+        "rankDelta": -2
       },
       "hudson": {
-        "finalScore": 37.7,
-        "battleScore": 33.32,
+        "finalScore": 37.43,
+        "battleScore": 33.09,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -59684,7 +59987,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 57.86,
+        "finalScore": 57.67,
         "battleScore": 35.21,
         "coeff": 1,
         "matchCoef": 0.99,
@@ -59701,11 +60004,12 @@ const PLAYERS_ALL = [
           "as10": 7.95,
           "wa": 27,
           "ca": 11
-        }
+        },
+        "rankDeltaPower": -1
       },
       "mei": {
         "finalScore": 48.88,
-        "battleScore": 39.88,
+        "battleScore": 39.89,
         "coeff": 1.33,
         "matchCoef": 0.92,
         "gamesPlayed": 10,
@@ -59744,8 +60048,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 31.08,
-        "battleScore": 34.09,
+        "finalScore": 31.07,
+        "battleScore": 34.08,
         "coeff": 1,
         "matchCoef": 0.91,
         "gamesPlayed": 9,
@@ -59804,8 +60108,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 61.96,
-        "battleScore": 39.01,
+        "finalScore": 61.92,
+        "battleScore": 39.04,
         "coeff": 1.33,
         "matchCoef": 1,
         "gamesPlayed": 24,
@@ -59943,26 +60247,6 @@ const PLAYERS_ALL = [
           "ca": 9
         }
       },
-      "sombra": {
-        "finalScore": 56.69,
-        "battleScore": 40.12,
-        "coeff": 1.33,
-        "matchCoef": 1.06,
-        "gamesPlayed": 51,
-        "rankIndex": 3,
-        "det": {
-          "g": 51,
-          "time": 25725,
-          "wr": 53,
-          "el10": 15.79,
-          "de10": 7.18,
-          "dm10": 4177,
-          "he10": 4007,
-          "as10": 13.2,
-          "wa": 30,
-          "ca": 8
-        }
-      },
       "torbjorn": {
         "finalScore": 47.49,
         "battleScore": 37.11,
@@ -59981,7 +60265,8 @@ const PLAYERS_ALL = [
           "as10": 0.48,
           "wa": 25,
           "ca": 9
-        }
+        },
+        "rankDelta": -1
       },
       "vendetta": {
         "finalScore": 49.13,
@@ -60124,7 +60409,7 @@ const PLAYERS_ALL = [
         }
       },
       "zenyatta": {
-        "finalScore": 55.28,
+        "finalScore": 55.27,
         "battleScore": 40.45,
         "coeff": 1.33,
         "matchCoef": 1.03,
@@ -60141,7 +60426,8 @@ const PLAYERS_ALL = [
           "as10": 15.38,
           "wa": 27,
           "ca": 12
-        }
+        },
+        "rankDelta": -1
       }
     },
     "bscoreAll": {
@@ -60166,27 +60452,27 @@ const PLAYERS_ALL = [
         }
       },
       "cassidy": {
-        "finalScore": 49.55,
-        "battleScore": 34.56,
+        "finalScore": 50.06,
+        "battleScore": 34.87,
         "coeff": 1.33,
         "matchCoef": 1.08,
-        "gamesPlayed": 61,
+        "gamesPlayed": 62,
         "rankIndex": 3,
         "det": {
-          "g": 61,
-          "time": 31049,
-          "wr": 37.377049180327866,
-          "el10": 13.454262295081968,
-          "de10": 8.319836065573769,
-          "dm10": 6757.6557377049185,
-          "he10": 26.734426229508195,
-          "as10": 1.642622950819672,
-          "wa": 39.90163934426229,
-          "ca": 10
+          "g": 62,
+          "time": 31581,
+          "wr": 38.354838709677416,
+          "el10": 13.543225806451613,
+          "de10": 8.278709677419354,
+          "dm10": 6785.774193548387,
+          "he10": 26.30322580645161,
+          "as10": 1.6693548387096773,
+          "wa": 39.83870967741935,
+          "ca": 9.96774193548387
         }
       },
       "doctrine": {
-        "finalScore": 52.03,
+        "finalScore": 52.02,
         "battleScore": 38.59,
         "coeff": 1.33,
         "matchCoef": 1.01,
@@ -60203,45 +60489,68 @@ const PLAYERS_ALL = [
           "as10": 14.718620689655173,
           "wa": 52.44827586206897,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": -1
+      },
+      "echo": {
+        "finalScore": 53.85,
+        "battleScore": 37.11,
+        "coeff": 1.33,
+        "matchCoef": 1.09,
+        "gamesPlayed": 71,
+        "rankIndex": 3,
+        "det": {
+          "g": 71,
+          "time": 35496,
+          "wr": 42.394366197183096,
+          "el10": 14.045633802816901,
+          "de10": 8.28788732394366,
+          "dm10": 6417.267605633803,
+          "he10": 86.39577464788734,
+          "as10": 0.48929577464788737,
+          "wa": 24.887323943661972,
+          "ca": 9
+        },
+        "rankDelta": 1
       },
       "emre": {
-        "finalScore": 56.27,
-        "battleScore": 41.28,
+        "finalScore": 56.3,
+        "battleScore": 41.31,
         "coeff": 1.33,
         "matchCoef": 1.02,
         "gamesPlayed": 33,
         "rankIndex": 3,
         "det": {
           "g": 33,
-          "time": 15317,
-          "wr": 53.78787878787879,
-          "el10": 14.822121212121212,
-          "de10": 6.892727272727272,
-          "dm10": 8083.606060606061,
-          "he10": 712.6666666666666,
+          "time": 15660,
+          "wr": 53.93939393939394,
+          "el10": 14.791818181818181,
+          "de10": 6.887575757575758,
+          "dm10": 8051.636363636364,
+          "he10": 712.3939393939394,
           "as10": 0.03878787878787879,
-          "wa": 29.78787878787879,
+          "wa": 29.818181818181817,
           "ca": 12.969696969696969
-        }
+        },
+        "rankDelta": -1
       },
       "junkrat": {
-        "finalScore": 64.7,
-        "battleScore": 42.27,
+        "finalScore": 64.61,
+        "battleScore": 42.21,
         "coeff": 1.33,
         "matchCoef": 1.15,
-        "gamesPlayed": 282,
+        "gamesPlayed": 283,
         "rankIndex": 3,
         "det": {
-          "g": 282,
-          "time": 144334,
-          "wr": 55.241134751773046,
-          "el10": 15.007304964539008,
-          "de10": 7.564042553191489,
-          "dm10": 7998.45390070922,
+          "g": 283,
+          "time": 145138,
+          "wr": 55.053003533568905,
+          "el10": 15.003957597173144,
+          "de10": 7.569752650176678,
+          "dm10": 7991.699646643109,
           "he10": 0,
-          "as10": 2.386170212765957,
-          "wa": 24.98581560283688,
+          "as10": 2.3880565371024733,
+          "wa": 24.978798586572438,
           "ca": 0
         }
       },
@@ -60254,36 +60563,37 @@ const PLAYERS_ALL = [
         "rankIndex": 3,
         "det": {
           "g": 56,
-          "time": 28645,
+          "time": 28650,
           "wr": 45.035714285714285,
-          "el10": 11.781071428571428,
-          "de10": 6.419642857142857,
-          "dm10": 2872.714285714286,
-          "he10": 7665.142857142857,
-          "as10": 10.016785714285714,
+          "el10": 11.778571428571428,
+          "de10": 6.4192857142857145,
+          "dm10": 2872.25,
+          "he10": 7663.964285714285,
+          "as10": 10.01392857142857,
           "wa": 37.92857142857143,
           "ca": 4.178571428571429
         }
       },
       "kiriko": {
-        "finalScore": 59.66,
-        "battleScore": 38.98,
+        "finalScore": 59.56,
+        "battleScore": 38.91,
         "coeff": 1.33,
         "matchCoef": 1.15,
-        "gamesPlayed": 282,
+        "gamesPlayed": 283,
         "rankIndex": 3,
         "det": {
-          "g": 282,
-          "time": 143279,
-          "wr": 48.57446808510638,
-          "el10": 8.242340425531918,
-          "de10": 6.343191489361702,
-          "dm10": 2648.3297872340427,
-          "he10": 8996.68085106383,
-          "as10": 14.687978723404257,
-          "wa": 27.840425531914892,
-          "ca": 13
-        }
+          "g": 283,
+          "time": 143868,
+          "wr": 48.459363957597176,
+          "el10": 8.22636042402827,
+          "de10": 6.348833922261484,
+          "dm10": 2649.5618374558303,
+          "he10": 9005.918727915194,
+          "as10": 14.662049469964662,
+          "wa": 27.823321554770317,
+          "ca": 12.964664310954063
+        },
+        "rankDelta": -1
       },
       "mizuki": {
         "finalScore": 62.12,
@@ -60306,48 +60616,72 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 64.88,
-        "battleScore": 40.71,
+        "finalScore": 64.8,
+        "battleScore": 40.66,
         "coeff": 1.33,
         "matchCoef": 1.05,
         "gamesPlayed": 75,
         "rankIndex": 3,
         "det": {
           "g": 75,
-          "time": 39859,
-          "wr": 48.373333333333335,
-          "el10": 18.445866666666664,
-          "de10": 7.0404,
-          "dm10": 5444.04,
-          "he10": 8084.16,
-          "as10": 12.765999999999998,
+          "time": 39957,
+          "wr": 48.266666666666666,
+          "el10": 18.424,
+          "de10": 7.037733333333333,
+          "dm10": 5441.373333333333,
+          "he10": 8080.906666666667,
+          "as10": 12.757466666666666,
           "wa": 0,
           "ca": 0
-        }
+        },
+        "rankDelta": -1
       },
       "sierra": {
-        "finalScore": 50.46,
-        "battleScore": 39.92,
+        "finalScore": 52.14,
+        "battleScore": 41.25,
         "coeff": 1.33,
         "matchCoef": 0.95,
         "gamesPlayed": 14,
         "rankIndex": 3,
         "det": {
           "g": 14,
-          "time": 7520,
-          "wr": 43.642857142857146,
-          "el10": 16.45642857142857,
-          "de10": 7.633571428571429,
-          "dm10": 9076.357142857143,
+          "time": 8027,
+          "wr": 47,
+          "el10": 17.353571428571428,
+          "de10": 7.192142857142857,
+          "dm10": 8937.92857142857,
           "he10": 30.98642857142857,
-          "as10": 1.7642857142857142,
-          "wa": 26.928571428571427,
+          "as10": 2.1092857142857144,
+          "wa": 26.785714285714285,
+          "ca": 7.928571428571429
+        },
+        "rankDelta": 5,
+        "rankDeltaPower": 1
+      },
+      "sombra": {
+        "finalScore": 57.17,
+        "battleScore": 40.39,
+        "coeff": 1.33,
+        "matchCoef": 1.06,
+        "gamesPlayed": 52,
+        "rankIndex": 3,
+        "det": {
+          "g": 52,
+          "time": 26578,
+          "wr": 53.90384615384615,
+          "el10": 15.865,
+          "de10": 7.163653846153846,
+          "dm10": 4144.173076923077,
+          "he10": 4086.826923076923,
+          "as10": 13.311346153846152,
+          "wa": 29.78846153846154,
           "ca": 8
-        }
+        },
+        "rankDelta": 1
       },
       "symmetra": {
-        "finalScore": 50.38,
-        "battleScore": 38.28,
+        "finalScore": 50.42,
+        "battleScore": 38.3,
         "coeff": 1.33,
         "matchCoef": 0.99,
         "gamesPlayed": 22,
@@ -60366,24 +60700,26 @@ const PLAYERS_ALL = [
         }
       },
       "tracer": {
-        "finalScore": 57.84,
-        "battleScore": 41.28,
+        "finalScore": 57.9,
+        "battleScore": 41.32,
         "coeff": 1.33,
         "matchCoef": 1.05,
         "gamesPlayed": 46,
         "rankIndex": 3,
         "det": {
           "g": 46,
-          "time": 23271,
-          "wr": 53.93478260869565,
-          "el10": 14.625652173913045,
-          "de10": 7.245217391304347,
-          "dm10": 4780.108695652174,
+          "time": 23310,
+          "wr": 54.08695652173913,
+          "el10": 14.612826086956522,
+          "de10": 7.253913043478261,
+          "dm10": 4775.521739130435,
           "he10": 45.16630434782609,
           "as10": 0.02934782608695652,
-          "wa": 30.82608695652174,
-          "ca": 10
-        }
+          "wa": 30.847826086956523,
+          "ca": 9.978260869565217
+        },
+        "rankDelta": 1,
+        "rankDeltaPower": 1
       },
       "ana": {
         "finalScore": 61.44,
@@ -60403,7 +60739,8 @@ const PLAYERS_ALL = [
           "as10": 11.19,
           "wa": 52,
           "ca": 0
-        }
+        },
+        "rankDelta": -2
       },
       "anran": {
         "finalScore": 63.85,
@@ -60423,10 +60760,11 @@ const PLAYERS_ALL = [
           "as10": 0.11,
           "wa": 30,
           "ca": 8
-        }
+        },
+        "rankDelta": 1
       },
       "ashe": {
-        "finalScore": 49.54,
+        "finalScore": 49.55,
         "battleScore": 36,
         "coeff": 1.33,
         "matchCoef": 1.03,
@@ -60565,26 +60903,6 @@ const PLAYERS_ALL = [
           "ca": 9
         }
       },
-      "echo": {
-        "finalScore": 53.79,
-        "battleScore": 37.1,
-        "coeff": 1.33,
-        "matchCoef": 1.09,
-        "gamesPlayed": 70,
-        "rankIndex": 3,
-        "det": {
-          "g": 70,
-          "time": 35260,
-          "wr": 43,
-          "el10": 14.21,
-          "de10": 8.37,
-          "dm10": 6383,
-          "he10": 76.53,
-          "as10": 0.46,
-          "wa": 25,
-          "ca": 9
-        }
-      },
       "freja": {
         "finalScore": 54.4,
         "battleScore": 39.28,
@@ -60663,11 +60981,12 @@ const PLAYERS_ALL = [
           "as10": 4.75,
           "wa": 21,
           "ca": 12
-        }
+        },
+        "rankDelta": -2
       },
       "hudson": {
-        "finalScore": 37.7,
-        "battleScore": 33.32,
+        "finalScore": 37.43,
+        "battleScore": 33.09,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -60786,7 +61105,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 57.86,
+        "finalScore": 57.67,
         "battleScore": 35.21,
         "coeff": 1,
         "matchCoef": 0.99,
@@ -60803,11 +61122,12 @@ const PLAYERS_ALL = [
           "as10": 7.95,
           "wa": 27,
           "ca": 11
-        }
+        },
+        "rankDeltaPower": -1
       },
       "mei": {
         "finalScore": 48.88,
-        "battleScore": 39.88,
+        "battleScore": 39.89,
         "coeff": 1.33,
         "matchCoef": 0.92,
         "gamesPlayed": 10,
@@ -60846,8 +61166,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 31.08,
-        "battleScore": 34.09,
+        "finalScore": 31.07,
+        "battleScore": 34.08,
         "coeff": 1,
         "matchCoef": 0.91,
         "gamesPlayed": 9,
@@ -60906,8 +61226,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 61.96,
-        "battleScore": 39.01,
+        "finalScore": 61.92,
+        "battleScore": 39.04,
         "coeff": 1.33,
         "matchCoef": 1,
         "gamesPlayed": 24,
@@ -61045,26 +61365,6 @@ const PLAYERS_ALL = [
           "ca": 9
         }
       },
-      "sombra": {
-        "finalScore": 56.69,
-        "battleScore": 40.12,
-        "coeff": 1.33,
-        "matchCoef": 1.06,
-        "gamesPlayed": 51,
-        "rankIndex": 3,
-        "det": {
-          "g": 51,
-          "time": 25725,
-          "wr": 53,
-          "el10": 15.79,
-          "de10": 7.18,
-          "dm10": 4177,
-          "he10": 4007,
-          "as10": 13.2,
-          "wa": 30,
-          "ca": 8
-        }
-      },
       "torbjorn": {
         "finalScore": 47.49,
         "battleScore": 37.11,
@@ -61083,7 +61383,8 @@ const PLAYERS_ALL = [
           "as10": 0.48,
           "wa": 25,
           "ca": 9
-        }
+        },
+        "rankDelta": -1
       },
       "vendetta": {
         "finalScore": 49.13,
@@ -61226,7 +61527,7 @@ const PLAYERS_ALL = [
         }
       },
       "zenyatta": {
-        "finalScore": 55.28,
+        "finalScore": 55.27,
         "battleScore": 40.45,
         "coeff": 1.33,
         "matchCoef": 1.03,
@@ -61243,92 +61544,11 @@ const PLAYERS_ALL = [
           "as10": 15.38,
           "wa": 27,
           "ca": 12
-        }
+        },
+        "rankDelta": -1
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {
-          "ana": 1,
-          "emre": 2,
-          "junkrat": 1,
-          "tracer": 2
-        },
-        "m": 2440,
-        "w": 1232,
-        "l": 1208,
-        "t": 1239994,
-        "k": 2.1,
-        "tot": {
-          "e": 26139,
-          "a": 4098,
-          "dd": 14396,
-          "dm": 14017194,
-          "he": 8419998
-        },
-        "r": {
-          "Tank": null,
-          "Damage": "platinum-4",
-          "Support": "platinum-5"
-        },
-        "s": {
-          "ana": 61.4,
-          "anran": 61.8,
-          "ashe": 49.4,
-          "bastion": 61.8,
-          "brigitte": 50.3,
-          "cassidy": 50.1,
-          "doctrine": 52.8,
-          "echo": 53.7,
-          "emre": 55.8,
-          "genji": 53.4,
-          "junkrat": 65.4,
-          "juno": 52.7,
-          "kiriko": 58.7,
-          "lifeweaver": 56.1,
-          "mizuki": 63.7,
-          "moira": 64.6,
-          "pharah": 47.2,
-          "reaper": 61.1,
-          "shion": 40.1,
-          "sierra": 50.9,
-          "sojourn": 46.7,
-          "sombra": 57.9,
-          "symmetra": 50.9,
-          "tracer": 59.9,
-          "vendetta": 49.6,
-          "wuyang": 58.9,
-          "zenyatta": 55.6,
-          "baptiste": 56.8,
-          "dmon": 41.4,
-          "domina": 37.4,
-          "doomfist": 32.4,
-          "dva": 36.4,
-          "freja": 54.6,
-          "hazard": 36,
-          "hanzo": 60.7,
-          "illari": 61.1,
-          "jetpack-cat": 52.8,
-          "junker-queen": 43.4,
-          "lucio": 55.9,
-          "mauga": 53.7,
-          "mei": 47.8,
-          "mercy": 34.9,
-          "orisa": 31,
-          "ramattra": 52.9,
-          "reinhardt": 42.4,
-          "roadhog": 42.6,
-          "sigma": 55.2,
-          "soldier-76": 54.4,
-          "torbjorn": 47.2,
-          "venture": 44.7,
-          "widowmaker": 47.9,
-          "winston": 36.9,
-          "wrecking-ball": 25.9,
-          "zarya": 49
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {
@@ -63674,6 +63894,90 @@ const PLAYERS_ALL = [
           "zarya": 50.1,
           "zenyatta": 55.3
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {
+          "cassidy": 1,
+          "echo": 1,
+          "junkrat": 1,
+          "kiriko": 1,
+          "sombra": 1
+        },
+        "m": 2432,
+        "w": 1212,
+        "l": 1220,
+        "t": 1228847,
+        "k": 2.1,
+        "tot": {
+          "e": 25958,
+          "a": 4061,
+          "dd": 14298,
+          "dm": 13875702,
+          "he": 8407088
+        },
+        "r": {
+          "Tank": null,
+          "Damage": "platinum-5",
+          "Support": "platinum-3"
+        },
+        "s": {
+          "brigitte": 48.6,
+          "cassidy": 50.1,
+          "doctrine": 52,
+          "echo": 53.9,
+          "emre": 56.3,
+          "junkrat": 64.6,
+          "juno": 54.9,
+          "kiriko": 59.6,
+          "mizuki": 62.1,
+          "moira": 64.8,
+          "sierra": 52.1,
+          "sombra": 57.2,
+          "symmetra": 50.4,
+          "tracer": 57.9,
+          "ana": 61.4,
+          "anran": 63.9,
+          "ashe": 49.6,
+          "baptiste": 55.9,
+          "bastion": 61.5,
+          "dmon": 41.3,
+          "domina": 37.1,
+          "doomfist": 32.3,
+          "dva": 36,
+          "freja": 54.4,
+          "genji": 52.2,
+          "hazard": 35.9,
+          "hanzo": 61,
+          "hudson": 37.4,
+          "illari": 60.8,
+          "jetpack-cat": 52.4,
+          "junker-queen": 42.5,
+          "lifeweaver": 55.4,
+          "lucio": 55.9,
+          "mauga": 57.7,
+          "mei": 48.9,
+          "mercy": 34.9,
+          "orisa": 31.1,
+          "pharah": 47.4,
+          "ramattra": 55.5,
+          "reaper": 61.9,
+          "reinhardt": 42.7,
+          "roadhog": 42.3,
+          "shion": 37,
+          "sigma": 55.3,
+          "sojourn": 46.1,
+          "soldier-76": 54.4,
+          "torbjorn": 47.5,
+          "vendetta": 49.1,
+          "venture": 44.8,
+          "widowmaker": 47.1,
+          "winston": 36.6,
+          "wrecking-ball": 26,
+          "wuyang": 58.4,
+          "zarya": 50.1,
+          "zenyatta": 55.3
+        }
       }
     ]
   },
@@ -64198,7 +64502,7 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 49.9,
+        "finalScore": 49.89,
         "battleScore": 39.44,
         "coeff": 1.1,
         "matchCoef": 1.15,
@@ -64218,8 +64522,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 60.63,
-        "battleScore": 41.68,
+        "finalScore": 60.58,
+        "battleScore": 41.67,
         "coeff": 1.1,
         "matchCoef": 1.05,
         "gamesPlayed": 76,
@@ -64458,8 +64762,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 36.27,
-        "battleScore": 38.79,
+        "finalScore": 36.26,
+        "battleScore": 38.78,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -64558,8 +64862,8 @@ const PLAYERS_ALL = [
         }
       },
       "hudson": {
-        "finalScore": 39.11,
-        "battleScore": 41.83,
+        "finalScore": 39.16,
+        "battleScore": 41.89,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -64639,7 +64943,7 @@ const PLAYERS_ALL = [
       },
       "junkrat": {
         "finalScore": 31.84,
-        "battleScore": 34.05,
+        "battleScore": 34.06,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 4,
@@ -64718,7 +65022,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 58.65,
+        "finalScore": 58.46,
         "battleScore": 35.64,
         "coeff": 1.1,
         "matchCoef": 0.95,
@@ -64738,8 +65042,8 @@ const PLAYERS_ALL = [
         }
       },
       "mei": {
-        "finalScore": 34.64,
-        "battleScore": 37.04,
+        "finalScore": 34.63,
+        "battleScore": 37.03,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 4,
@@ -64798,7 +65102,7 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 62.96,
+        "finalScore": 62.89,
         "battleScore": 45.46,
         "coeff": 1.1,
         "matchCoef": 1.02,
@@ -64818,8 +65122,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 46.65,
-        "battleScore": 39.17,
+        "finalScore": 46.64,
+        "battleScore": 39.16,
         "coeff": 1.1,
         "matchCoef": 1.08,
         "gamesPlayed": 65,
@@ -64938,8 +65242,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 28.72,
-        "battleScore": 30.72,
+        "finalScore": 28.79,
+        "battleScore": 30.8,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -64978,8 +65282,8 @@ const PLAYERS_ALL = [
         }
       },
       "sombra": {
-        "finalScore": 43.47,
-        "battleScore": 45.09,
+        "finalScore": 43.48,
+        "battleScore": 45.1,
         "coeff": 1.1,
         "matchCoef": 0.88,
         "gamesPlayed": 6,
@@ -64998,8 +65302,8 @@ const PLAYERS_ALL = [
         }
       },
       "symmetra": {
-        "finalScore": 38.86,
-        "battleScore": 39.19,
+        "finalScore": 38.87,
+        "battleScore": 39.2,
         "coeff": 1.1,
         "matchCoef": 0.9,
         "gamesPlayed": 8,
@@ -65180,7 +65484,7 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 49.9,
+        "finalScore": 49.89,
         "battleScore": 39.44,
         "coeff": 1.1,
         "matchCoef": 1.15,
@@ -65200,8 +65504,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 60.63,
-        "battleScore": 41.68,
+        "finalScore": 60.58,
+        "battleScore": 41.67,
         "coeff": 1.1,
         "matchCoef": 1.05,
         "gamesPlayed": 76,
@@ -65440,8 +65744,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 36.27,
-        "battleScore": 38.79,
+        "finalScore": 36.26,
+        "battleScore": 38.78,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -65540,8 +65844,8 @@ const PLAYERS_ALL = [
         }
       },
       "hudson": {
-        "finalScore": 39.11,
-        "battleScore": 41.83,
+        "finalScore": 39.16,
+        "battleScore": 41.89,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -65621,7 +65925,7 @@ const PLAYERS_ALL = [
       },
       "junkrat": {
         "finalScore": 31.84,
-        "battleScore": 34.05,
+        "battleScore": 34.06,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 4,
@@ -65700,7 +66004,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 58.65,
+        "finalScore": 58.46,
         "battleScore": 35.64,
         "coeff": 1.1,
         "matchCoef": 0.95,
@@ -65720,8 +66024,8 @@ const PLAYERS_ALL = [
         }
       },
       "mei": {
-        "finalScore": 34.64,
-        "battleScore": 37.04,
+        "finalScore": 34.63,
+        "battleScore": 37.03,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 4,
@@ -65780,7 +66084,7 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 62.96,
+        "finalScore": 62.89,
         "battleScore": 45.46,
         "coeff": 1.1,
         "matchCoef": 1.02,
@@ -65800,8 +66104,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 46.65,
-        "battleScore": 39.17,
+        "finalScore": 46.64,
+        "battleScore": 39.16,
         "coeff": 1.1,
         "matchCoef": 1.08,
         "gamesPlayed": 65,
@@ -65920,8 +66224,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 28.72,
-        "battleScore": 30.72,
+        "finalScore": 28.79,
+        "battleScore": 30.8,
         "coeff": 1.1,
         "matchCoef": 0.85,
         "gamesPlayed": 1,
@@ -65960,8 +66264,8 @@ const PLAYERS_ALL = [
         }
       },
       "sombra": {
-        "finalScore": 43.47,
-        "battleScore": 45.09,
+        "finalScore": 43.48,
+        "battleScore": 45.1,
         "coeff": 1.1,
         "matchCoef": 0.88,
         "gamesPlayed": 6,
@@ -65980,8 +66284,8 @@ const PLAYERS_ALL = [
         }
       },
       "symmetra": {
-        "finalScore": 38.86,
-        "battleScore": 39.19,
+        "finalScore": 38.87,
+        "battleScore": 39.2,
         "coeff": 1.1,
         "matchCoef": 0.9,
         "gamesPlayed": 8,
@@ -66121,79 +66425,6 @@ const PLAYERS_ALL = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {
-          "kiriko": 2,
-          "sombra": 1,
-          "doctrine": 1,
-          "soldier-76": 1
-        },
-        "m": 1385,
-        "w": 726,
-        "l": 659,
-        "t": 710742,
-        "k": 2.54,
-        "tot": {
-          "e": 16104,
-          "a": 1347,
-          "dd": 6866,
-          "dm": 8503498,
-          "he": 4316502
-        },
-        "r": {
-          "Tank": "silver-5",
-          "Damage": "silver-5",
-          "Support": "silver-2"
-        },
-        "s": {
-          "ana": 47.4,
-          "brigitte": 38.3,
-          "cassidy": 41,
-          "dmon": 45.4,
-          "kiriko": 50.3,
-          "moira": 61.8,
-          "orisa": 43.9,
-          "reaper": 59.9,
-          "sigma": 55.5,
-          "sombra": 45.4,
-          "tracer": 51.5,
-          "winston": 57.5,
-          "ashe": 29.2,
-          "baptiste": 33.9,
-          "bastion": 56.3,
-          "doctrine": 36.2,
-          "domina": 31.5,
-          "doomfist": 31.7,
-          "dva": 37,
-          "echo": 36.1,
-          "emre": 42.5,
-          "genji": 48.7,
-          "hazard": 37.7,
-          "hanzo": 40.3,
-          "illari": 30,
-          "jetpack-cat": 35.7,
-          "junkrat": 30.1,
-          "juno": 47.7,
-          "lifeweaver": 45.2,
-          "lucio": 24.6,
-          "mauga": 54.7,
-          "mei": 34.9,
-          "mercy": 29.5,
-          "mizuki": 36.6,
-          "ramattra": 51.8,
-          "reinhardt": 36.5,
-          "roadhog": 41.3,
-          "shion": 27.3,
-          "sojourn": 35.9,
-          "soldier-76": 42.8,
-          "symmetra": 39.7,
-          "torbjorn": 38.5,
-          "wuyang": 39.3,
-          "zarya": 47.1,
-          "zenyatta": 42
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {
@@ -68320,6 +68551,78 @@ const PLAYERS_ALL = [
           "zarya": 48.2,
           "zenyatta": 42.3
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 1444,
+        "w": 761,
+        "l": 683,
+        "t": 723691,
+        "k": 2.53,
+        "tot": {
+          "e": 16375,
+          "a": 1421,
+          "dd": 7030,
+          "dm": 8638511,
+          "he": 4373824
+        },
+        "r": {
+          "Tank": "silver-5",
+          "Damage": "silver-4",
+          "Support": "silver-2"
+        },
+        "s": {
+          "bastion": 56,
+          "cassidy": 41.4,
+          "kiriko": 49.9,
+          "reaper": 60.6,
+          "sojourn": 37.8,
+          "tracer": 56.3,
+          "ana": 47,
+          "ashe": 29.2,
+          "baptiste": 34.6,
+          "brigitte": 38.9,
+          "dmon": 47.2,
+          "doctrine": 39.5,
+          "domina": 31,
+          "doomfist": 31.7,
+          "dva": 42.7,
+          "echo": 36.3,
+          "emre": 42.3,
+          "genji": 48.3,
+          "hazard": 36.5,
+          "hanzo": 37.9,
+          "hudson": 39.2,
+          "illari": 31.3,
+          "jetpack-cat": 36.9,
+          "junker-queen": 45.5,
+          "junkrat": 31.8,
+          "juno": 47.8,
+          "lifeweaver": 45.7,
+          "lucio": 24.4,
+          "mauga": 58.5,
+          "mei": 34.6,
+          "mercy": 29.5,
+          "mizuki": 37.1,
+          "moira": 62.9,
+          "orisa": 46.6,
+          "ramattra": 54.8,
+          "reinhardt": 37.5,
+          "roadhog": 41.3,
+          "shion": 27.3,
+          "sigma": 55.9,
+          "sierra": 28.8,
+          "soldier-76": 43.1,
+          "sombra": 43.5,
+          "symmetra": 38.9,
+          "torbjorn": 38.5,
+          "widowmaker": 34.5,
+          "winston": 57.3,
+          "wuyang": 38.1,
+          "zarya": 48.2,
+          "zenyatta": 42.3
+        }
       }
     ]
   },
@@ -68860,8 +69163,8 @@ const PLAYERS_ALL = [
         }
       },
       "ashe": {
-        "finalScore": 44.43,
-        "battleScore": 37.13,
+        "finalScore": 44.44,
+        "battleScore": 37.14,
         "coeff": 1.21,
         "matchCoef": 0.99,
         "gamesPlayed": 22,
@@ -68880,7 +69183,7 @@ const PLAYERS_ALL = [
         }
       },
       "cassidy": {
-        "finalScore": 43.85,
+        "finalScore": 43.84,
         "battleScore": 35.39,
         "coeff": 1.21,
         "matchCoef": 1.02,
@@ -68900,8 +69203,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 49.01,
-        "battleScore": 39.26,
+        "finalScore": 48.97,
+        "battleScore": 39.23,
         "coeff": 1.21,
         "matchCoef": 1.03,
         "gamesPlayed": 36,
@@ -69000,7 +69303,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 64.54,
+        "finalScore": 64.4,
         "battleScore": 45.03,
         "coeff": 1.21,
         "matchCoef": 1.03,
@@ -69080,8 +69383,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 59.12,
-        "battleScore": 35.85,
+        "finalScore": 59.09,
+        "battleScore": 35.86,
         "coeff": 1.21,
         "matchCoef": 1.01,
         "gamesPlayed": 31,
@@ -69140,8 +69443,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 49.69,
-        "battleScore": 40.93,
+        "finalScore": 49.67,
+        "battleScore": 40.91,
         "coeff": 1.21,
         "matchCoef": 1,
         "gamesPlayed": 26,
@@ -69200,8 +69503,8 @@ const PLAYERS_ALL = [
         }
       },
       "symmetra": {
-        "finalScore": 48.87,
-        "battleScore": 42.52,
+        "finalScore": 48.9,
+        "battleScore": 42.55,
         "coeff": 1.21,
         "matchCoef": 0.95,
         "gamesPlayed": 14,
@@ -69441,7 +69744,7 @@ const PLAYERS_ALL = [
       },
       "doctrine": {
         "finalScore": 34.56,
-        "battleScore": 40.65,
+        "battleScore": 40.66,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 4,
@@ -69641,7 +69944,7 @@ const PLAYERS_ALL = [
       },
       "juno": {
         "finalScore": 36.13,
-        "battleScore": 37.58,
+        "battleScore": 37.59,
         "coeff": 1,
         "matchCoef": 0.96,
         "gamesPlayed": 16,
@@ -69660,7 +69963,7 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 36.76,
+        "finalScore": 36.75,
         "battleScore": 36.63,
         "coeff": 1,
         "matchCoef": 1,
@@ -69720,7 +70023,7 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 56.77,
+        "finalScore": 56.68,
         "battleScore": 31.83,
         "coeff": 1,
         "matchCoef": 0.99,
@@ -69737,10 +70040,11 @@ const PLAYERS_ALL = [
           "as10": 9.39,
           "wa": 0,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": -1
       },
       "orisa": {
-        "finalScore": 47.04,
+        "finalScore": 47.03,
         "battleScore": 38.06,
         "coeff": 1.21,
         "matchCoef": 1.02,
@@ -69817,7 +70121,8 @@ const PLAYERS_ALL = [
           "as10": 2.42,
           "wa": 44,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": 1
       },
       "sombra": {
         "finalScore": 39.44,
@@ -69942,8 +70247,8 @@ const PLAYERS_ALL = [
         }
       },
       "ashe": {
-        "finalScore": 44.43,
-        "battleScore": 37.13,
+        "finalScore": 44.44,
+        "battleScore": 37.14,
         "coeff": 1.21,
         "matchCoef": 0.99,
         "gamesPlayed": 22,
@@ -69962,7 +70267,7 @@ const PLAYERS_ALL = [
         }
       },
       "cassidy": {
-        "finalScore": 43.85,
+        "finalScore": 43.84,
         "battleScore": 35.39,
         "coeff": 1.21,
         "matchCoef": 1.02,
@@ -69982,8 +70287,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 49.01,
-        "battleScore": 39.26,
+        "finalScore": 48.97,
+        "battleScore": 39.23,
         "coeff": 1.21,
         "matchCoef": 1.03,
         "gamesPlayed": 36,
@@ -70082,7 +70387,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 64.54,
+        "finalScore": 64.4,
         "battleScore": 45.03,
         "coeff": 1.21,
         "matchCoef": 1.03,
@@ -70162,8 +70467,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 59.12,
-        "battleScore": 35.85,
+        "finalScore": 59.09,
+        "battleScore": 35.86,
         "coeff": 1.21,
         "matchCoef": 1.01,
         "gamesPlayed": 31,
@@ -70222,8 +70527,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 49.69,
-        "battleScore": 40.93,
+        "finalScore": 49.67,
+        "battleScore": 40.91,
         "coeff": 1.21,
         "matchCoef": 1,
         "gamesPlayed": 26,
@@ -70282,8 +70587,8 @@ const PLAYERS_ALL = [
         }
       },
       "symmetra": {
-        "finalScore": 48.87,
-        "battleScore": 42.52,
+        "finalScore": 48.9,
+        "battleScore": 42.55,
         "coeff": 1.21,
         "matchCoef": 0.95,
         "gamesPlayed": 14,
@@ -70523,7 +70828,7 @@ const PLAYERS_ALL = [
       },
       "doctrine": {
         "finalScore": 34.56,
-        "battleScore": 40.65,
+        "battleScore": 40.66,
         "coeff": 1,
         "matchCoef": 0.85,
         "gamesPlayed": 4,
@@ -70723,7 +71028,7 @@ const PLAYERS_ALL = [
       },
       "juno": {
         "finalScore": 36.13,
-        "battleScore": 37.58,
+        "battleScore": 37.59,
         "coeff": 1,
         "matchCoef": 0.96,
         "gamesPlayed": 16,
@@ -70742,7 +71047,7 @@ const PLAYERS_ALL = [
         }
       },
       "kiriko": {
-        "finalScore": 36.76,
+        "finalScore": 36.75,
         "battleScore": 36.63,
         "coeff": 1,
         "matchCoef": 1,
@@ -70802,7 +71107,7 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 56.77,
+        "finalScore": 56.68,
         "battleScore": 31.83,
         "coeff": 1,
         "matchCoef": 0.99,
@@ -70819,10 +71124,11 @@ const PLAYERS_ALL = [
           "as10": 9.39,
           "wa": 0,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": -1
       },
       "orisa": {
-        "finalScore": 47.04,
+        "finalScore": 47.03,
         "battleScore": 38.06,
         "coeff": 1.21,
         "matchCoef": 1.02,
@@ -70899,7 +71205,8 @@ const PLAYERS_ALL = [
           "as10": 2.42,
           "wa": 44,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": 1
       },
       "sombra": {
         "finalScore": 39.44,
@@ -71003,83 +71310,6 @@ const PLAYERS_ALL = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 1586,
-        "w": 821,
-        "l": 765,
-        "t": 817273,
-        "k": 2.5,
-        "tot": {
-          "e": 22338,
-          "a": 1841,
-          "dd": 9681,
-          "dm": 13364884,
-          "he": 2745581
-        },
-        "r": {
-          "Tank": "gold-3",
-          "Damage": "gold-2",
-          "Support": null
-        },
-        "s": {
-          "anran": 60.5,
-          "ashe": 44.2,
-          "cassidy": 44.4,
-          "echo": 49.9,
-          "freja": 48.8,
-          "genji": 53.5,
-          "lucio": 37.1,
-          "mauga": 61.8,
-          "mei": 54.7,
-          "mizuki": 39.2,
-          "pharah": 52.2,
-          "reaper": 58.3,
-          "shion": 51.9,
-          "sierra": 49,
-          "sojourn": 55.8,
-          "symmetra": 49.2,
-          "tracer": 56.2,
-          "vendetta": 52.3,
-          "venture": 57.5,
-          "wrecking-ball": 66.3,
-          "wuyang": 47.6,
-          "ana": 41.4,
-          "baptiste": 30.9,
-          "bastion": 58.6,
-          "brigitte": 44.5,
-          "dmon": 48.6,
-          "doctrine": 34.7,
-          "domina": 50.9,
-          "doomfist": 44.9,
-          "dva": 44.2,
-          "emre": 48.2,
-          "hazard": 60.2,
-          "hanzo": 39.7,
-          "illari": 40.5,
-          "jetpack-cat": 39.6,
-          "junker-queen": 51.1,
-          "junkrat": 40.5,
-          "juno": 36.1,
-          "kiriko": 36.8,
-          "lifeweaver": 41,
-          "mercy": 26.4,
-          "moira": 56.2,
-          "orisa": 46.7,
-          "ramattra": 57.9,
-          "reinhardt": 55.9,
-          "roadhog": 43.9,
-          "sigma": 56.6,
-          "soldier-76": 45,
-          "sombra": 39.5,
-          "torbjorn": 49.6,
-          "widowmaker": 32.6,
-          "winston": 46.1,
-          "zarya": 54.5,
-          "zenyatta": 35.1
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {
@@ -73362,6 +73592,83 @@ const PLAYERS_ALL = [
           "zarya": 55.3,
           "zenyatta": 34.9
         }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 1666,
+        "w": 857,
+        "l": 809,
+        "t": 862706,
+        "k": 2.48,
+        "tot": {
+          "e": 23531,
+          "a": 1888,
+          "dd": 10246,
+          "dm": 14006102,
+          "he": 2810185
+        },
+        "r": {
+          "Tank": "gold-2",
+          "Damage": "gold-2",
+          "Support": null
+        },
+        "s": {
+          "anran": 62.6,
+          "ashe": 44.4,
+          "cassidy": 43.8,
+          "echo": 49,
+          "freja": 48.5,
+          "genji": 54.6,
+          "hazard": 60.3,
+          "lucio": 37,
+          "mauga": 64.4,
+          "mei": 54.7,
+          "mizuki": 39.2,
+          "pharah": 52.6,
+          "reaper": 59.1,
+          "reinhardt": 54.8,
+          "shion": 52,
+          "sierra": 49.7,
+          "sojourn": 55,
+          "soldier-76": 44.9,
+          "symmetra": 48.9,
+          "tracer": 57.2,
+          "vendetta": 52.2,
+          "venture": 57.6,
+          "winston": 45.3,
+          "wrecking-ball": 66.3,
+          "wuyang": 47.3,
+          "ana": 41.4,
+          "baptiste": 30.8,
+          "bastion": 58.3,
+          "brigitte": 46.2,
+          "dmon": 48.4,
+          "doctrine": 34.6,
+          "domina": 50.5,
+          "doomfist": 45,
+          "dva": 44.3,
+          "emre": 48.2,
+          "hanzo": 39.7,
+          "illari": 40.4,
+          "jetpack-cat": 39.9,
+          "junker-queen": 50.9,
+          "junkrat": 40.6,
+          "juno": 36.1,
+          "kiriko": 36.8,
+          "lifeweaver": 40.3,
+          "mercy": 26.4,
+          "moira": 56.7,
+          "orisa": 47,
+          "ramattra": 60.1,
+          "roadhog": 43.9,
+          "sigma": 56.7,
+          "sombra": 39.4,
+          "torbjorn": 49.6,
+          "widowmaker": 33,
+          "zarya": 55.3,
+          "zenyatta": 34.9
+        }
       }
     ]
   },
@@ -73950,8 +74257,8 @@ const PLAYERS_ALL = [
         }
       },
       "doctrine": {
-        "finalScore": 41.71,
-        "battleScore": 37.82,
+        "finalScore": 41.68,
+        "battleScore": 37.79,
         "coeff": 1.21,
         "matchCoef": 0.91,
         "gamesPlayed": 9,
@@ -73967,7 +74274,8 @@ const PLAYERS_ALL = [
           "as10": 11.593333333333334,
           "wa": 54.111111111111114,
           "ca": 0
-        }
+        },
+        "rankDelta": -1
       },
       "freja": {
         "finalScore": 43.38,
@@ -74010,7 +74318,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 64.07,
+        "finalScore": 63.93,
         "battleScore": 44.94,
         "coeff": 1.21,
         "matchCoef": 1.01,
@@ -74031,7 +74339,7 @@ const PLAYERS_ALL = [
       },
       "mei": {
         "finalScore": 50.65,
-        "battleScore": 38.81,
+        "battleScore": 38.8,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 20,
@@ -74070,7 +74378,7 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 61.88,
+        "finalScore": 61.8,
         "battleScore": 37.86,
         "coeff": 1.21,
         "matchCoef": 1.04,
@@ -74090,8 +74398,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 55.44,
-        "battleScore": 41.88,
+        "finalScore": 55.42,
+        "battleScore": 41.87,
         "coeff": 1.21,
         "matchCoef": 1.09,
         "gamesPlayed": 74,
@@ -74130,8 +74438,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 65.22,
-        "battleScore": 44.73,
+        "finalScore": 65.18,
+        "battleScore": 44.75,
         "coeff": 1.33,
         "matchCoef": 1.03,
         "gamesPlayed": 46,
@@ -74230,8 +74538,8 @@ const PLAYERS_ALL = [
         }
       },
       "zenyatta": {
-        "finalScore": 54.17,
-        "battleScore": 42.93,
+        "finalScore": 54.18,
+        "battleScore": 42.94,
         "coeff": 1.21,
         "matchCoef": 1.04,
         "gamesPlayed": 41,
@@ -74270,8 +74578,8 @@ const PLAYERS_ALL = [
         }
       },
       "ashe": {
-        "finalScore": 56.94,
-        "battleScore": 40.36,
+        "finalScore": 56.95,
+        "battleScore": 40.37,
         "coeff": 1.33,
         "matchCoef": 1.06,
         "gamesPlayed": 50,
@@ -74390,8 +74698,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 35.83,
-        "battleScore": 31.67,
+        "finalScore": 35.81,
+        "battleScore": 31.66,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 3,
@@ -74411,7 +74719,7 @@ const PLAYERS_ALL = [
       },
       "emre": {
         "finalScore": 56.5,
-        "battleScore": 43.48,
+        "battleScore": 43.49,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 19,
@@ -74547,10 +74855,11 @@ const PLAYERS_ALL = [
           "as10": 8.26,
           "wa": 36,
           "ca": 10
-        }
+        },
+        "rankDelta": 1
       },
       "junkrat": {
-        "finalScore": 39.15,
+        "finalScore": 39.16,
         "battleScore": 34.61,
         "coeff": 1.33,
         "matchCoef": 0.85,
@@ -74567,7 +74876,8 @@ const PLAYERS_ALL = [
           "as10": 0,
           "wa": 25,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": 1
       },
       "juno": {
         "finalScore": 50.65,
@@ -74710,8 +75020,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 45.5,
-        "battleScore": 36.51,
+        "finalScore": 45.57,
+        "battleScore": 36.56,
         "coeff": 1.33,
         "matchCoef": 0.94,
         "gamesPlayed": 12,
@@ -74727,7 +75037,8 @@ const PLAYERS_ALL = [
           "as10": 0.1,
           "wa": 27,
           "ca": 10
-        }
+        },
+        "rankDeltaPower": 1
       },
       "sojourn": {
         "finalScore": 51,
@@ -74770,8 +75081,8 @@ const PLAYERS_ALL = [
         }
       },
       "sombra": {
-        "finalScore": 39.19,
-        "battleScore": 31.55,
+        "finalScore": 39.16,
+        "battleScore": 31.53,
         "coeff": 1.21,
         "matchCoef": 1.03,
         "gamesPlayed": 34,
@@ -74787,11 +75098,12 @@ const PLAYERS_ALL = [
           "as10": 4.19,
           "wa": 33,
           "ca": 10
-        }
+        },
+        "rankDeltaPower": -1
       },
       "symmetra": {
-        "finalScore": 52.16,
-        "battleScore": 39.96,
+        "finalScore": 52.17,
+        "battleScore": 39.97,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 20,
@@ -74867,7 +75179,8 @@ const PLAYERS_ALL = [
           "as10": 2.35,
           "wa": 36,
           "ca": 18
-        }
+        },
+        "rankDeltaPower": -1
       },
       "wuyang": {
         "finalScore": 40.63,
@@ -74992,8 +75305,8 @@ const PLAYERS_ALL = [
         }
       },
       "doctrine": {
-        "finalScore": 41.71,
-        "battleScore": 37.82,
+        "finalScore": 41.68,
+        "battleScore": 37.79,
         "coeff": 1.21,
         "matchCoef": 0.91,
         "gamesPlayed": 9,
@@ -75009,7 +75322,8 @@ const PLAYERS_ALL = [
           "as10": 11.593333333333334,
           "wa": 54.111111111111114,
           "ca": 0
-        }
+        },
+        "rankDelta": -1
       },
       "freja": {
         "finalScore": 43.38,
@@ -75052,7 +75366,7 @@ const PLAYERS_ALL = [
         }
       },
       "mauga": {
-        "finalScore": 64.07,
+        "finalScore": 63.93,
         "battleScore": 44.94,
         "coeff": 1.21,
         "matchCoef": 1.01,
@@ -75073,7 +75387,7 @@ const PLAYERS_ALL = [
       },
       "mei": {
         "finalScore": 50.65,
-        "battleScore": 38.81,
+        "battleScore": 38.8,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 20,
@@ -75112,7 +75426,7 @@ const PLAYERS_ALL = [
         }
       },
       "moira": {
-        "finalScore": 61.88,
+        "finalScore": 61.8,
         "battleScore": 37.86,
         "coeff": 1.21,
         "matchCoef": 1.04,
@@ -75132,8 +75446,8 @@ const PLAYERS_ALL = [
         }
       },
       "orisa": {
-        "finalScore": 55.44,
-        "battleScore": 41.88,
+        "finalScore": 55.42,
+        "battleScore": 41.87,
         "coeff": 1.21,
         "matchCoef": 1.09,
         "gamesPlayed": 74,
@@ -75172,8 +75486,8 @@ const PLAYERS_ALL = [
         }
       },
       "reaper": {
-        "finalScore": 65.22,
-        "battleScore": 44.73,
+        "finalScore": 65.18,
+        "battleScore": 44.75,
         "coeff": 1.33,
         "matchCoef": 1.03,
         "gamesPlayed": 46,
@@ -75272,8 +75586,8 @@ const PLAYERS_ALL = [
         }
       },
       "zenyatta": {
-        "finalScore": 54.17,
-        "battleScore": 42.93,
+        "finalScore": 54.18,
+        "battleScore": 42.94,
         "coeff": 1.21,
         "matchCoef": 1.04,
         "gamesPlayed": 41,
@@ -75312,8 +75626,8 @@ const PLAYERS_ALL = [
         }
       },
       "ashe": {
-        "finalScore": 56.94,
-        "battleScore": 40.36,
+        "finalScore": 56.95,
+        "battleScore": 40.37,
         "coeff": 1.33,
         "matchCoef": 1.06,
         "gamesPlayed": 50,
@@ -75432,8 +75746,8 @@ const PLAYERS_ALL = [
         }
       },
       "echo": {
-        "finalScore": 35.83,
-        "battleScore": 31.67,
+        "finalScore": 35.81,
+        "battleScore": 31.66,
         "coeff": 1.33,
         "matchCoef": 0.85,
         "gamesPlayed": 3,
@@ -75453,7 +75767,7 @@ const PLAYERS_ALL = [
       },
       "emre": {
         "finalScore": 56.5,
-        "battleScore": 43.48,
+        "battleScore": 43.49,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 19,
@@ -75589,10 +75903,11 @@ const PLAYERS_ALL = [
           "as10": 8.26,
           "wa": 36,
           "ca": 10
-        }
+        },
+        "rankDelta": 1
       },
       "junkrat": {
-        "finalScore": 39.15,
+        "finalScore": 39.16,
         "battleScore": 34.61,
         "coeff": 1.33,
         "matchCoef": 0.85,
@@ -75609,7 +75924,8 @@ const PLAYERS_ALL = [
           "as10": 0,
           "wa": 25,
           "ca": 0
-        }
+        },
+        "rankDeltaPower": 1
       },
       "juno": {
         "finalScore": 50.65,
@@ -75752,8 +76068,8 @@ const PLAYERS_ALL = [
         }
       },
       "sierra": {
-        "finalScore": 45.5,
-        "battleScore": 36.51,
+        "finalScore": 45.57,
+        "battleScore": 36.56,
         "coeff": 1.33,
         "matchCoef": 0.94,
         "gamesPlayed": 12,
@@ -75769,7 +76085,8 @@ const PLAYERS_ALL = [
           "as10": 0.1,
           "wa": 27,
           "ca": 10
-        }
+        },
+        "rankDeltaPower": 1
       },
       "sojourn": {
         "finalScore": 51,
@@ -75812,8 +76129,8 @@ const PLAYERS_ALL = [
         }
       },
       "sombra": {
-        "finalScore": 39.19,
-        "battleScore": 31.55,
+        "finalScore": 39.16,
+        "battleScore": 31.53,
         "coeff": 1.21,
         "matchCoef": 1.03,
         "gamesPlayed": 34,
@@ -75829,11 +76146,12 @@ const PLAYERS_ALL = [
           "as10": 4.19,
           "wa": 33,
           "ca": 10
-        }
+        },
+        "rankDeltaPower": -1
       },
       "symmetra": {
-        "finalScore": 52.16,
-        "battleScore": 39.96,
+        "finalScore": 52.17,
+        "battleScore": 39.97,
         "coeff": 1.33,
         "matchCoef": 0.98,
         "gamesPlayed": 20,
@@ -75909,7 +76227,8 @@ const PLAYERS_ALL = [
           "as10": 2.35,
           "wa": 36,
           "ca": 18
-        }
+        },
+        "rankDeltaPower": -1
       },
       "wuyang": {
         "finalScore": 40.63,
@@ -75953,81 +76272,6 @@ const PLAYERS_ALL = [
       }
     },
     "recent": [
-      {
-        "d": "2026-11-27",
-        "g": {},
-        "m": 1549,
-        "w": 763,
-        "l": 786,
-        "t": 780455,
-        "k": 2.34,
-        "tot": {
-          "e": 18193,
-          "a": 2181,
-          "dd": 8717,
-          "dm": 11425623,
-          "he": 4332700
-        },
-        "r": {
-          "Tank": "gold-3",
-          "Damage": "platinum-5",
-          "Support": "gold-1"
-        },
-        "s": {
-          "ana": 55.7,
-          "baptiste": 50.4,
-          "bastion": 66.8,
-          "cassidy": 56.1,
-          "doctrine": 41.8,
-          "freja": 43.4,
-          "kiriko": 53.6,
-          "mauga": 61.3,
-          "mei": 50.5,
-          "mizuki": 50.7,
-          "moira": 61.5,
-          "orisa": 55.3,
-          "ramattra": 59.1,
-          "reaper": 64.6,
-          "sigma": 59,
-          "torbjorn": 52,
-          "vendetta": 43.7,
-          "winston": 55,
-          "zenyatta": 55,
-          "anran": 66.1,
-          "ashe": 56.9,
-          "brigitte": 44.6,
-          "dmon": 34.7,
-          "domina": 36.5,
-          "doomfist": 39,
-          "dva": 42.7,
-          "echo": 35.7,
-          "emre": 56.6,
-          "genji": 53.3,
-          "hazard": 33,
-          "hanzo": 60,
-          "illari": 51.5,
-          "jetpack-cat": 45.2,
-          "junker-queen": 44.2,
-          "junkrat": 39.1,
-          "juno": 50.6,
-          "lifeweaver": 40.3,
-          "lucio": 42.5,
-          "pharah": 47.3,
-          "reinhardt": 40.3,
-          "roadhog": 41.6,
-          "shion": 44.2,
-          "sierra": 44.4,
-          "sojourn": 50.8,
-          "soldier-76": 51.5,
-          "sombra": 39.2,
-          "symmetra": 52.3,
-          "tracer": 48.8,
-          "venture": 42.5,
-          "widowmaker": 45.3,
-          "wuyang": 40.5,
-          "zarya": 49.2
-        }
-      },
       {
         "d": "2026-11-28",
         "g": {},
@@ -78192,6 +78436,81 @@ const PLAYERS_ALL = [
           "roadhog": 41.6,
           "shion": 44.5,
           "sierra": 45.5,
+          "sojourn": 51,
+          "soldier-76": 51.4,
+          "sombra": 39.2,
+          "symmetra": 52.2,
+          "tracer": 48.6,
+          "venture": 42.6,
+          "widowmaker": 45.5,
+          "wuyang": 40.6,
+          "zarya": 50.1
+        }
+      },
+      {
+        "d": "2026-12-27",
+        "g": {},
+        "m": 1549,
+        "w": 763,
+        "l": 786,
+        "t": 780455,
+        "k": 2.34,
+        "tot": {
+          "e": 18193,
+          "a": 2181,
+          "dd": 8717,
+          "dm": 11425623,
+          "he": 4332700
+        },
+        "r": {
+          "Tank": "gold-3",
+          "Damage": "platinum-5",
+          "Support": "gold-1"
+        },
+        "s": {
+          "ana": 55.8,
+          "baptiste": 50,
+          "bastion": 66.6,
+          "cassidy": 56.3,
+          "doctrine": 41.7,
+          "freja": 43.4,
+          "kiriko": 53.7,
+          "mauga": 63.9,
+          "mei": 50.7,
+          "mizuki": 50.6,
+          "moira": 61.8,
+          "orisa": 55.4,
+          "ramattra": 61,
+          "reaper": 65.2,
+          "sigma": 59.1,
+          "torbjorn": 52.1,
+          "vendetta": 43.7,
+          "winston": 55.1,
+          "zenyatta": 54.2,
+          "anran": 67.6,
+          "ashe": 57,
+          "brigitte": 44.5,
+          "dmon": 34.7,
+          "domina": 36.2,
+          "doomfist": 39.1,
+          "dva": 42.7,
+          "echo": 35.8,
+          "emre": 56.5,
+          "genji": 53.5,
+          "hazard": 33,
+          "hanzo": 60.2,
+          "illari": 51.3,
+          "jetpack-cat": 45.2,
+          "junker-queen": 43.7,
+          "junkrat": 39.2,
+          "juno": 50.7,
+          "lifeweaver": 40.3,
+          "lucio": 42.5,
+          "pharah": 48.9,
+          "reinhardt": 40.3,
+          "roadhog": 41.6,
+          "shion": 44.5,
+          "sierra": 45.6,
           "sojourn": 51,
           "soldier-76": 51.4,
           "sombra": 39.2,
