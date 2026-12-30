@@ -1,7 +1,7 @@
 'use strict';
 
 /* 生成データ: update.mjs が自動生成(手編集は上書き) ・ 元データ: OverFast API */
-const LAST_UPDATED_ISO = "2026-12-29T22:38:30.344Z";
+const LAST_UPDATED_ISO = "2026-12-30T03:20:33.820Z";
 /* ライバル・プレイ(コンペティティブ)のみ */
 const PLAYERS_COMP = [
   {
@@ -30045,8 +30045,7 @@ const PLAYERS_ALL = [
           "as10": 1.9264,
           "wa": 23.32,
           "ca": 0
-        },
-        "rankDeltaPower": -1
+        }
       },
       "juno": {
         "finalScore": 54.04,
@@ -30306,9 +30305,7 @@ const PLAYERS_ALL = [
           "as10": 1.926842105263158,
           "wa": 30.210526315789473,
           "ca": 9.789473684210526
-        },
-        "rankDelta": 3,
-        "rankDeltaPower": 2
+        }
       },
       "sigma": {
         "finalScore": 59.68,
@@ -30328,8 +30325,7 @@ const PLAYERS_ALL = [
           "as10": 1.4947826086956524,
           "wa": 45.08695652173913,
           "ca": 0
-        },
-        "rankDeltaPower": -1
+        }
       },
       "sierra": {
         "finalScore": 57.89,
@@ -30569,8 +30565,7 @@ const PLAYERS_ALL = [
           "as10": 7.18,
           "wa": 24,
           "ca": 7
-        },
-        "rankDelta": -1
+        }
       },
       "echo": {
         "finalScore": 49.5,
@@ -30770,8 +30765,7 @@ const PLAYERS_ALL = [
           "as10": 0.63,
           "wa": 27,
           "ca": 8
-        },
-        "rankDelta": -1
+        }
       },
       "tracer": {
         "finalScore": 40.69,
@@ -30831,8 +30825,7 @@ const PLAYERS_ALL = [
           "as10": 4.89,
           "wa": 58,
           "ca": 0
-        },
-        "rankDelta": -1
+        }
       },
       "wuyang": {
         "finalScore": 51.98,
@@ -31094,8 +31087,7 @@ const PLAYERS_ALL = [
           "as10": 1.9264,
           "wa": 23.32,
           "ca": 0
-        },
-        "rankDeltaPower": -1
+        }
       },
       "juno": {
         "finalScore": 54.04,
@@ -31355,9 +31347,7 @@ const PLAYERS_ALL = [
           "as10": 1.926842105263158,
           "wa": 30.210526315789473,
           "ca": 9.789473684210526
-        },
-        "rankDelta": 3,
-        "rankDeltaPower": 2
+        }
       },
       "sigma": {
         "finalScore": 59.68,
@@ -31377,8 +31367,7 @@ const PLAYERS_ALL = [
           "as10": 1.4947826086956524,
           "wa": 45.08695652173913,
           "ca": 0
-        },
-        "rankDeltaPower": -1
+        }
       },
       "sierra": {
         "finalScore": 57.89,
@@ -31618,8 +31607,7 @@ const PLAYERS_ALL = [
           "as10": 7.18,
           "wa": 24,
           "ca": 7
-        },
-        "rankDelta": -1
+        }
       },
       "echo": {
         "finalScore": 49.5,
@@ -31819,8 +31807,7 @@ const PLAYERS_ALL = [
           "as10": 0.63,
           "wa": 27,
           "ca": 8
-        },
-        "rankDelta": -1
+        }
       },
       "tracer": {
         "finalScore": 40.69,
@@ -31880,8 +31867,7 @@ const PLAYERS_ALL = [
           "as10": 4.89,
           "wa": 58,
           "ca": 0
-        },
-        "rankDelta": -1
+        }
       },
       "wuyang": {
         "finalScore": 51.98,
