@@ -1,7 +1,7 @@
 'use strict';
 
 /* 生成データ: update.mjs が自動生成(手編集は上書き) ・ 元データ: OverFast API */
-const LAST_UPDATED_ISO = "2026-12-31T00:57:13.372Z";
+const LAST_UPDATED_ISO = "2026-12-31T07:50:47.151Z";
 /* ライバル・プレイ(コンペティティブ)のみ */
 const PLAYERS_COMP = [
   {
@@ -1354,7 +1354,7 @@ const PLAYERS_COMP = [
     "endorse": 3,
     "title": "UwU",
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/1fa2392c8d0c6047457f038a881d59d3cade9a1ef6cfa8bb8e396100a3b97a8b.png",
-    "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4f57d4bae6d479b52d262975c730e1f763123975a3dc08395709d963ea7dd6b9.png",
+    "namecard": "",
     "role": "Damage",
     "ranks": {
       "Tank": {
@@ -7365,7 +7365,7 @@ const PLAYERS_COMP = [
     "pid": "71bf70095182184f0d73951a07b23cdaffe87714138babe0e152|a2b9c2e5b32c51c94cb79749c9d6a226",
     "name": "ぼんやりリッチ",
     "tag": "",
-    "endorse": 2,
+    "endorse": 3,
     "title": "Stargazer",
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/8f3d55a5407cfcfa76d6201b08467ce5ac40a414fc4d075a6f485026c7d5fcd4.png",
     "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/512ec98857af02508a014fa0e2baafa19daf5c56a8f5ab6f42b39be0e907a4f4.png",
@@ -10649,7 +10649,7 @@ const PLAYERS_COMP = [
     "endorse": 3,
     "title": null,
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/a8cf5770dfdc4e8d151cab3c36aa11142f7caea829b0639e9777c54521ae16cf.png",
-    "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/0e9da94d2a00882004bf2249d93d14f35020e078080de4ef33233f1e6c8fbbb8.png",
+    "namecard": "",
     "role": "Support",
     "ranks": {
       "Tank": null,
@@ -24308,7 +24308,7 @@ const PLAYERS_ALL = [
     "endorse": 3,
     "title": "UwU",
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/1fa2392c8d0c6047457f038a881d59d3cade9a1ef6cfa8bb8e396100a3b97a8b.png",
-    "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4f57d4bae6d479b52d262975c730e1f763123975a3dc08395709d963ea7dd6b9.png",
+    "namecard": "",
     "role": "Damage",
     "ranks": {
       "Tank": {
@@ -44329,7 +44329,7 @@ const PLAYERS_ALL = [
     "pid": "71bf70095182184f0d73951a07b23cdaffe87714138babe0e152|a2b9c2e5b32c51c94cb79749c9d6a226",
     "name": "ぼんやりリッチ",
     "tag": "",
-    "endorse": 2,
+    "endorse": 3,
     "title": "Stargazer",
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/8f3d55a5407cfcfa76d6201b08467ce5ac40a414fc4d075a6f485026c7d5fcd4.png",
     "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/512ec98857af02508a014fa0e2baafa19daf5c56a8f5ab6f42b39be0e907a4f4.png",
@@ -54700,7 +54700,7 @@ const PLAYERS_ALL = [
     "endorse": 3,
     "title": null,
     "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/a8cf5770dfdc4e8d151cab3c36aa11142f7caea829b0639e9777c54521ae16cf.png",
-    "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/0e9da94d2a00882004bf2249d93d14f35020e078080de4ef33233f1e6c8fbbb8.png",
+    "namecard": "",
     "role": "Support",
     "ranks": {
       "Tank": null,
